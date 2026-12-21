@@ -131,6 +131,15 @@ SOCIAL = [
 ]
 
 
+VIDEO_ID = 'wqoDb5BnG-c'
+
+
+def video_block(cls=''):
+    return (f'<div class="vid rv {cls}" data-yt="{VIDEO_ID}"><img src="/assets/img/empowered_by_automation.webp" alt="" loading="lazy">'
+            f'<button class="vid-play" aria-label="Play the CVS corporate video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>'
+            f'<div class="vid-cap"><span class="eyebrow">Corporate video</span><b>Inside Central Ventilation Systems</b></div></div>')
+
+
 def social():
     return '<div class="social">' + ''.join(
         f'<a href="{u}" target="_blank" rel="noopener" aria-label="{n}" title="{n}"><svg viewBox="0 0 24 24" aria-hidden="true">{d}</svg></a>'
@@ -364,6 +373,7 @@ def home():
       <a class="link-arrow" href="/about/" style="margin-top:40px">About CVS {I("arrow")}</a></div>
     <div class="prose rv rv-d1">{''.join(f'<p>{e(t)}</p>' for t in who)}</div>
   </div>
+  {video_block()}
   <div class="stats rv" style="margin-top:clamp(60px,8vw,120px)">
     <div class="stat"><b><span data-count="25">25</span>+</b><span>Years of industry experience</span></div>
     <div class="stat"><b><span data-count="1000">1,000</span>+</b><span>Projects delivered</span></div>
@@ -506,7 +516,7 @@ def about():
 <section class="section"><div class="wrap split top">
   <div class="prose rv">{''.join(f'<p>{e(t)}</p>' for t in who)}</div>
   <div class="img-frame rv rv-d1"><img src="/assets/img/aboutus.webp" alt="CVS team" loading="lazy" width="717" height="613"></div>
-</div></section>
+</div><div class="wrap">{video_block()}</div></section>
 <section class="section-sm rule"><div class="wrap"><div class="cards-3">{''.join(f'<div class="vcard rv rv-d{i}"><span class="n">0{i + 1}</span><h3>{t}</h3><p>{e(d)}</p></div>' for i, (t, d) in enumerate(vmc))}</div></div></section>
 <section class="section dark grid-bg"><div class="wrap">
   <div class="section-head"><div class="rv"><span class="eyebrow">Why CVS</span><h2 class="h-lg">3 key advantages that make a real impact</h2></div></div>
@@ -516,16 +526,73 @@ def about():
     layout('/about/', 'About Us | Central Ventilation Systems', who[0], body, '/about/')
 
 
+CERT_BODIES = [
+    ('ul', 'UL', 'ul-classified-life-safety-dampers-logo0-m.png', 'Underwriters Laboratories. Fire and smoke dampers are UL classified to UL 555 and UL 555S.'),
+    ('certifire', 'Certifire', 'Non-coated-fire_resisting-ductwork-logo0-m.png', 'Independent third-party certification of fire-resistance performance.'),
+    ('intertek', 'Intertek', 'sound-attenuators-logo1-m.png', 'Independent testing, inspection and product certification.'),
+    ('amca', 'AMCA', 'control-dampers-logo0-c.png', 'Air Movement and Control Association: certified air performance, air leakage and water penetration ratings.'),
+    ('mpa', 'MPA · iBMB', '', 'Fire testing by MPA Braunschweig (iBMB), Germany, for smoke exhaust fans.'),
+    ('ulc', 'ULC', 'smoke-control-logo2-m.png', 'Underwriters Laboratories of Canada listing.'),
+    ('ahri', 'AHRI', 'vav-boxes-logo0-c.png', 'Air-Conditioning, Heating and Refrigeration Institute certification, in progress.'),
+    ('smacna', 'SMACNA · DW/144', 'hvac-ducts-logo0-c.png', 'Sheet metal ductwork built to SMACNA and DW/144 construction standards.'),
+]
+CERT_PRODUCTS = [
+    ('Non-coated-fire_resisting-ductwork', 'Non-coated fire-resisting ductwork', 'non-coated-fire-rated-ductwork', ('certifire', 'ul')),
+    ('ul-classified-life-safety-dampers', 'UL classified life safety dampers', 'life-safety-dampers', ('ul',)),
+    ('sound-attenuators', 'Sound attenuators', 'sound-attenuators', ('certifire', 'intertek')),
+    ('novenco-fans', 'NOVENCO fans', 'fans', ('amca', 'mpa')),
+    ('smoke-control', 'Smoke control & kitchen exhaust grease duct insulation', 'kitchen-exhaust-grease-duct-insulation', ('intertek', 'ul', 'ulc')),
+    ('control-dampers', 'Control dampers', 'commercial-control-dampers', ('amca',)),
+    ('louvers', 'Louvers', 'louvers', ('amca',)),
+    ('vav-boxes', 'VAV boxes', 'vav-boxes', ('ahri',)),
+    ('hvac-ducts', 'HVAC ductwork', 'hvac-ductwork', ('smacna',)),
+]
+STANDARDS = [
+    ('UL', 'Underwriters Laboratories', 'US safety science body. Fire and smoke dampers are tested and classified to UL 555 and UL 555S.'),
+    ('AMCA', 'Air Movement and Control Association', 'Certifies the performance of fans, dampers and louvers: airflow, leakage and water rejection.'),
+    ('BS', 'British Standards', 'UK standards, including BS 476 fire tests for fire-resisting ductwork.'),
+    ('EN', 'European Standards', 'European norms, including EN 1366 fire-resistance tests for ducts and dampers.'),
+    ('NFPA', 'National Fire Protection Association', 'US fire codes, including NFPA 90A for air systems and NFPA 96 for kitchen grease ducts.'),
+    ('IBC', 'International Building Code', 'The model building code that sets where fire and smoke dampers are required.'),
+    ('ASFP', 'Association for Specialist Fire Protection', 'UK guidance on fire-resisting ductwork and passive fire protection.'),
+    ('SMACNA', 'Sheet Metal & Air Conditioning Contractors', 'US construction standards for sheet metal ductwork.'),
+    ('DW144', 'DW/144 specification', 'The UK specification for sheet metal ductwork construction.'),
+]
+
+
 def certifications():
-    names = [x['v'] for x in blocks('certifications') if x['t'] == 'h2' and x['v'] != 'Certifications and Quality Assurance']
     qa = paras_after('certifications', 'Certifications and Quality Assurance')
-    cards = ''.join(f'<div class="cert rv rv-d{i % 3}"><div class="im"><img src="{img_before("certifications", n)}" alt="{e(n.title())} certifications" loading="lazy"></div><h3>{e(n)}</h3></div>' for i, n in enumerate(names))
+    bname = {k: n for k, n, _, _ in CERT_BODIES}
+    count = {k: sum(k in t for *_, t in CERT_PRODUCTS) for k, *_ in CERT_BODIES}
+    chips = (f'<button class="cb on" data-body="all" data-desc="Every CVS product family is independently tested and certified. Select a certification body to see which products carry it.">'
+             f'<span class="cb-logo"><b>All</b></span><span class="cb-n">{len(CERT_PRODUCTS)} product families</span></button>')
+    for k, n, logo, d in CERT_BODIES:
+        mark = f'<img src="/assets/img/cert/{logo}" alt="{e(n)}" class="{"mono" if logo.endswith("-m.png") else "col"}">' if logo else f'<b>{e(n)}</b>'
+        chips += f'<button class="cb" data-body="{k}" data-desc="{e(d)}"><span class="cb-logo">{mark}</span><span class="cb-n">{e(n)} · {count[k]}</span></button>'
+    cards = ''
+    for i, (tile, name, slug, tags) in enumerate(CERT_PRODUCTS):
+        logos = ''.join(f'<img src="/assets/img/cert/{f.name}" alt="" class="{"mono" if f.stem.endswith("-m") else "col"}" loading="lazy">'
+                        for f in sorted((ROOT / 'assets' / 'img' / 'cert').glob(f'{tile}-logo*')))
+        cards += (f'<a class="cc rv rv-d{i % 3}" href="/products/{slug}/" data-bodies="{" ".join(tags)}"><span class="cc-n">{i + 1:02d}</span>'
+                  f'<div class="cc-im"><img src="/assets/img/cert/{tile}.webp" alt="{e(name)}" loading="lazy"></div>'
+                  f'<h3>{e(name)}</h3><div class="cc-logos">{logos}</div>'
+                  f'<div class="cc-tags">{"".join(f"<span>{e(bname[t])}</span>" for t in tags)}</div></a>')
+    stds = ''.join(f'<div class="std rv rv-d{i % 3}"><b>{c}</b><h3>{e(n)}</h3><p>{e(d)}</p></div>' for i, (c, n, d) in enumerate(STANDARDS))
     body = f'''{page_hero('Certifications', 'Tested. Approved. Certified.', 'UL · AMCA · BS · EN · NFPA · IBC · ASFP · SMACNA · DW144', [('/', 'Home'), (None, 'Certifications')], '/assets/img/certificatios-and-quality-assurance.webp')}
 <section class="section"><div class="wrap split top">
   <div class="rv"><span class="eyebrow">Quality assurance</span><h2 class="h-lg" style="margin-top:14px">Certifications and quality assurance</h2></div>
   <div class="prose rv rv-d1">{''.join(f'<p>{e(t)}</p>' for t in qa)}</div></div></section>
-<section class="section-sm rule"><div class="wrap"><div class="cards-3">{cards}</div></div></section>
-<section class="section-sm"><div class="wrap"><div class="img-frame rv"><img src="/assets/img/certificatios-and-quality-assurance.webp" alt="Certifications and quality assurance" loading="lazy"></div></div></section>
+<section class="section-sm rule certs" data-certs><div class="wrap">
+  <div class="section-head"><div class="rv"><span class="eyebrow">Interactive</span><h2 class="h-lg">Who certifies what</h2>
+    <p class="lead">Select a certification body to see which CVS product families carry its mark.</p></div></div>
+  <div class="cb-row rv">{chips}</div>
+  <p class="cb-desc" aria-live="polite">Every CVS product family is independently tested and certified. Select a certification body to see which products carry it.</p>
+  <div class="cc-grid">{cards}</div>
+</div></section>
+<section class="section rule"><div class="wrap">
+  <div class="section-head"><div class="rv"><span class="eyebrow">Explained</span><h2 class="h-lg">The standards behind every product</h2></div></div>
+  <div class="std-grid">{stds}</div>
+</div></section>
 {cta()}'''
     layout('/certifications/', 'Certifications | Central Ventilation Systems', qa[0], body, '/certifications/')
 
@@ -538,7 +605,7 @@ def infrastructure():
     vals = [(t, paras_after('infrastructure', t)[-1]) for t in ('Quality Consistency', 'Relationship Orientation', 'Integrity', 'Innovation & technology')]
     vals[0] = ('Quality Consistency', [x['v'] for i, x in enumerate(blocks('infrastructure')) if x['t'] == 'p' and x['v'].startswith('At CVS, every care')][0])
     auto = paras_after('infrastructure', 'Empowered by automation and smart technology')
-    fac = ''.join(f'<div class="fac rv rv-d{i % 3}" style="background:#fff;border-color:var(--line)"><div class="im"><img src="{img_before("infrastructure", h)}" alt="" loading="lazy" width="440" height="330"></div><div class="bd"><small style="color:var(--orange)">{city}</small><h3>{e(h)}</h3></div></div>' for i, (c, city, h) in enumerate(FACILITIES))
+    fac = ''.join(f'<div class="fac rv rv-d{i % 3}"><div class="im"><img src="{img_before("infrastructure", h)}" alt="" loading="lazy" width="440" height="330"></div><div class="bd"><small style="color:var(--orange)">{city}</small><h3>{e(h)}</h3></div></div>' for i, (c, city, h) in enumerate(FACILITIES))
     body = f'''{page_hero('Infrastructure', 'Delivering excellence', intro_h, [('/', 'Home'), (None, 'Infrastructure')], '/assets/img/quality-consistency.webp')}
 <section class="section"><div class="wrap split top"><div class="rv"><span class="eyebrow">Engineering excellence</span><h2 class="h-lg" style="margin-top:14px">25 years of investment in world-class infrastructure</h2></div>
   <div class="prose rv rv-d1">{''.join(f'<p>{e(t)}</p>' for t in intro)}</div></div></section>
@@ -567,10 +634,49 @@ MEDIA_T = "What's happening"
 CONTACT_T = "Let's build something safer"
 
 
+MEDIA_CATS = [('awards', 'Awards'), ('events', 'Events'), ('partnerships', 'Partnerships')]
+AWARDS = ['CIBSE 2024 · Manufacturer of the Year', 'MEP Middle East · Highly Commended Supplier of the Year',
+          'NOVENCO · Embodied Carbon Initiative, Highly Commended', 'MEP Awards 2023', 'Executive of the Year · Manufacturer & Supplier']
+
+
+def tidy(t):
+    return t.replace('hashtag #', '#').replace('hashtag#', '#')
+
+
+def media_cat(title):
+    t = title.lower()
+    if 'agreement' in t or 'partnered' in t and 'sponsor' not in t:
+        return 'partnerships'
+    if 'seminar' in t or 'exhibition' in t or 'sponsor' in t:
+        return 'events'
+    return 'awards'
+
+
 def media():
     n = news_items()
+    cname = dict(MEDIA_CATS)
+    cats = [media_cat(x['title']) for x in n]
+    chips = f'<button class="fchip on" data-mcat="all">All · {len(n)}</button>' + ''.join(
+        f'<button class="fchip" data-mcat="{k}">{v} · {cats.count(k)}</button>' for k, v in MEDIA_CATS)
+    tiles = ''
+    for i, (x, c) in enumerate(zip(n, cats)):
+        tiles += (f'<button class="mn{" big" if i == 0 else ""} rv rv-d{i % 3}" data-mcat="{c}" data-i="{i}" aria-label="{e(tidy(x["title"]))}">'
+                  f'<img src="{x["img"]}" alt="" loading="{"eager" if i < 3 else "lazy"}"><span class="mn-shade"></span>'
+                  f'<span class="mn-meta"><span class="mn-cat">{cname[c]}</span><span class="mn-t">{e(tidy(x["title"]))}</span>'
+                  f'<span class="mn-more">Read story {I("arrow")}</span></span>'
+                  f'<span class="mn-body" hidden>{"".join(f"<p>{e(tidy(t))}</p>" for t in x["text"])}</span></button>')
+    ticker = ''.join(f'<span>{e(a)}</span>' for a in AWARDS * 2)
     body = f'''{page_hero('Media', MEDIA_T, 'Awards, events, partnerships and news from Central Ventilation Systems.', [('/', 'Home'), (None, 'Media')], '/assets/img/seminar-on-kitchen-exhaust-grease-ducts.webp')}
-<section class="section rule"><div class="wrap"><div class="news">{''.join(news_card(x, i) for i, x in enumerate(n))}</div></div></section>{cta()}'''
+<div class="awards-tick" aria-label="Awards and recognition"><div class="awards-track">{ticker}</div></div>
+<section class="section-sm media-wall" data-media><div class="wrap">
+  <div class="section-head"><div class="rv"><span class="eyebrow">Newsroom</span><h2 class="h-lg">Recognition, events &amp; partnerships</h2></div>
+    <div class="chips rv" style="margin:0">{chips}</div></div>
+  <div class="mn-grid">{tiles}</div>
+</div>
+<dialog class="mbox" aria-label="News story"><button class="mbox-x" aria-label="Close">{I("x")}</button>
+  <div class="mbox-in"><div class="mbox-im"><img alt=""></div><div class="mbox-bd"><span class="mn-cat"></span><h3></h3><div class="mbox-text"></div>
+  <div class="mbox-nav"><button data-step="-1" aria-label="Previous story">{I("left")}</button><span class="mbox-n mono"></span><button data-step="1" aria-label="Next story">{I("arrow")}</button></div></div></div></dialog>
+</section>{cta()}'''
     layout('/media/', 'Media | Central Ventilation Systems', 'News, awards and events from Central Ventilation Systems.', body, '/media/')
 
 
