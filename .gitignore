@@ -1,0 +1,6 @@
+.DS_Store
+tools/
+export/
+__pycache__/
+_src/img_original/
+_src/pages/
