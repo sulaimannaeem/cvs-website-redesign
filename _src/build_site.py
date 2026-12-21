@@ -512,7 +512,7 @@ def about():
     who = paras_after('about-us', 'Who we are & What we Do')
     vmc = [(t, paras_after('about-us', t)[0]) for t in ('Vision', 'Mission', 'Core Attributes')]
     adv = paras_after('about-us', '3 Key advantages that make a real impact')
-    body = f'''{page_hero('About us', 'Who we are &amp; what we do', 'Certified air distribution, air control, and passive fire protection solutions for the HVAC industry.', [('/', 'Home'), (None, 'About')], '/assets/img/hero-about.webp')}
+    body = f'''{page_hero('About us', 'Who we are &amp; what we do', 'Certified air distribution, air control, and passive fire protection solutions for the HVAC industry.', [('/', 'Home'), (None, 'About')], '/assets/img/hero-about-2.webp')}
 <section class="section"><div class="wrap split top">
   <div class="prose rv">{''.join(f'<p>{e(t)}</p>' for t in who)}</div>
   <div class="img-frame rv rv-d1"><img src="/assets/img/aboutus.webp" alt="CVS team" loading="lazy" width="717" height="613"></div>
@@ -578,7 +578,7 @@ def certifications():
                   f'<h3>{e(name)}</h3><div class="cc-logos">{logos}</div>'
                   f'<div class="cc-tags">{"".join(f"<span>{e(bname[t])}</span>" for t in tags)}</div></a>')
     stds = ''.join(f'<div class="std rv rv-d{i % 3}"><b>{c}</b><h3>{e(n)}</h3><p>{e(d)}</p></div>' for i, (c, n, d) in enumerate(STANDARDS))
-    body = f'''{page_hero('Certifications', 'Tested. Approved. Certified.', 'UL · AMCA · BS · EN · NFPA · IBC · ASFP · SMACNA · DW144', [('/', 'Home'), (None, 'Certifications')], '/assets/img/hero-certifications.webp')}
+    body = f'''{page_hero('Certifications', 'Tested. Approved. Certified.', 'UL · AMCA · BS · EN · NFPA · IBC · ASFP · SMACNA · DW144', [('/', 'Home'), (None, 'Certifications')], '/assets/img/hero-certifications-2.webp')}
 <section class="section"><div class="wrap split top">
   <div class="rv"><span class="eyebrow">Quality assurance</span><h2 class="h-lg" style="margin-top:14px">Certifications and quality assurance</h2></div>
   <div class="prose rv rv-d1">{''.join(f'<p>{e(t)}</p>' for t in qa)}</div></div></section>
@@ -606,7 +606,7 @@ def infrastructure():
     vals[0] = ('Quality Consistency', [x['v'] for i, x in enumerate(blocks('infrastructure')) if x['t'] == 'p' and x['v'].startswith('At CVS, every care')][0])
     auto = paras_after('infrastructure', 'Empowered by automation and smart technology')
     fac = ''.join(f'<div class="fac rv rv-d{i % 3}"><div class="im"><img src="{img_before("infrastructure", h)}" alt="" loading="lazy" width="440" height="330"></div><div class="bd"><small style="color:var(--orange)">{city}</small><h3>{e(h)}</h3></div></div>' for i, (c, city, h) in enumerate(FACILITIES))
-    body = f'''{page_hero('Infrastructure', 'Delivering excellence', intro_h, [('/', 'Home'), (None, 'Infrastructure')], '/assets/img/hero-infrastructure.webp')}
+    body = f'''{page_hero('Infrastructure', 'Delivering excellence', intro_h, [('/', 'Home'), (None, 'Infrastructure')], '/assets/img/hero-infrastructure-2.webp')}
 <section class="section"><div class="wrap split top"><div class="rv"><span class="eyebrow">Engineering excellence</span><h2 class="h-lg" style="margin-top:14px">25 years of investment in world-class infrastructure</h2></div>
   <div class="prose rv rv-d1">{''.join(f'<p>{e(t)}</p>' for t in intro)}</div></div></section>
 <section class="section-sm rule"><div class="wrap"><div class="section-head"><div class="rv"><span class="eyebrow">Facilities</span><h2 class="h-lg">Our manufacturing facilities</h2><p class="lead">{e(mf[0])}</p></div></div>
