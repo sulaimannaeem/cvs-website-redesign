@@ -1,10 +1,10 @@
 COORDS = {'United Arab Emirates': '25.33° N  55.42° E', 'Saudi Arabia': '26.42° N  50.10° E', 'Qatar': '25.29° N  51.53° E', 'Egypt': '28.11° N  30.75° E'}
 
 CHAPTERS = [
-    dict(slug='non-coated-fire-rated-ductwork', fam='Passive Fire Protection', title='SAFE4 Fire-Resisting Ductwork', img='non-coated-fire-resisting-ductwork-product.webp',
+    dict(slug='non-coated-fire-rated-ductwork', fam='Passive Fire Protection', title='SAFE4 Fire-Resisting Ductwork', img='safe4-ductwork-studio.webp',
          text='A non-coated system for multi-compartment and single-compartment installations, including smoke extracts, kitchen extracts, pressurization and ventilation systems.',
          specs=[('4 HRS', 'Stability & integrity'), ('3 HRS', 'Insulation, up to'), ('1100 °C', 'Rated temperature')], tick='BS 476-24 · EN 1366-1/-8/-9'),
-    dict(slug='life-safety-dampers', fam='Life Safety Dampers', title='UL Classified Life Safety Dampers', img='ul-classified-life-safety-dampers-product.webp',
+    dict(slug='life-safety-dampers', fam='Life Safety Dampers', title='UL Classified Life Safety Dampers', img='life-safety-damper-studio.webp',
          text='Fire, smoke, combination fire & smoke, corridor and ceiling dampers designed to prevent the spread of flame and smoke through ductwork and building openings.',
          specs=[('1½ / 3 HR', 'Fire endurance ratings'), ('4000 FPM', 'Smoke damper velocity'), ('Class I', 'Leakage rating')], tick='UL 555 · UL 555S · NFPA 90A'),
     dict(slug='fans', fam='Fans & Air Movement', title='NOVENCO® Fans', img='cut/Axial-Fans.webp',

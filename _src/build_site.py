@@ -90,7 +90,7 @@ def header(active):
     mlinks = ''.join(f'<a href="{u}">{t}</a>' for u, t in [('/products/', 'Products')] + NAV + [('/careers/', 'Careers'), ('/contact/', 'Contact')])
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap bar">
-  <a class="logo" href="/" aria-label="Central Ventilation Systems – home"><img src="/assets/img/cvs-logo-white.png" alt="CVS" width="161" height="56"></a>
+  <a class="logo" href="/" aria-label="Central Ventilation Systems – home"><img src="/assets/img/cvs-logo-tagline.png" alt="CVS" width="161" height="56"></a>
   <nav class="nav" aria-label="Main">
     <div class="has-mega"><button aria-expanded="false" aria-haspopup="true">Products {I("chev", "chev")}</button>{mega()}</div>
     {links}
@@ -110,7 +110,7 @@ def footer():
     pl2 = ''.join(f'<li><a href="/products/{p["slug"]}/">{e(p["name"])}</a></li>' for p in top[8:])
     return f'''<footer class="site-footer"><div class="wrap">
   <div class="foot-top">
-    <div class="foot-brand"><a class="foot-logo" href="/" aria-label="Central Ventilation Systems – home"><img src="/assets/img/cvs-logo-white.png" alt="CVS – Your Reliable HVAC Partner" width="760" height="261" loading="lazy"></a>
+    <div class="foot-brand"><a class="foot-logo" href="/" aria-label="Central Ventilation Systems – home"><img src="/assets/img/cvs-logo-tagline.png" alt="CVS – Your Reliable HVAC Partner" width="760" height="264" loading="lazy"></a>
       <p style="max-width:34ch">Certified air distribution, air control, and passive fire protection solutions. Family-owned, with over 25 years of industry experience.</p>
       <p style="margin-top:18px"><a href="mailto:sales@cvshvac.com" style="color:#fff">sales@cvshvac.com</a><br><a href="tel:+97165336355">+971 6 533 6355</a></p></div>
     <div><h4>Products</h4><ul>{pl}</ul></div>
@@ -274,10 +274,10 @@ def news_card(n, i):
 COORDS = {'United Arab Emirates': '25.33° N  55.42° E', 'Saudi Arabia': '26.42° N  50.10° E', 'Qatar': '25.29° N  51.53° E', 'Egypt': '28.11° N  30.75° E'}
 
 CHAPTERS = [
-    dict(slug='non-coated-fire-rated-ductwork', fam='Passive Fire Protection', title='SAFE4 Fire-Resisting Ductwork', img='non-coated-fire-resisting-ductwork-product.webp',
+    dict(slug='non-coated-fire-rated-ductwork', fam='Passive Fire Protection', title='SAFE4 Fire-Resisting Ductwork', img='safe4-ductwork-studio.webp',
          text='A non-coated system for multi-compartment and single-compartment installations, including smoke extracts, kitchen extracts, pressurization and ventilation systems.',
          specs=[('4 HRS', 'Stability & integrity'), ('3 HRS', 'Insulation, up to'), ('1100 °C', 'Rated temperature')], tick='BS 476-24 · EN 1366-1/-8/-9'),
-    dict(slug='life-safety-dampers', fam='Life Safety Dampers', title='UL Classified Life Safety Dampers', img='ul-classified-life-safety-dampers-product.webp',
+    dict(slug='life-safety-dampers', fam='Life Safety Dampers', title='UL Classified Life Safety Dampers', img='life-safety-damper-studio.webp',
          text='Fire, smoke, combination fire & smoke, corridor and ceiling dampers designed to prevent the spread of flame and smoke through ductwork and building openings.',
          specs=[('1½ / 3 HR', 'Fire endurance ratings'), ('4000 FPM', 'Smoke damper velocity'), ('Class I', 'Leakage rating')], tick='UL 555 · UL 555S · NFPA 90A'),
     dict(slug='fans', fam='Fans & Air Movement', title='NOVENCO® Fans', img='cut/Axial-Fans.webp',

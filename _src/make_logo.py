@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / '_src' / 'img_original' / 'cvs-logo-white.png'
-OUT = ROOT / 'site' / 'assets' / 'img' / 'cvs-logo-white.png'
+OUT = ROOT / 'site' / 'assets' / 'img' / 'cvs-logo-tagline.png'
 TAG = 'YOUR RELIABLE HVAC PARTNER'
 FONT = '/System/Library/Fonts/Avenir Next.ttc'
 
