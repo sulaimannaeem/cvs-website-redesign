@@ -66,11 +66,11 @@ def I(name, cls=''):
         'server': '<rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/>',
         'leaf': '<path d="M11 20A7 7 0 0 1 4 13c0-6 6-9 16-9 0 10-3 16-9 16z"/><path d="M4 20c4-4 7-6 11-8"/>',
     }
-    return f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{paths[name]}</svg>'
+    return f'<svg class="{cls} ic-{name}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{paths[name]}</svg>'
 
 
 # ------------------------------------------------------------------ layout
-NAV = [('/about/', 'About'), ('/projects/', 'Projects'), ('/certifications/', 'Certifications'), ('/infrastructure/', 'Infrastructure'), ('/media/', 'Media')]
+NAV = [('/product-lab/', 'Product Lab'), ('/about/', 'About'), ('/projects/', 'Projects'), ('/certifications/', 'Certifications'), ('/infrastructure/', 'Infrastructure'), ('/media/', 'Media')]
 
 
 def mega():
@@ -90,17 +90,18 @@ def header(active):
     mlinks = ''.join(f'<a href="{u}">{t}</a>' for u, t in [('/products/', 'Products')] + NAV + [('/careers/', 'Careers'), ('/contact/', 'Contact')])
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap bar">
-  <a class="logo" href="/" aria-label="Central Ventilation Systems – home"><img src="/assets/img/cvs-logo-main.png" alt="CVS" width="117" height="40"></a>
+  <a class="logo" href="/" aria-label="Central Ventilation Systems – home"><img src="/assets/img/cvs-logo-white.png" alt="CVS" width="117" height="40"></a>
   <nav class="nav" aria-label="Main">
     <div class="has-mega"><button aria-expanded="false" aria-haspopup="true">Products {I("chev", "chev")}</button>{mega()}</div>
     {links}
   </nav>
   <div class="header-cta">
+    <a class="lang-switch" href="__ALT__" hreflang="ar" lang="ar">عربي</a>
     <a class="btn btn-sm" href="/contact/">Contact</a>
     <button class="menu-toggle" aria-label="Menu" aria-expanded="false">{I("menu")}</button>
   </div>
 </div></header>
-<nav class="mobile-nav" aria-label="Menu">{mlinks}<a class="btn btn-primary" href="/contact/">Get in touch {I("arrow")}</a></nav><div class="menu-scrim"></div>'''
+<nav class="mobile-nav" aria-label="Menu">{mlinks}<a class="lang-switch" href="__ALT__" hreflang="ar" lang="ar">عربي</a><a class="btn btn-primary" href="/contact/">Get in touch {I("arrow")}</a></nav><div class="menu-scrim"></div>'''
 
 
 def footer():
@@ -109,7 +110,7 @@ def footer():
     pl2 = ''.join(f'<li><a href="/products/{p["slug"]}/">{e(p["name"])}</a></li>' for p in top[8:])
     return f'''<footer class="site-footer"><div class="wrap">
   <div class="foot-top">
-    <div class="foot-brand"><img src="/assets/img/footer-white-logo.png" alt="Central Ventilation Systems" loading="lazy">
+    <div class="foot-brand"><a class="foot-logo" href="/" aria-label="Central Ventilation Systems – home"><img src="/assets/img/cvs-logo-white.png" alt="CVS – Your Reliable HVAC Partner" width="760" height="261" loading="lazy"></a>
       <p style="max-width:34ch">Certified air distribution, air control, and passive fire protection solutions. Family-owned, with over 25 years of industry experience.</p>
       <p style="margin-top:18px"><a href="mailto:sales@cvshvac.com" style="color:#fff">sales@cvshvac.com</a><br><a href="tel:+97165336355">+971 6 533 6355</a></p></div>
     <div><h4>Products</h4><ul>{pl}</ul></div>
@@ -118,7 +119,6 @@ def footer():
       <h4 style="margin-top:28px">Our presence</h4><p style="margin:0">Manufacturing: U.A.E · K.S.A · Qatar · Egypt<br>Distributors: Kuwait · Oman · Bahrain · Canada</p></div>
   </div>
   <div class="foot-bottom"><span>© <span data-year>2026</span> – Central Ventilation Systems. All rights reserved.</span><span>UL · AMCA · BS · EN · NFPA · IBC · ASFP · SMACNA · DW144</span></div>
-  <div class="foot-big" aria-hidden="true">Central Ventilation</div>
 </div></footer>'''
 
 
@@ -140,12 +140,14 @@ def layout(path, title, desc, body, active='', scripts=('main',), preload=None):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="/assets/css/style.css?v={VER}">{pre}
+<link rel="alternate" hreflang="en" href="{path}"><link rel="alternate" hreflang="ar" href="/ar{path}">
 {sc}
 </head><body>
 {header(active)}
 <main id="main">{body}</main>
 {footer()}
 </body></html>'''
+    full = full.replace('__ALT__', '/ar' + path)
     out = ROOT / path.strip('/') / 'index.html' if path != '/' else ROOT / 'index.html'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(full)
@@ -219,7 +221,7 @@ def explorer_block(dark=True):
     return f'''<div class="explorer">
   <div class="bld-wrap rv"><span class="bld-hint"><i></i>Tap a hotspot</span>{building_svg()}</div>
   <aside class="zone-panel rv rv-d1" aria-live="polite"><div class="zone-tabs"></div><h3>Roof &amp; Plant Room</h3><p></p><div class="zone-list"></div>
-  <a class="link-arrow" href="/products/" style="margin-top:auto;padding-top:22px">See the full product range {I("arrow")}</a></aside>
+  <a class="link-arrow" href="/product-lab/" style="margin-top:auto;padding-top:22px">Open the full Product Lab {I("arrow")}</a></aside>
 </div>'''
 
 
@@ -327,8 +329,8 @@ def home():
     dist = ''.join(f'<span class="d">{c}</span>' for c in ['Kuwait', 'Oman', 'Bahrain', 'Canada'])
     body = f'''
 <section class="hero">
-  <canvas id="airflow" aria-hidden="true"></canvas>
-  <div class="hero-bg"><img src="/assets/img/hero-building.webp" srcset="/assets/img/hero-building-1280.webp 1280w, /assets/img/hero-building.webp 2560w" sizes="100vw" alt="Cutaway of a high-rise showing CVS fire-rated ductwork, fire dampers containing a fire, and smoke exhaust fans on the roof" width="2560" height="1440" fetchpriority="high"></div>
+    <canvas id="airflow" aria-hidden="true"></canvas>
+  <div class="hero-bg"><img src="/assets/img/hero-airflow.webp" srcset="/assets/img/hero-airflow-1280.webp 1280w, /assets/img/hero-airflow.webp 2560w" sizes="100vw" alt="" width="2560" height="1440" fetchpriority="high"></div>
   <div class="hero-tag"><span class="mono">K.S.A · U.A.E · Qatar · Egypt</span><span class="mono" style="color:var(--faint)">UL · AMCA · BS · EN · NFPA</span></div>
   <div class="wrap hero-inner">
     <span class="eyebrow">Central Ventilation Systems</span>
@@ -395,7 +397,7 @@ def home():
 {cta()}
 {DRAWER}'''
     layout('/', 'Central Ventilation Systems | Fire Resisting Ductwork, Life Safety Dampers & Smoke Exhaust Fans',
-           who[0], body, '/', ('main', 'explorer'), '/assets/img/hero-building.webp')
+           who[0], body, '/', ('main', 'explorer'), '/assets/img/hero-airflow.webp')
 
 
 def products_index():
@@ -467,7 +469,7 @@ def product_page(p):
   <div class="split" style="margin-top:36px">
     <div><span class="eyebrow">{e(p['family'])}</span><h1>{e(p['name'])}</h1><p class="lead">{e(lead)}</p>
       <div class="hero-ctas" style="animation:none"><a class="btn btn-primary" href="/contact/?product={e(p['name'])}">Request a quote {I("arrow")}</a>
-      {f'<a class="btn btn-ghost" href="{e(brochure["url"])}" target="_blank" rel="noopener">Download brochure</a>' if brochure else (f'<a class="btn btn-ghost" href="#documents">View documents</a>' if p['docs'] else '')}</div>
+      {f'<a class="btn btn-ghost" href="{e(brochure["url"])}" target="_blank" rel="noopener">Download brochure</a>' if brochure else (f'<a class="btn btn-ghost" href="#documents">View documents</a>' if p['docs'] else '')}{f'<a class="btn btn-ghost" href="/product-lab/#p={p["slug"]}">See where it goes</a>' if not p['children'] else ''}</div>
       <div class="quick-facts">{''.join(f'<div><b>{n}</b><span>{t}</span></div>' for n, t in stats if n)}</div></div>
     <div class="prod-visual"><span class="ring"></span><span class="ring r2"></span>{f'<img class="brand" src="{img(p["brand"])}" alt="">' if p['brand'] else ''}<img class="main" src="{cut(p['image'])}" alt="{e(p['name'])}" width="400" height="400" data-parallax>
       {f'<span class="badge"><b>{total_docs:02d}</b>Downloads available</span>' if total_docs else ''}</div>
@@ -625,6 +627,10 @@ def not_found():
 
 if __name__ == '__main__':
     build_data()
+    import lab
+    lab.page(P, BY, e, cut, I, FAM_COLOR, layout)
     home(); products_index(); about(); certifications(); infrastructure(); projects(); media(); careers(); contact(); not_found()
     for p in P: product_page(p)
+    import i18n
+    i18n.build()
     print('built', sum(1 for _ in ROOT.rglob('*.html')), 'pages')

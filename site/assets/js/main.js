@@ -129,7 +129,7 @@
     addEventListener('pointerup', () => { down = false; setTimeout(() => r.classList.remove('dragging'), 0); });
     const ctl = r.closest('section')?.querySelector('.rail-ctrl');
     if (ctl) {
-      const by = dir => r.scrollBy({ left: dir * r.clientWidth * .8, behavior: 'smooth' });
+      const by = dir => r.scrollBy({ left: dir * (document.dir === 'rtl' ? -1 : 1) * r.clientWidth * .8, behavior: 'smooth' });
       ctl.children[0].addEventListener('click', () => by(-1));
       ctl.children[1].addEventListener('click', () => by(1));
     }

@@ -55,8 +55,8 @@ def home():
     dist = ''.join(f'<span class="d">{c}</span>' for c in ['Kuwait', 'Oman', 'Bahrain', 'Canada'])
     body = f'''
 <section class="hero">
-  <canvas id="airflow" aria-hidden="true"></canvas>
-  <div class="hero-bg"><img src="/assets/img/hero-building.webp" srcset="/assets/img/hero-building-1280.webp 1280w, /assets/img/hero-building.webp 2560w" sizes="100vw" alt="Cutaway of a high-rise showing CVS fire-rated ductwork, fire dampers containing a fire, and smoke exhaust fans on the roof" width="2560" height="1440" fetchpriority="high"></div>
+    <canvas id="airflow" aria-hidden="true"></canvas>
+  <div class="hero-bg"><img src="/assets/img/hero-airflow.webp" srcset="/assets/img/hero-airflow-1280.webp 1280w, /assets/img/hero-airflow.webp 2560w" sizes="100vw" alt="" width="2560" height="1440" fetchpriority="high"></div>
   <div class="hero-tag"><span class="mono">K.S.A · U.A.E · Qatar · Egypt</span><span class="mono" style="color:var(--faint)">UL · AMCA · BS · EN · NFPA</span></div>
   <div class="wrap hero-inner">
     <span class="eyebrow">Central Ventilation Systems</span>
@@ -123,4 +123,4 @@ def home():
 {cta()}
 {DRAWER}'''
     layout('/', 'Central Ventilation Systems | Fire Resisting Ductwork, Life Safety Dampers & Smoke Exhaust Fans',
-           who[0], body, '/', ('main', 'explorer'), '/assets/img/hero-building.webp')
+           who[0], body, '/', ('main', 'explorer'), '/assets/img/hero-airflow.webp')
