@@ -17,3 +17,8 @@ Translations live in `_src/i18n/ar.json`. After changing English copy:
 2. Translate them into `_src/i18n/done/ar_*.json` (`{"id": "arabic"}`), following `_src/i18n/GLOSSARY.md`.
 3. Rebuild. Untranslated strings fall back to English and are listed in `_src/i18n/missing.txt`.
 Document titles (PDFs) stay in English. Hand-written overrides, such as the homepage headline, are in `OVERRIDES` in `i18n.py`.
+
+## Publishing (GitHub Pages)
+Live at https://sulaimannaeem.github.io/cvs-website-redesign/ (served from the `gh-pages` branch).
+Pages serves the site under `/cvs-website-redesign/`, so publish the rewritten copy rather than `site/` itself:
+`python3 _src/deploy_pages.py /cvs-website-redesign _pages`, then commit the contents of `_pages/` to the `gh-pages` branch and push.
