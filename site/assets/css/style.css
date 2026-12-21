@@ -607,3 +607,18 @@ section{position:relative}
 .drawer-head small{color:var(--c,var(--dim))}
 .seg button.on,.fchip.on{background:var(--orange);border-color:var(--orange);color:#000}
 .foot-big{-webkit-text-stroke:1px transparent;background:var(--grad);-webkit-background-clip:text;background-clip:text;opacity:.35}
+
+/* hero: full-bleed building cutaway */
+.hero::before{display:none}
+.hero-bg{position:absolute;right:0;top:52%;width:min(80vw,calc(100svh * 1.55));aspect-ratio:16/9;transform:translateY(-50%);z-index:0;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 22%),linear-gradient(0deg,transparent 0%,#000 14%,#000 85%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 22%),linear-gradient(0deg,transparent 0%,#000 14%,#000 85%,transparent 100%);mask-composite:intersect}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:right center;animation:heroZoom 24s ease-out both}
+@keyframes heroZoom{from{transform:scale(1.08);opacity:0}8%{opacity:1}to{transform:scale(1)}}
+.hero canvas{z-index:1;mix-blend-mode:screen;opacity:.55}
+.hero::after{background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.7) 30%,transparent 50%),linear-gradient(0deg,#000 0%,transparent 22%)}
+.hero-tag{display:none}
+@media (max-width:900px){
+  .hero-bg{inset:0;top:0;width:auto;aspect-ratio:auto;transform:none;-webkit-mask-image:none;mask-image:none}
+  .hero-bg img{object-position:72% center}
+  .hero::after{background:linear-gradient(0deg,#000 15%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.35)),linear-gradient(180deg,rgba(0,0,0,.6),transparent 25%)}
+}
+@media (prefers-reduced-motion:reduce){.hero-bg img{animation:none}}
