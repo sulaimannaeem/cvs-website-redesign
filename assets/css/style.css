@@ -634,6 +634,10 @@ section{position:relative}
 .foot-logo{display:block;width:clamp(200px,20vw,280px);margin:0 0 28px;opacity:.95;transition:opacity .3s}
 .foot-logo:hover{opacity:1}
 .foot-logo img{width:100%;height:auto}
+.social{display:flex;gap:10px;margin-top:22px}
+.social a{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line-2);border-radius:50%;color:var(--muted);transition:color .25s,border-color .25s,background .25s}
+.social a:hover{color:#fff;border-color:transparent;background:var(--grad)}
+.social svg{width:17px;height:17px;fill:currentColor}
 .hero canvas{opacity:.85}
 
 /* ================================================================ Product Lab */
