@@ -135,7 +135,7 @@ VIDEO_ID = 'wqoDb5BnG-c'
 
 
 def video_block(cls=''):
-    return (f'<div class="vid rv {cls}" data-yt="{VIDEO_ID}"><img src="/assets/img/empowered_by_automation.webp" alt="" loading="lazy">'
+    return (f'<div class="vid rv {cls}" data-yt="{VIDEO_ID}"><img src="/assets/img/video-poster.webp" alt="" loading="lazy">'
             f'<button class="vid-play" aria-label="Play the CVS corporate video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>'
             f'<div class="vid-cap"><span class="eyebrow">Corporate video</span><b>Inside Central Ventilation Systems</b></div></div>')
 
