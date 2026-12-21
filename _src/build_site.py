@@ -611,7 +611,7 @@ def infrastructure():
   <div class="prose rv rv-d1">{''.join(f'<p>{e(t)}</p>' for t in intro)}</div></div></section>
 <section class="section-sm rule"><div class="wrap"><div class="section-head"><div class="rv"><span class="eyebrow">Facilities</span><h2 class="h-lg">Our manufacturing facilities</h2><p class="lead">{e(mf[0])}</p></div></div>
   <div class="presence">{fac}</div></div></section>
-<section class="section"><div class="wrap split"><div class="img-frame rv"><img src="/assets/img/quality-consistency.webp" alt="" loading="lazy" width="713" height="613"></div>
+<section class="section"><div class="wrap split"><div class="img-frame rv"><img src="/assets/img/quality-consistency-2.webp" alt="Quality inspector checking galvanized ductwork" loading="lazy" width="1152" height="864"></div>
   <div class="rv rv-d1"><span class="eyebrow">Quality</span><h2 class="h-lg" style="margin:14px 0 24px">Quality consistency</h2><div class="prose">{''.join(f'<p>{e(t)}</p>' for t in qc)}</div></div></div></section>
 <section class="section dark grid-bg"><div class="wrap"><div class="section-head"><div class="rv"><span class="eyebrow">Culture</span><h2 class="h-lg" style="max-width:24ch">At the core of CVS culture lies certain principles and values that every member of CVS adheres to.</h2></div></div>
   <div class="cards-4">{''.join(f'<div class="vcard rv rv-d{i % 3}"><span class="n">0{i + 1}</span><h3>{e(t)}</h3><p>{e(d)}</p></div>' for i, (t, d) in enumerate(vals))}</div></div></section>
