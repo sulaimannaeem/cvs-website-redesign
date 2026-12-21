@@ -112,7 +112,8 @@ def footer():
   <div class="foot-top">
     <div class="foot-brand"><a class="foot-logo" href="/" aria-label="Central Ventilation Systems – home"><img src="/assets/img/cvs-logo-tagline.png" alt="CVS – Your Reliable HVAC Partner" width="760" height="264" loading="lazy"></a>
       <p style="max-width:34ch">Certified air distribution, air control, and passive fire protection solutions. Family-owned, with over 25 years of industry experience.</p>
-      <p style="margin-top:18px"><a href="mailto:sales@cvshvac.com" style="color:#fff">sales@cvshvac.com</a><br><a href="tel:+97165336355">+971 6 533 6355</a></p></div>
+      <p style="margin-top:18px"><a href="mailto:sales@cvshvac.com" style="color:#fff">sales@cvshvac.com</a><br><a href="tel:+97165336355">+971 6 533 6355</a></p>
+      {social()}</div>
     <div><h4>Products</h4><ul>{pl}</ul></div>
     <div><h4>&nbsp;</h4><ul>{pl2}<li><a href="/products/" style="color:var(--orange-2)">All products →</a></li></ul></div>
     <div><h4>Company</h4><ul>{''.join(f'<li><a href="{u}">{t}</a></li>' for u, t in NAV)}<li><a href="/careers/">Careers</a></li><li><a href="/contact/">Contact</a></li></ul>
@@ -120,6 +121,20 @@ def footer():
   </div>
   <div class="foot-bottom"><span>© <span data-year>2026</span> – Central Ventilation Systems. All rights reserved.</span><span>UL · AMCA · BS · EN · NFPA · IBC · ASFP · SMACNA · DW144</span></div>
 </div></footer>'''
+
+
+SOCIAL = [
+    ('LinkedIn', 'https://www.linkedin.com/company/central-ventilation-systems-cvs',
+     '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5c0-1.2-.02-2.73-1.66-2.73-1.67 0-1.92 1.3-1.92 2.64V21h-4z"/>'),
+    ('YouTube', 'https://www.youtube.com/@centralventilationsystemsc2810',
+     '<path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12z"/>'),
+]
+
+
+def social():
+    return '<div class="social">' + ''.join(
+        f'<a href="{u}" target="_blank" rel="noopener" aria-label="{n}" title="{n}"><svg viewBox="0 0 24 24" aria-hidden="true">{d}</svg></a>'
+        for n, u, d in SOCIAL) + '</div>'
 
 
 import time
