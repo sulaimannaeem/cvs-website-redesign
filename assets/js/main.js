@@ -172,6 +172,56 @@
     location.href = `mailto:${to}?subject=${encodeURIComponent('Website enquiry' + (d.product ? ' – ' + d.product : ''))}&body=${encodeURIComponent(body)}`;
   });
 
+  /* certifications: filter product families by certification body */
+  const certs = $('[data-certs]');
+  if (certs) {
+    const btns = $$('.cb', certs), cards = $$('.cc', certs), desc = $('.cb-desc', certs);
+    btns.forEach(b => b.addEventListener('click', () => {
+      const k = b.dataset.body;
+      btns.forEach(x => x.classList.toggle('on', x === b));
+      desc.textContent = b.dataset.desc;
+      certs.classList.toggle('filtered', k !== 'all');
+      cards.forEach(c => c.classList.toggle('hit', k === 'all' || c.dataset.bodies.split(' ').includes(k)));
+    }));
+    cards.forEach(c => c.classList.add('hit'));
+  }
+
+  /* media wall: category filter + story viewer */
+  const wall = $('[data-media]');
+  if (wall) {
+    const tiles = $$('.mn', wall), box = $('.mbox', wall), chipsM = $$('[data-mcat].fchip', wall);
+    let cur = 0;
+    const vis = () => tiles.filter(t => !t.hidden);
+    const show = i => {
+      const t = tiles[i]; cur = i;
+      $('img', box).src = $('img', t).src;
+      $('.mn-cat', box).textContent = $('.mn-cat', t).textContent;
+      $('h3', box).textContent = $('.mn-t', t).textContent;
+      $('.mbox-text', box).innerHTML = $('.mn-body', t).innerHTML;
+      const v = vis(); $('.mbox-n', box).textContent = `${String(v.indexOf(t) + 1).padStart(2, '0')} / ${String(v.length).padStart(2, '0')}`;
+    };
+    tiles.forEach((t, i) => t.addEventListener('click', () => { show(i); box.showModal(); }));
+    $$('[data-step]', box).forEach(b => b.addEventListener('click', () => {
+      const v = vis(), k = v.indexOf(tiles[cur]);
+      show(tiles.indexOf(v[(k + Number(b.dataset.step) + v.length) % v.length]));
+    }));
+    $('.mbox-x', box).addEventListener('click', () => box.close());
+    box.addEventListener('click', ev => { if (ev.target === box) box.close(); });
+    box.addEventListener('keydown', ev => { if (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft') $(`[data-step="${ev.key === 'ArrowRight' ? 1 : -1}"]`, box).click(); });
+    chipsM.forEach(c => c.addEventListener('click', () => {
+      chipsM.forEach(x => x.classList.toggle('on', x === c));
+      const k = c.dataset.mcat;
+      wall.classList.toggle('filtered', k !== 'all');
+      tiles.forEach(t => { t.hidden = k !== 'all' && t.dataset.mcat !== k; });
+    }));
+  }
+
+  /* corporate video: load YouTube only on click */
+  $$('.vid').forEach(v => v.querySelector('.vid-play').addEventListener('click', () => {
+    v.classList.add('playing');
+    v.insertAdjacentHTML('beforeend', `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}?autoplay=1&rel=0&modestbranding=1" title="CVS corporate video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`);
+  }));
+
   /* year */
   $$('[data-year]').forEach(el => (el.textContent = new Date().getFullYear()));
 })();
