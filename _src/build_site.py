@@ -90,7 +90,7 @@ def header(active):
     mlinks = ''.join(f'<a href="{u}">{t}</a>' for u, t in [('/products/', 'Products')] + NAV + [('/careers/', 'Careers'), ('/contact/', 'Contact')])
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap bar">
-  <a class="logo" href="/" aria-label="Central Ventilation Systems – home"><img src="/assets/img/cvs-logo-white.png" alt="CVS" width="117" height="40"></a>
+  <a class="logo" href="/" aria-label="Central Ventilation Systems – home"><img src="/assets/img/cvs-logo-white.png" alt="CVS" width="161" height="56"></a>
   <nav class="nav" aria-label="Main">
     <div class="has-mega"><button aria-expanded="false" aria-haspopup="true">Products {I("chev", "chev")}</button>{mega()}</div>
     {links}
