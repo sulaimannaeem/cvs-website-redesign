@@ -70,7 +70,7 @@
     };
     const spawn = (p = {}) => Object.assign(p, {
       x: Math.random() * -w * .3, y: Math.random() * h, v: .6 + Math.random() * 1.6,
-      l: 40 + Math.random() * 140, hue: Math.random() < .06 ? 'o' : 'b', a: .08 + Math.random() * .35, ph: Math.random() * 6.28
+      l: 40 + Math.random() * 140, hue: Math.random() < .45 ? 'o' : 'b', a: .12 + Math.random() * .45, ph: Math.random() * 6.28
     });
     size(); for (let i = 0; i < N; i++) { const p = spawn(); p.x = Math.random() * w; parts.push(p); }
     addEventListener('resize', size);
@@ -87,7 +87,7 @@
         if (d2 < 22000) { const f = (22000 - d2) / 22000; dy += (ddy > 0 ? 1 : -1) * f * 4; }
         const nx = p.x + dx, ny = p.y + dy;
         const g = ctx.createLinearGradient(p.x - p.l, p.y, nx, ny);
-        const col = p.hue === 'o' ? '255,91,31' : '240,240,250';
+        const col = p.hue === 'o' ? '255,106,31' : '61,139,255';
         g.addColorStop(0, `rgba(${col},0)`); g.addColorStop(1, `rgba(${col},${p.a})`);
         ctx.strokeStyle = g; ctx.lineWidth = p.hue === 'o' ? 1.2 : .8;
         ctx.beginPath(); ctx.moveTo(p.x - p.l * Math.cos(ang), p.y - p.l * Math.sin(ang)); ctx.lineTo(nx, ny); ctx.stroke();

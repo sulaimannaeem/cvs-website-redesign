@@ -60,6 +60,7 @@
         ${groups}
       </div>`;
     $('.drawer-head small', drawer).textContent = p.family;
+    drawer.style.setProperty('--c', p.color);
     drawer.classList.add('open'); dbg.classList.add('open'); document.body.style.overflow = 'hidden';
     $('.drawer-body', drawer).scrollTop = 0;
     history.replaceState(null, '', `#p=${slug}`);
@@ -125,7 +126,7 @@
         (!s || (p.name + ' ' + p.family + ' ' + p.teaser + ' ' + p.models.join(' ') + ' ' + (BY[p.parent]?.name || '')).toLowerCase().includes(s)));
       count.textContent = `${list.length} product${list.length === 1 ? '' : 's'}`;
       grid.innerHTML = list.length ? list.map((p, i) => `
-        <button class="pcard rv in ${p.children.length ? 'is-cat' : ''}" data-open="${p.slug}" style="animation:fade .5s ${Math.min(i, 12) * 35}ms both">
+        <button class="pcard rv in ${p.children.length ? 'is-cat' : ''}" data-open="${p.slug}" style="--c:${p.color};animation:fade .5s ${Math.min(i, 12) * 35}ms both">
           <span class="im"><span class="fam">${p.children.length ? 'Range · ' + p.children.length : esc(p.family)}</span><img src="${p.image}" alt="" loading="lazy" width="300" height="225"><span class="qv">Quick view</span></span>
           <span class="bd">
             ${p.parent ? `<span class="parent">${esc(BY[p.parent]?.name || '')}</span>` : ''}

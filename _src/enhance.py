@@ -4,7 +4,18 @@ Originals are backed up once to _src/img_original/. Re-running always starts fro
 """
 import shutil, subprocess, sys, tempfile
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageEnhance, ImageFilter, ImageOps
+
+
+def grade(im):
+    alpha = im.getchannel('A') if im.mode == 'RGBA' else None
+    rgb = ImageOps.autocontrast(im.convert('RGB'), cutoff=(0.5, 0.3), preserve_tone=True)
+    rgb = ImageEnhance.Color(rgb).enhance(1.22)
+    rgb = ImageEnhance.Contrast(rgb).enhance(1.06)
+    rgb = rgb.filter(ImageFilter.UnsharpMask(radius=1.2, percent=60, threshold=2))
+    if alpha:
+        rgb = rgb.convert('RGBA'); rgb.putalpha(alpha)
+    return rgb
 
 ROOT = Path(__file__).resolve().parent.parent
 IMG = ROOT / 'site' / 'assets' / 'img'
@@ -34,7 +45,7 @@ with tempfile.TemporaryDirectory() as tmp:
         up = Image.open(out / (f.stem + '.png'))
         w0, h0 = Image.open(f).size
         scale = min(4, MAX_SIDE / max(w0, h0))
-        up = up.resize((round(w0 * scale), round(h0 * scale)), Image.LANCZOS)
+        up = grade(up.resize((round(w0 * scale), round(h0 * scale)), Image.LANCZOS))
         dest = IMG / f.name
         ext = f.suffix.lower()
         if ext in ('.jpg', '.jpeg'):

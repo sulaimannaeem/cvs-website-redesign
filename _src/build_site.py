@@ -226,12 +226,16 @@ def explorer_block(dark=True):
 DRAWER = f'''<aside class="drawer" id="drawer" aria-label="Product quick view"><div class="drawer-head"><small></small><button class="icon-btn drawer-close" aria-label="Close">{I("x")}</button></div><div class="drawer-body"></div></aside><div class="drawer-bg"></div>'''
 
 
+FAM_COLOR = {'Passive Fire Protection': '#ff5b1f', 'Life Safety Dampers': '#ffb21e', 'Fans & Air Movement': '#1fc8ff',
+             'Air Distribution': '#3d7bff', 'Air Control': '#a66bff', 'Acoustics & Louvers': '#2fe0a2'}
+
+
 # ------------------------------------------------------------------ data
 def build_data():
     out = []
     for p in P:
         out.append({k: p[k] for k in ('slug', 'name', 'parent', 'family', 'apps', 'teaser', 'desc', 'bullets', 'models', 'docs', 'children', 'doc_count')} |
-                   {'image': cut(p['image']), 'brand': img(p['brand'])})
+                   {'image': cut(p['image']), 'brand': img(p['brand']), 'color': FAM_COLOR[p['family']]})
     d = ROOT / 'assets' / 'data'; d.mkdir(parents=True, exist_ok=True)
     (d / 'products.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
 
@@ -290,7 +294,7 @@ def home():
         p = BY[c['slug']]
         docs = p['doc_count'] + sum(BY[k]['doc_count'] for k in p['children'])
         specs = ''.join(f'<div><b>{e(v)}</b><span>{e(l)}</span></div>' for v, l in c['specs'])
-        chapters += f'''<section class="chapter{' flip' if i % 2 else ''}"><span class="ch-num" aria-hidden="true">0{i + 1}</span><div class="wrap">
+        chapters += f'''<section class="chapter{' flip' if i % 2 else ''}" style="--c:{FAM_COLOR[p['family']]}"><span class="ch-num" aria-hidden="true">0{i + 1}</span><div class="wrap">
   <div class="ch-text rv"><span class="eyebrow">0{i + 1} — {e(c['fam'])}</span><h2>{e(c['title'])}</h2><p class="lead">{e(c['text'])}</p>
     <div class="ch-specs">{specs}</div>
     <div class="ch-actions"><a class="btn" href="/products/{c['slug']}/">Learn more {I("arrow")}</a><a class="btn btn-ghost" href="/products/{c['slug']}/#documents">{docs} documents</a></div></div>
@@ -301,7 +305,7 @@ def home():
     range_html = ''
     for i, p in enumerate(tops):
         n = len(p['children']) or 1
-        range_html += f'''<a class="rcell" href="/products/{p['slug']}/"><div class="top"><span class="mono">{i + 1:02d}</span><span class="mono">{n} {'item' if n == 1 else 'items'}</span></div>
+        range_html += f'''<a class="rcell" href="/products/{p['slug']}/" style="--c:{FAM_COLOR[p['family']]}"><div class="top"><span class="mono">{i + 1:02d}</span><span class="mono">{n} {'item' if n == 1 else 'items'}</span></div>
       <img src="{cut(p['image'])}" alt="" loading="lazy"><div class="go"><h3>{e(p['name'])}</h3>{I("arrow")}</div></a>'''
     range_html += f'<a class="rcell" href="/products/" style="justify-content:flex-end;background:var(--bg-2)"><div class="go"><h3>All {len(P)} products</h3>{I("arrow")}</div></a>'
     apps = [('smoke', 'smoke', 'Smoke Control', 'Life safety ventilation tested to EN 12101-3, with UL Classified smoke and combination dampers.'),
@@ -310,7 +314,8 @@ def home():
             ('carparks', 'car', 'Car Parks', 'Car park jet fans and smoke extraction for enclosed parking.'),
             ('datacentres', 'server', 'Data Centres', 'Air movement, control and acoustics for mission-critical facilities.'),
             ('buildings', 'leaf', 'Energy Efficiency', 'Life safety ventilation systems with up to 92% energy efficiency.')]
-    app_html = ''.join(f'<a class="app" href="/products/?app={k}"><span class="ico">{I(ic)}</span><h3>{t}</h3><p>{d}</p></a>' for k, ic, t, d in apps)
+    APP_C = ['#ff5b1f', '#1fc8ff', '#3d7bff', '#ffb21e', '#a66bff', '#2fe0a2']
+    app_html = ''.join(f'<a class="app" href="/products/?app={k}" style="--c:{APP_C[n]}"><span class="ico">{I(ic)}</span><h3>{t}</h3><p>{d}</p></a>' for n, (k, ic, t, d) in enumerate(apps))
     home_projects = [x['v'] for x in blocks('home') if x['t'] == 'h2' and x['v'] in PROJECT_NAMES]
     order = home_projects + [n for n in PROJECT_NAMES if n not in home_projects]
     rail = ''.join(proj_card(n, i) for i, n in enumerate(order))
@@ -421,7 +426,7 @@ def doc_rows(p):
 
 
 def product_card_html(p):
-    return f'''<a class="pcard" href="/products/{p['slug']}/"><span class="im"><span class="fam">{e(p['family'])}</span><img src="{cut(p['image'])}" alt="" loading="lazy" width="300" height="225"></span>
+    return f'''<a class="pcard" href="/products/{p['slug']}/" style="--c:{FAM_COLOR[p['family']]}"><span class="im"><span class="fam">{e(p['family'])}</span><img src="{cut(p['image'])}" alt="" loading="lazy" width="300" height="225"></span>
 <span class="bd"><h3>{e(p['name'])}</h3><span class="facts"><span>{I("ext")}{p['doc_count']} doc{'' if p['doc_count'] == 1 else 's'}</span></span></span></a>'''
 
 
@@ -458,7 +463,7 @@ def product_page(p):
     rel_html = f'''<section class="section-sm rule"><div class="wrap"><div class="section-head" style="margin-bottom:28px"><div><span class="eyebrow">Related</span><h2 class="h-md" style="margin-top:12px">Related products</h2></div></div>
       <div class="child-grid">{''.join(product_card_html(k) for k in rel[:4])}</div></div></section>''' if rel else ''
     stats = [(total_docs, 'Technical documents')] + ([(len(p['models']), 'Models')] if p['models'] else []) + ([(len(kids), 'Products in range')] if kids else [])
-    body = f'''<section class="prod-hero"><div class="bg-img grid-bg fade" style="position:absolute;inset:0;opacity:.5"></div><div class="wrap" style="position:relative;z-index:1">{cr}
+    body = f'''<section class="prod-hero" style="--c:{FAM_COLOR[p['family']]}"><div class="bg-img grid-bg fade" style="position:absolute;inset:0;opacity:.5"></div><div class="wrap" style="position:relative;z-index:1">{cr}
   <div class="split" style="margin-top:36px">
     <div><span class="eyebrow">{e(p['family'])}</span><h1>{e(p['name'])}</h1><p class="lead">{e(lead)}</p>
       <div class="hero-ctas" style="animation:none"><a class="btn btn-primary" href="/contact/?product={e(p['name'])}">Request a quote {I("arrow")}</a>

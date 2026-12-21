@@ -528,3 +528,82 @@ section{position:relative}
 }
 .ch-visual img[src*="non-coated-fire-resisting"],.prod-visual img[src*="non-coated-fire-resisting"]{-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent 95%);mask-image:linear-gradient(180deg,#000 60%,transparent 95%)}
 .prod-visual .brand,.drawer .hero-im .brand{filter:grayscale(1) invert(1) contrast(1.4);mix-blend-mode:screen;opacity:.85}
+
+/* ==========================================================================
+   Colour layer — CVS brand orange/blue + one accent per product family (--c)
+   ========================================================================== */
+:root{--orange:#ff6a1f;--blue:#3d8bff;--grad:linear-gradient(100deg,#ff6a1f 0%,#ff4d7d 38%,#9b5cff 68%,#3d8bff 100%)}
+::selection{background:var(--orange);color:#000}
+.eyebrow::before{background:var(--c,var(--orange));box-shadow:0 0 12px var(--c,var(--orange))}
+.grad-text,.hero h1 .line:nth-child(3)>span,.stat b,.hero-hud b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn-primary{background:var(--grad);border-color:transparent;color:#000}
+.btn-primary:hover{background:transparent;border-color:var(--fg);color:var(--fg)}
+.nav>a::after,.nav>.has-mega>button::after{background:var(--grad)}
+
+/* hero: warm/cool glow behind the duct, coloured airflow */
+.hero::before{content:"";position:absolute;right:-10%;top:-10%;width:70vw;height:70vw;background:radial-gradient(closest-side,rgba(255,106,31,.22),transparent 70%);z-index:0;pointer-events:none}
+.hero-visual::before{background:radial-gradient(closest-side,rgba(255,120,40,.35),rgba(61,123,255,.18) 55%,transparent 75%);filter:blur(30px)}
+.hero-hud{border-image:var(--grad) 1;border-top-width:1px}
+.marquee span::after{background:var(--orange)}
+.marquee span:nth-child(even)::after{background:var(--blue)}
+
+/* sections get a soft aurora so the black isn't flat */
+#who{background:radial-gradient(50% 60% at 100% 0%,rgba(61,123,255,.12),transparent 70%),radial-gradient(40% 50% at 0% 100%,rgba(255,106,31,.08),transparent 70%)}
+#explore{background:radial-gradient(60% 50% at 20% 50%,rgba(31,200,255,.08),transparent 70%)}
+.cta{background:radial-gradient(60% 120% at 85% 100%,rgba(255,106,31,.22),transparent 60%),radial-gradient(50% 100% at 10% 0%,rgba(61,123,255,.16),transparent 60%)}
+
+/* chapters: product floats in its family colour */
+.chapter{background:radial-gradient(45% 60% at var(--gx,75%) 55%,color-mix(in srgb,var(--c) 24%,transparent),transparent 72%)}
+.chapter.flip{--gx:25%}
+.ch-num{-webkit-text-stroke:1px color-mix(in srgb,var(--c) 55%,transparent)}
+.ch-visual::before{background:radial-gradient(closest-side,color-mix(in srgb,var(--c) 70%,transparent),color-mix(in srgb,var(--c) 22%,transparent) 50%,transparent 75%);filter:blur(14px)}
+.ch-visual .ring{border-color:color-mix(in srgb,var(--c) 35%,transparent)}
+.ch-visual .ring.r2{border-color:color-mix(in srgb,var(--c) 60%,transparent)}
+.ch-visual .tick{color:var(--c)}
+.ch-specs{border-top:1px solid var(--c)}
+.ch-specs b{color:var(--c)}
+.chapter .btn:not(.btn-ghost):hover{color:#000}
+.chapter .btn:not(.btn-ghost)::before{background:var(--c)}
+.chapter .btn:not(.btn-ghost){border-color:var(--c)}
+
+/* range + product cards */
+.rcell::before,.pcard .im::before{background:radial-gradient(55% 45% at 50% 55%,color-mix(in srgb,var(--c,#fff) 30%,transparent),transparent 70%);opacity:.45}
+.rcell:hover::before,.pcard:hover .im::before{opacity:1}
+.rcell::after,.pcard::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--c,transparent);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.rcell:hover::after,.pcard:hover::after{transform:scaleX(1)}
+.rcell .top .mono:first-child,.pcard .fam{color:var(--c,var(--faint))}
+.pcard.is-cat .fam{color:var(--c)}
+
+/* applications */
+.app .ico{color:var(--c);opacity:1;filter:drop-shadow(0 0 10px color-mix(in srgb,var(--c) 60%,transparent))}
+.app:hover{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 12%,transparent),transparent 60%)}
+
+/* building explorer: air in blue, active zone orange */
+.bld .duct{stroke:rgba(61,139,255,.28)}
+.bld .flow{stroke:#5fd0ff}
+.bld .zone:hover,.bld .zone.on{fill:rgba(255,106,31,.08)}
+.zone-tabs button.on{background:var(--orange);color:#000}
+
+/* photos in full colour */
+.proj img{filter:saturate(1.1) brightness(.92)}
+.proj:hover img{filter:saturate(1.2) brightness(1.02)}
+.proj::after{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,transparent 28%,transparent 50%,rgba(0,0,0,.9) 100%)}
+.post .im img{filter:saturate(1.1)}
+.post:hover .im img{filter:saturate(1.2) brightness(1.05)}
+.fac .im img{filter:saturate(1.1)}
+.fac:hover .im img{filter:saturate(1.2) brightness(1.05)}
+.page-hero .bg-img img{filter:saturate(1.15) brightness(.55)}
+.page-hero .bg-img::after{background:linear-gradient(0deg,#000 4%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.55)),linear-gradient(100deg,rgba(255,106,31,.18),transparent 45%,rgba(61,123,255,.18))}
+.proj .idx,.fac .coord{color:var(--orange)}
+
+/* product page + drawer */
+.prod-hero{background:radial-gradient(45% 60% at 75% 50%,color-mix(in srgb,var(--c) 16%,transparent),transparent 70%)}
+.prod-hero .eyebrow::before{background:var(--c);box-shadow:0 0 12px var(--c)}
+.prod-visual::before{background:radial-gradient(closest-side,color-mix(in srgb,var(--c) 70%,transparent),color-mix(in srgb,var(--c) 22%,transparent) 50%,transparent 75%);filter:blur(14px)}
+.prod-visual .ring{border-color:color-mix(in srgb,var(--c) 35%,transparent)}
+.prod-visual .ring.r2{border-color:color-mix(in srgb,var(--c) 60%,transparent)}
+.prod-visual .badge b{color:var(--c)}
+.drawer .hero-im{background:radial-gradient(closest-side,color-mix(in srgb,var(--c,#fff) 30%,transparent),transparent)}
+.drawer-head small{color:var(--c,var(--dim))}
+.seg button.on,.fchip.on{background:var(--orange);border-color:var(--orange);color:#000}
+.foot-big{-webkit-text-stroke:1px transparent;background:var(--grad);-webkit-background-clip:text;background-clip:text;opacity:.35}
