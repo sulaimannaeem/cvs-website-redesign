@@ -2,7 +2,7 @@
 
 Writes candidates.json: {project: [{title, url, thumb, w, h, license, artist, page}]}
 """
-import json, re, sys, urllib.parse, urllib.request
+import json, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -30,8 +30,15 @@ QUERIES = {
 
 def api(**p):
     p.update(format='json')
-    with urllib.request.urlopen(urllib.request.Request(API + '?' + urllib.parse.urlencode(p), headers=UA), timeout=30) as r:
-        return json.load(r)
+    for wait in (3, 10, 30, 60):
+        time.sleep(wait)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(API + '?' + urllib.parse.urlencode(p), headers=UA), timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as err:
+            if err.code != 429:
+                raise
+    raise RuntimeError('rate limited')
 
 
 def strip(h):
@@ -53,10 +60,11 @@ def search(q, n=25):
     return out
 
 
-res = {}
+out_file = HERE / 'candidates.json'
+res = json.loads(out_file.read_text()) if out_file.exists() else {}
 only = sys.argv[1:]
 for proj, qs in QUERIES.items():
-    if only and proj not in only:
+    if (only and proj not in only) or (not only and proj in res):
         continue
     seen, cands = set(), []
     for q in qs:
@@ -64,5 +72,5 @@ for proj, qs in QUERIES.items():
             if c['title'] not in seen:
                 seen.add(c['title']); cands.append(c)
     res[proj] = cands
-    print(f'{len(cands):3d}  {proj}')
-(HERE / 'candidates.json').write_text(json.dumps(res, indent=1, ensure_ascii=False))
+    out_file.write_text(json.dumps(res, indent=1, ensure_ascii=False))
+    print(f'{len(cands):3d}  {proj}', flush=True)

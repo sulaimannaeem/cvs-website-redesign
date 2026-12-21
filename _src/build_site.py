@@ -268,7 +268,14 @@ def build_data():
 
 # ------------------------------------------------------------------ pages
 PROJECT_NAMES = [x['v'] for x in blocks('projects') if x['t'] == 'h2' and x['v'] not in ('Partnering in Creating Landmarks', 'Iconic Projects')]
-PROJECT_IMG = {n: img_before('projects', n) for n in PROJECT_NAMES}
+
+
+def project_slug(name):
+    s = re.sub(r'[&(),.\']+', ' ', name.lower())
+    return re.sub(r'-+', '-', re.sub(r'\s+', '-', s.strip()))[:80]
+
+
+PROJECT_IMG = {n: f'/assets/img/projects-hd/{project_slug(n)}.webp' for n in PROJECT_NAMES}
 FACILITIES = [('United Arab Emirates', 'Sharjah', 'CVS in United Arab Emirates (UAE)'), ('Saudi Arabia', 'Dammam', 'CVS in Kingdom of Saudi Arabia (KSA)'),
               ('Qatar', 'Doha', 'CVS in State of Qatar'), ('Egypt', 'Al Minya', 'CVS in Arab Republic of Egypt')]
 
