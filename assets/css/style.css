@@ -788,23 +788,39 @@ section{position:relative}
 /* pins */
 .lab-svg .pin{cursor:pointer;outline:none;transition:opacity .35s}
 .lab-svg .pi{transform:scale(var(--ps,1));transform-box:fill-box;transform-origin:center;transition:transform .3s var(--ease)}
-.lab-svg .halo{fill:var(--c);opacity:.16;transform-box:fill-box;transform-origin:center;animation:pinPulse 2.6s var(--ease) infinite}
-@keyframes pinPulse{0%{transform:scale(.6);opacity:.4}100%{transform:scale(1.6);opacity:0}}
-.lab-svg .ring{fill:#000;stroke:var(--c);stroke-width:2.2;transition:stroke-width .2s}
-.lab-svg .dot{fill:var(--c)}
-.lab-svg .xmark{display:none;stroke:#fff;stroke-width:2;stroke-linecap:round}
-.lab-svg .pin:hover .ring,.lab-svg .pin:focus-visible .ring,.lab-svg .pin.hl .ring{stroke-width:4}
-.lab-svg .pin.on .ring{fill:var(--c)}
-.lab-svg .pin.on .dot{fill:#000}
+.lab-svg .halo{fill:var(--c);opacity:.12;transform-box:fill-box;transform-origin:center;animation:pinPulse 3s var(--ease) infinite}
+@keyframes pinPulse{0%{transform:scale(.7);opacity:.35}100%{transform:scale(1.5);opacity:0}}
+.lab-svg .ring{fill:rgba(7,9,14,.94);stroke:color-mix(in srgb,var(--c) 75%,transparent);stroke-width:1.4;transition:stroke-width .2s,fill .25s}
+.lab-svg .gl{fill:none;stroke:var(--c);stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round;transition:stroke .25s}
+.lab-svg .gl .thin{stroke-width:.8;opacity:.75}
+.lab-svg .gl .hatch{stroke-width:.8;opacity:.55}
+.lab-svg .gl .smoke{stroke-width:.9;opacity:.7}
+.lab-svg .gl .gf{fill:var(--c);stroke:none;transition:fill .25s}
+.lab-svg .gl .hex{fill:none;stroke:var(--c);stroke-width:1}
+.lab-svg .bl{fill:var(--c);fill-opacity:.3;transform-box:fill-box;transform-origin:center;transform:scaleY(.28);transition:transform .7s var(--ease),fill-opacity .7s}
+.lab-svg .cur{fill:var(--c);fill-opacity:.25;transform-box:fill-box;transform-origin:top;transform:scaleY(0);opacity:0;transition:transform .8s var(--ease),opacity .3s}
+.lab-svg .flap{transform-box:fill-box;transition:transform .7s var(--ease)}
+.lab-svg .flap.l{transform-origin:right center;transform:rotate(50deg)}
+.lab-svg .flap.r{transform-origin:left center;transform:rotate(-50deg)}
+.lab-svg .rotor{transform-box:view-box;transform-origin:0 0;animation:spin 5s linear infinite}
+.lab-svg .state{display:none;fill:var(--fs);stroke:#05070b;stroke-width:1.6}
+.lab-svg .pin:hover .ring,.lab-svg .pin:focus-visible .ring,.lab-svg .pin.hl .ring{stroke-width:2.6;stroke:var(--c)}
+.lab-svg .pin.on .ring{fill:var(--c);stroke:var(--c)}
+.lab-svg .pin.on .gl{stroke:#05070b}
+.lab-svg .pin.on .gl .gf,.lab-svg .pin.on .bl,.lab-svg .pin.on .cur{fill:#05070b}
+.lab-svg .pin.on .gl .hex{fill:none;stroke:#05070b}
 .lab-svg .pin.on .halo{opacity:.5}
 .lab-svg .pin.off{display:none}
 .lab-svg .pin.dim{opacity:.15}
 .zoned .lab-svg .pin:not(.inzone){opacity:.22}
 .is-fire .lab-svg .pin[data-fire]{--c:var(--fs)!important}
 .is-fire .lab-svg .pin:not([data-fire]){opacity:.3}
-.is-fire .lab-svg .pin[data-fire=close] .dot{display:none}
-.is-fire .lab-svg .pin[data-fire=close] .xmark{display:block}
-.is-fire .lab-svg .pin[data-fire=run] .ring{stroke-dasharray:5 3;transform-box:fill-box;transform-origin:center;animation:spin 1.2s linear infinite}
+.is-fire .lab-svg .pin[data-fire] .state{display:block}
+.is-fire .lab-svg .pin[data-fire=close] .bl{transform:scaleY(1);fill-opacity:.85}
+.is-fire .lab-svg .pin[data-fire=close] .cur{transform:scaleY(1);opacity:1}
+.is-fire .lab-svg .pin[data-fire=close] .flap{transform:rotate(0)}
+.is-fire .lab-svg .pin[data-fire=run] .rotor{animation-duration:.8s}
+.is-fire .lab-svg .pin[data-fire=off] .rotor{animation-play-state:paused}
 
 @media (max-width:960px){
   .lab{grid-template-columns:1fr;grid-template-rows:auto auto;height:auto;min-height:0;padding-top:84px}
