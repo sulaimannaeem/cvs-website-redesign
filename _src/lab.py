@@ -1,4 +1,5 @@
 """Product Lab: full-screen interactive building showing where every product goes."""
+import math
 
 ZONES = [
     ('roof', 'R', 'Roof & plant deck', 'Fresh air comes in, smoke and exhaust go out, and the plant is kept quiet.', (330, 30, 900, 190)),
@@ -72,6 +73,130 @@ PLACES = [
 ]
 
 FIRE_LBL = {'close': 'Closed', 'open': 'Open', 'run': 'Running', 'off': 'Shut down'}
+
+
+# Pin glyphs: line drawings in a 20×20 box centred on 0,0. Classes drive the
+# animations in style.css: .rotor spins, .bl (blade) and .cur (curtain) close in the fire scenario.
+def _blades(x0, x1, ys, h=3.2, kind=''):
+    w = x1 - x0
+    out = ''
+    for y in ys:
+        if kind == 'air':
+            plate = f'<rect x="{x0}" y="{y - h / 2}" width="{w}" height="{h}" rx="{h / 2}"/>'
+        elif kind == '3v':
+            plate = f'<path d="M{x0} {y - h / 2}h{w}l-{w / 6} {h / 2}l{w / 6} {h / 2}h-{w}z"/>'
+        else:
+            plate = f'<rect x="{x0}" y="{y - h / 2}" width="{w}" height="{h}"/>'
+        out += f'<g class="bl">{plate}</g>'
+    return out
+
+
+def _flame(x, y, s=1):
+    return f'<path class="gf" transform="translate({x} {y}) scale({s})" d="M0 3c-2 0-3-1.3-3-2.8 0-1.6 1.4-2.4 1.6-4.2.9.7 1.4 1.6 1.4 2.4.4-.6.7-1.2.7-2 1.3 1 2.3 2.4 2.3 3.8C3 1.7 2 3 0 3z"/>'
+
+
+def _rotor(r=6.5, cx=0, cy=0, n=4):
+    blades = ''.join(f'<path transform="rotate({i * 360 / n})" d="M0 -1.4C{r * .35:.1f} -{r * .9:.1f} {r * .9:.1f} -{r * .8:.1f} {r * .55:.1f} -{r * .1:.1f}"/>' for i in range(n))
+    return f'<g transform="translate({cx} {cy})"><g class="rotor">{blades}<circle r="1.8" class="gf"/></g></g>'
+
+
+ACT = '<rect x="7" y="-3" width="4" height="6" rx=".8"/><path d="M5.5 0H7"/>'
+LINK = '<circle cx="-8.6" cy="-8.6" r="1.1" class="gf"/>'
+WALL = '<path class="hatch" d="M-12 -10v20M-9.5 -10v20M-12 -7l2.5-2.5M-12 -2l2.5-2.5M-12 3l2.5-2.5M-12 8l2.5-2.5"/>'
+
+
+def _rect_damper(n=3, kind='', x0=-8, x1=6, act=False, wall=False):
+    ys = [round(-6 + i * 12 / (n - 1), 2) for i in range(n)]
+    h = 12 / n + .4
+    g = (WALL if wall else '') + f'<rect x="{x0 - 1.5}" y="-8.5" width="{x1 - x0 + 3}" height="17" rx="1"/>' + _blades(x0, x1, ys, h, kind)
+    return g + (ACT if act else '')
+
+
+def _round_damper(act=False, x=-2):
+    return (f'<g transform="translate({x} 0)"><circle r="8"/><g class="bl"><ellipse rx="6.3" ry="6.3"/></g><path d="M-9.5 0H9.5"/></g>'
+            + (ACT.replace('x="7"', 'x="8"') if act else ''))
+
+
+def _curtain(x0=-8, x1=8):
+    w = x1 - x0
+    folds = ''.join(f'<path d="M{x0} {y}h{w}"/>' for y in (-6.5, -5, -3.5))
+    return (f'<rect x="{x0 - 1.5}" y="-8.5" width="{w + 3}" height="17" rx="1"/>{folds}'
+            f'<g class="cur"><rect x="{x0}" y="-7" width="{w}" height="14"/><path d="M{x0} -3.5h{w}M{x0} 0h{w}M{x0} 3.5h{w}"/></g>')
+
+
+def _louver(kind):
+    f = '<rect x="-9" y="-9" width="18" height="18" rx="1"/>'
+    if kind == 'fixed':
+        return f + ''.join(f'<path d="M-7 {y}l14 4"/>' for y in (-7, -3, 1, 5))
+    if kind == 'adjustable':
+        return f + ''.join(f'<path d="M-6.5 {y}l11 3.5"/>' for y in (-7, -3, 1, 5)) + '<path d="M6.5 -8v16M6.5 4h3.5"/><circle cx="6.5" cy="-7.5" r=".8" class="gf"/>'
+    if kind == 'acoustic':
+        return f + ''.join(f'<path class="gf" d="M-7 {y}l14 4v2.4l-14-4z"/>' for y in (-7.5, -3, 1.5))
+    if kind == 'sand':
+        return f + ''.join(f'<path d="M{x} -7v12a1.6 1.6 0 0 0 3.2 0v-12"/>' for x in (-6.5, -1.5, 3.5))
+    if kind == 'rain':
+        return f + ''.join(f'<path d="M{x} -7v14M{x} -7c2 0 2 2.4 0 2.4M{x} 0c2 0 2 2.4 0 2.4"/>' for x in (-5.5, -1, 3.5))
+    if kind == 'combo':
+        return f + ''.join(f'<path d="M-7 {y}l14 3"/>' for y in (-7, -3.5)) + '<path d="M-9 1H9"/>' + _blades(-7, 7, [3.5, 6.5], 2.6)
+    raise KeyError(kind)
+
+
+def _iso_duct(extra=''):
+    return ('<path d="M-9 -3h11v10h-11z"/><path d="M-9 -3l6-5h11l-6 5M2 7l6-5v-10"/><path d="M-5 -3v10M-1.5 -3v10" class="thin"/>' + extra)
+
+
+GLYPH = {
+    'smoke-fans': f'<path d="M-8 9h16M-6 9v-4h12v4"/><path d="M-7 5V-1h14v6"/>{_rotor(4.6, 0, 2.2)}<path class="smoke" d="M-4 -4c-1.5-2 1.5-3 0-5M0 -4c-1.5-2 1.5-3 0-5M4 -4c-1.5-2 1.5-3 0-5"/>',
+    'axial-fans': f'<circle r="9"/><circle r="9" class="thin" stroke-dasharray="1 2"/>{_rotor(7)}',
+    'centrifugal-fans': '<path d="M1 9A8.2 8.2 0 1 1 9 .8V-9H3.5"/><path d="M9 -9v4"/>' + _rotor(4.4, -.5, 1, 6),
+    'car-park-jet-fans': f'<rect x="-10" y="-4.5" width="20" height="9" rx="4.5"/><path d="M-6 -4.5v9M6 -4.5v9" class="thin"/>{_rotor(3.2)}<path d="M-6 7h12l-2-1.5M6 7l-2 1.5" class="thin"/>',
+    'tunnel-ventilation-fans': '<path d="M-10 -7h20"/><path d="M-6 -7v2M6 -7v2" class="thin"/><rect x="-10" y="-5" width="20" height="9" rx="4.5"/><path d="M-7 -5v9M-4 -5v9M4 -5v9M7 -5v9" class="thin"/>' + _rotor(3) + '<path d="M-9 7.5h18M9 7.5l-2-1.5M9 7.5l-2 1.5M-9 7.5l2-1.5M-9 7.5l2 1.5" class="thin"/>',
+    'atex-ex': f'<circle r="8.2" cx="-1" cy="1"/>{_rotor(6.2, -1, 1)}<path class="gf hex" d="M7.5 -9.5l3 1.7v3.4l-3 1.7-3-1.7v-3.4z"/>',
+
+    'ceiling-dampers': '<path d="M-10 4H10"/><path d="M-5 4l1.5 4h7L5 4"/><path d="M-8 -8v12M8 -8v12" class="thin"/><g class="flap l"><path d="M-7.5 2.5H0"/></g><g class="flap r"><path d="M0 2.5H7.5"/></g>',
+    'multi-blade-fire-dampers': _rect_damper(4, x0=-8, x1=8) + LINK,
+    'airfoil-blade-smoke-dampers': _rect_damper(3, 'air', act=True),
+    'airfoil-blade-combination-fire-smoke-dampers': _rect_damper(3, 'air', act=True) + LINK,
+    'out-of-wall-front-access-smoke-dampers': _rect_damper(3, x0=-5, x1=6, act=True, wall=True),
+    'out-of-wall-and-front-access-dampers': _rect_damper(3, x0=-5, x1=6, act=True, wall=True) + '<path d="M-3.5 10.5h8" class="thin"/>',
+    'corridor-dampers': '<path d="M-10 -8H10"/><rect x="-7" y="-8" width="14" height="9"/>' + _blades(-6, 6, [-5.5, -2], 3) + '<path d="M-8 3h16l-1 5H-7z"/><path d="M-5 4.5v2.5M-2 4.5v2.5M1 4.5v2.5M4 4.5v2.5" class="thin"/>',
+    'smoke-dampers': _rect_damper(3, act=True),
+    '3v-blade-smoke-dampers': _rect_damper(3, '3v', act=True),
+    'out-of-wall-front-access-combination-fire-smoke-dampers': _rect_damper(3, x0=-5, x1=6, act=True, wall=True) + '<circle cx="-3.6" cy="-8.6" r="1.1" class="gf"/>',
+    '3v-blade-combination-fire-smoke-dampers': _rect_damper(3, '3v', act=True) + LINK,
+    'true-round-smoke-dampers': _round_damper(act=True),
+    'dynamic-fire-dampers': _curtain() + '<path d="M-11 10h4l-1.2-1M-7 10l-1.2 1" class="thin"/>',
+    'static-fire-dampers': _curtain(),
+    'true-round-combination-fire-smoke-dampers': _round_damper(act=True) + '<circle cx="-9" cy="-8" r="1.1" class="gf"/>',
+    'fire-dampers': _curtain() + _flame(7, 6.5, .8),
+    'combination-fire-smoke-dampers': _rect_damper(3, act=True) + _flame(-6.5, 11, .55),
+
+    'spiral-round-seamed-ductwork': '<path d="M-7 -6h15M-7 6h15"/><ellipse cx="-7" cy="0" rx="2.6" ry="6"/><path d="M8 -6a2.6 6 0 0 1 0 12"/><path d="M-3 -6l4 12M2 -6l4 12" class="thin"/>',
+    'rectangular-ductwork': _iso_duct(),
+    'non-coated-fire-rated-ductwork': _iso_duct(_flame(-3.5, 2.6, .75)),
+    'kitchen-exhaust-grease-duct-insulation': '<path d="M-10 -4.5h20M-10 4.5h20"/><path class="gf" d="M-6 -6h3v12h-3zM-.5 -6h3v12h-3zM5 -6h3v12h-3z"/>' + _flame(0, -8.5, .6),
+    'pressure-independent-vav-cav-boxes': '<path d="M-10 -2.5h4v5h-4"/><rect x="-6" y="-5.5" width="15" height="11" rx=".8"/><path d="M-9 -2.5v5M-10.5 0h3" class="thin"/><rect x="-1" y="-9" width="6" height="3.5" rx=".6"/><path d="M2 -5.5v2.5"/>',
+    'bypass-vav-cav-boxes': '<path d="M-10 -2.5h4v5h-4"/><rect x="-6" y="-5.5" width="15" height="11" rx=".8"/><path d="M1 5.5v4M-1 7.5l2 2 2-2" class="thin"/><rect x="-1" y="-9" width="6" height="3.5" rx=".6"/>',
+    'square-rectangular-access-doors': '<rect x="-9" y="-8" width="18" height="16" rx="1"/><rect x="-6.5" y="-5.5" width="13" height="11" rx=".6" class="thin"/><path d="M-5 -2.5v5M5 -2.5v5"/>',
+    'fire-rated-access-doors': '<rect x="-9" y="-8" width="18" height="16" rx="1"/><rect x="-6.5" y="-5.5" width="13" height="11" rx=".6" class="thin"/><path d="M-5 -2.5v5M5 -2.5v5"/>' + _flame(0, 1.5, .7),
+    'round-access-doors': '<circle r="8.5"/><circle r="5.8" class="thin"/><path d="M-3.5 0h-3.4M3.5 0h3.4"/>',
+
+    'backdraft-dampers': '<rect x="-9" y="-8.5" width="18" height="17" rx="1"/>' + ''.join(f'<g class="flap g"><path d="M-7 {y}l11 2.6"/></g>' for y in (-6, -1.5, 3)) + '<path d="M5.5 -3h4.5M8 -4.8l2 1.8-2 1.8" class="thin"/>',
+    'round-dampers': _round_damper(x=0),
+    'rectangular-dampers': _rect_damper(3, x0=-8, x1=8),
+    'pressure-relief-dampers': '<rect x="-9" y="-8.5" width="18" height="17" rx="1"/>' + ''.join(f'<g class="flap g"><path d="M-7 {y}l11 2.6"/></g>' for y in (-6, -1.5, 3)) + '<path d="M5.5 -6l2 1-2 1 2 1-2 1 2 1" class="thin"/>',
+    'tunnel-dampers': '<rect x="-10" y="-9.5" width="20" height="19" rx="1"/><rect x="-8" y="-7.5" width="16" height="15" class="thin"/>' + _blades(-7, 7, [-5, -1.7, 1.7, 5], 3.4),
+    'industrial-dampers': '<circle r="9"/><circle r="6.5" class="thin"/>' + ''.join(f'<circle cx="{7.8 * math.cos(a * 0.7854):.2f}" cy="{7.8 * math.sin(a * 0.7854):.2f}" r=".7" class="gf"/>' for a in range(8)) + '<g class="bl"><ellipse rx="5.2" ry="5.2"/></g><path d="M-10.5 0h21"/>',
+
+    'acoustical-louvers': _louver('acoustic'),
+    'rectangular-silencer': '<rect x="-10" y="-7" width="20" height="14" rx=".8"/><path class="gf" d="M-6.5 -7h3v14h-3zM-1.5 -7h3v14h-3zM3.5 -7h3v14h-3z"/><path d="M-12 9.5h4M10 9.5h-4" class="thin"/>',
+    'sand-trap-louvers': _louver('sand'),
+    'wind-driven-rain-louvers': _louver('rain'),
+    'round-silencer': '<path d="M-10 -3h3M-10 3h3M7 -3h3M7 3h3" class="thin"/><rect x="-7" y="-7" width="14" height="14" rx="2"/><path class="gf" d="M-5 0a5 2.6 0 0 1 10 0a5 2.6 0 0 1-10 0z"/>',
+    'adjustable-louvers': _louver('adjustable'),
+    'combination-louvers': _louver('combo'),
+    'fixed-louvers': _louver('fixed'),
+}
 
 FLOORS = [('roof', 80, 150), ('offices', 150, 250), ('datacentre', 250, 350), ('corridor', 350, 450), ('kitchen', 450, 550), ('lobby', 550, 700), ('carpark', 700, 840)]
 
@@ -182,7 +307,8 @@ def scene(P, BY, e, FAM_COLOR):
         c = FAM_COLOR[p['family']]
         fs = f' data-fire="{fire}"' if fire else ''
         a(f'<g class="pin" data-slug="{slug}" data-zone="{z}" data-fam="{e(p["family"])}"{fs} style="--c:{c}" transform="translate({x} {y})" tabindex="0" role="button" aria-label="{e(p["name"])}">'
-          f'<g class="pi"><circle class="halo" r="15"/><circle class="ring" r="9"/><circle class="dot" r="4.5"/><path class="xmark" d="M-4 -4L4 4M4 -4L-4 4"/></g></g>')
+          f'<g class="pi"><circle class="halo" r="19"/><rect class="ring" x="-15" y="-15" width="30" height="30" rx="8"/>'
+          f'<g class="gl">{GLYPH[slug]}</g><circle class="state" cx="14" cy="-14" r="4"/></g></g>')
     return '<svg class="lab-svg" viewBox="0 0 1600 960" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Interactive building showing where each product is installed">' + ''.join(s) + '</svg>'
 
 
@@ -190,6 +316,7 @@ def page(P, BY, e, cut, I, FAM_COLOR, layout):
     placed = {x[0] for x in PLACES}
     leaves = {p['slug'] for p in P if not p['children']}
     assert leaves == placed, (leaves - placed, placed - leaves)
+    assert placed == set(GLYPH), (placed - set(GLYPH), set(GLYPH) - placed)
     place = {x[0]: x for x in PLACES}
     fams = list(FAM_COLOR)
 

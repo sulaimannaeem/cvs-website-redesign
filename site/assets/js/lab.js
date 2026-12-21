@@ -17,7 +17,7 @@
   const apply = () => {
     svg.setAttribute('viewBox', `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
     const s = Math.min(canvas.clientWidth / vb.w, canvas.clientHeight / vb.h) || 1;
-    svg.style.setProperty('--ps', Math.min(Math.max(1.05 / s, 0.45), 1.5).toFixed(3));
+    svg.style.setProperty('--ps', Math.min(Math.max(1.05 / s, 0.7), 1.3).toFixed(3));
   };
   const clamp = v => {
     const w = Math.min(Math.max(v.w, 220), 1600), h = w * (v.h / v.w);
