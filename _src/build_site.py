@@ -373,13 +373,6 @@ def home():
       <a class="link-arrow" href="/about/" style="margin-top:40px">About CVS {I("arrow")}</a></div>
     <div class="prose rv rv-d1">{''.join(f'<p>{e(t)}</p>' for t in who)}</div>
   </div>
-  {video_block()}
-  <div class="stats rv" style="margin-top:clamp(60px,8vw,120px)">
-    <div class="stat"><b><span data-count="25">25</span>+</b><span>Years of industry experience</span></div>
-    <div class="stat"><b><span data-count="1000">1,000</span>+</b><span>Projects delivered</span></div>
-    <div class="stat"><b><span data-count="4">4</span></b><span>Facilities — KSA, UAE, Qatar, Egypt</span></div>
-    <div class="stat"><b><span data-count="8">8</span></b><span>Countries — manufacturing &amp; distribution</span></div>
-  </div>
 </div></section>
 
 {chapters}
@@ -515,8 +508,15 @@ def about():
     body = f'''{page_hero('About us', 'Who we are &amp; what we do', 'Certified air distribution, air control, and passive fire protection solutions for the HVAC industry.', [('/', 'Home'), (None, 'About')], '/assets/img/hero-about-2.webp')}
 <section class="section"><div class="wrap split top">
   <div class="prose rv">{''.join(f'<p>{e(t)}</p>' for t in who)}</div>
-  <div class="img-frame rv rv-d1"><img src="/assets/img/aboutus.webp" alt="CVS team" loading="lazy" width="717" height="613"></div>
-</div><div class="wrap">{video_block()}</div></section>
+  <div class="img-frame rv rv-d1"><img src="/assets/img/about-team.webp" alt="CVS team in the warehouse" loading="lazy" width="1152" height="864"></div>
+</div><div class="wrap">{video_block()}
+  <div class="stats rv" style="margin-top:clamp(60px,8vw,120px)">
+    <div class="stat"><b><span data-count="25">25</span>+</b><span>Years of industry experience</span></div>
+    <div class="stat"><b><span data-count="1000">1,000</span>+</b><span>Projects delivered</span></div>
+    <div class="stat"><b><span data-count="4">4</span></b><span>Facilities — KSA, UAE, Qatar, Egypt</span></div>
+    <div class="stat"><b><span data-count="8">8</span></b><span>Countries — manufacturing &amp; distribution</span></div>
+  </div>
+</div></section>
 <section class="section-sm rule"><div class="wrap"><div class="cards-3">{''.join(f'<div class="vcard rv rv-d{i}"><span class="n">0{i + 1}</span><h3>{t}</h3><p>{e(d)}</p></div>' for i, (t, d) in enumerate(vmc))}</div></div></section>
 <section class="section dark grid-bg"><div class="wrap">
   <div class="section-head"><div class="rv"><span class="eyebrow">Why CVS</span><h2 class="h-lg">3 key advantages that make a real impact</h2></div></div>
