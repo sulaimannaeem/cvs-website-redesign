@@ -128,7 +128,7 @@ def brand_slider():
 
 
 def year_badge(cls=''):
-    return f'<div class="yr20 {cls}" role="img" aria-label="Celebrating 20 years"><span class="yr-c" aria-hidden="true">Celebrating</span><b aria-hidden="true">20</b><span class="yr-y" aria-hidden="true">years</span></div>'
+    return f'<div class="yr20 {cls}" role="img" aria-label="Celebrating 25 years"><span class="yr-c" aria-hidden="true">Celebrating</span><b aria-hidden="true">25</b><span class="yr-y" aria-hidden="true">years</span></div>'
 
 
 def footer():
@@ -389,7 +389,7 @@ def highlights():
 
 ABOUT_P = [
     'Central Ventilation Systems (CVS) designs, tests, manufactures, and supplies certified air distribution, air control, and passive fire protection solutions, complying with international standards such as UL, AMCA, BS, EN, NFPA, IBC, ASFP, SMACNA, and DW144.',
-    'We are a family-owned group, that has been understanding the HVAC industry for 20 years; through the experience of providing certified HVAC solutions to over 1000 projects of varied sizes and complexities, primarily for the commercial, residential, healthcare, educational facilities, data centers and different industrial segments.',
+    'We are a family-owned group, that has been understanding the HVAC industry for 25 years; through the experience of providing certified HVAC solutions to over 1000 projects of varied sizes and complexities, primarily for the commercial, residential, healthcare, educational facilities, data centers and different industrial segments.',
     'The existing range of CVS products includes the BS & EN Certified Fire-Rated Ductwork System, UL Classified Life Safety Dampers, AMCA Certified Louvers, Volume Control Dampers, and Sound Attenuators.',
     'Our Research and Development team continually strives to improve our existing products as well as introduce new products to serve our customers efficiently. Maintaining quality at every stage, we work with a spirit of teamwork in achieving the various performance objectives of the consultants and building contractors. We inspect and certify our projects, and offer the assurance of all requisite approvals to be in place.',
 ]
