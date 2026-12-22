@@ -1,0 +1,670 @@
+[
+ {
+  "slug": "smoke-fans",
+  "name": "Smoke Fans",
+  "family": "Fans & Air Movement",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Roof-mounted smoke extract fan. During a fire it pulls smoke up the fire-rated riser and out of the building.",
+  "teaser": "The NOVENCO® high temperature smoke fans are designed for environments requiring normal temperature ventilation with the capability to operate under high temperatures during emergencies, such as fires in buildings, stairwells, car parks, and tunnels.",
+  "certifications": [
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Smoke-Fans.webp",
+  "url": "/cvs-website-redesign/products/smoke-fans/"
+ },
+ {
+  "slug": "axial-fans",
+  "name": "Axial Fans",
+  "family": "Fans & Air Movement",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Axial fan supplying fresh air to pressurise the escape stair, and for general supply and extract duty.",
+  "teaser": "The NOVENCO® axial flow fans are versatile solutions for land, marine, and offshore ventilation systems, suitable for applications like comfort ventilation, industrial settings, data centers, and tunnels.",
+  "certifications": [
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Axial-Fans.webp",
+  "url": "/cvs-website-redesign/products/axial-fans/"
+ },
+ {
+  "slug": "centrifugal-fans",
+  "name": "Centrifugal Fans",
+  "family": "Fans & Air Movement",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Centrifugal fan at the top of the kitchen extract riser, drawing grease-laden air from the kitchen hood.",
+  "teaser": "The NOVENCO® centrifugal fans are robustly built for universal industrial installations in facilities such as composting plants, greenhouses, and other environments that are aggressive and corrosive.",
+  "certifications": [
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Centrifugal-Fans.webp",
+  "url": "/cvs-website-redesign/products/centrifugal-fans/"
+ },
+ {
+  "slug": "backdraft-dampers",
+  "name": "Backdraft Dampers",
+  "family": "Air Control",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Backdraft damper after the stair pressurisation fan, preventing reverse airflow when the fan stops.",
+  "teaser": "CVS Control Dampers are AMCA certified for air performance and leakage. Manual control dampers, used for air balancing, come with a manual hand quadrant. Motorized control dampers, designed for shutoff or air mixing applications, are equipped with actuators that can be two-position, floating, or modulating.",
+  "certifications": [
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Backdraft-Dampers.webp",
+  "url": "/cvs-website-redesign/products/backdraft-dampers/"
+ },
+ {
+  "slug": "pressure-relief-dampers",
+  "name": "Pressure Relief Dampers",
+  "family": "Air Control",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Pressure relief damper on the stair core, venting excess pressure while the stair is pressurised.",
+  "teaser": "CVS Pressure Relief Dampers are backdraft dampers with an adjustable start-open pressure that allows excess air escape to lower indoor pressure. Barometric relief dampers are used for gravity ventilation and low-velocity systems.",
+  "certifications": [
+   "SMACNA",
+   "DW/144",
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Pressure-Relief-Dampers.webp",
+  "url": "/cvs-website-redesign/products/pressure-relief-dampers/"
+ },
+ {
+  "slug": "rectangular-silencer",
+  "name": "Rectangular Silencer",
+  "family": "Acoustics & Louvers",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Attenuator on the air handling unit outlet, cutting fan noise before it travels down the ductwork.",
+  "teaser": "Manufactured to connect to rectangular ductwork, Coustek rectangular silencers are available in a variety of configurations. All silencers can be stacked into large banks, accommodating a wide range of duct sizes and eliminating the need for expensive transitions.",
+  "certifications": [
+   "CERTIFIRE",
+   "INTERTEK"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Rectangular-Silencer.webp",
+  "url": "/cvs-website-redesign/products/rectangular-silencer/"
+ },
+ {
+  "slug": "round-silencer",
+  "name": "Round Silencer",
+  "family": "Acoustics & Louvers",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Round silencer on the stair pressurisation fan, keeping fan noise off the roof and out of the stair.",
+  "teaser": "Circular silencers are installed in the ductwork between spaces to provide noise reduction that meets or exceeds the sound transmission loss of the separating structure.",
+  "certifications": [
+   "CERTIFIRE",
+   "INTERTEK"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Round-Silencer.webp",
+  "url": "/cvs-website-redesign/products/round-silencer/"
+ },
+ {
+  "slug": "fixed-louvers",
+  "name": "Fixed Louvers",
+  "family": "Acoustics & Louvers",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Fixed louver on the plant room fresh-air intake.",
+  "teaser": "CVS Fixed Louvers are blades without operation, neither manual nor electrical. Unlike adjustable louvers, fixed blades are always positioned in the same fixed angle, e. g., 45° or 60°. CVS Fixed Louvers are used in buildings wherever there is a need for creating resistance to rainwater, excessive noise, hurricane-type winds, or a combination of these problems – while also ensuring proper airflow.",
+  "certifications": [
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Fixed-Louvers.webp",
+  "url": "/cvs-website-redesign/products/fixed-louvers/"
+ },
+ {
+  "slug": "acoustical-louvers",
+  "name": "Acoustical Louvers",
+  "family": "Acoustics & Louvers",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Acoustic louver screen around the plant deck, reducing equipment noise for neighbours.",
+  "teaser": "CVS Acoustical Louvers provide for the protection of air intake and exhaust openings in exterior walls while also reducing airborne noise sound transmission with a sound absorbent material to reduce infiltrating or escaping noise levels.",
+  "certifications": [
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Acoustical-Louvers.webp",
+  "url": "/cvs-website-redesign/products/acoustical-louvers/"
+ },
+ {
+  "slug": "sand-trap-louvers",
+  "name": "Sand Trap Louvers",
+  "family": "Acoustics & Louvers",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Fresh-air intake louver that separates sand and dust before it reaches the plant.",
+  "teaser": "CVS Sand Trap Louvers are specially designed to protect air intake from wind-driven sand. Our unique design combines rows of vertical blades to separate sand from the air stream. The accumulated or filtered sand is then safely channeled away on the sloping sill of the louver or directly exits through the holes provided in bottom frame.",
+  "certifications": [
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Sand-Trap-Louvers.webp",
+  "url": "/cvs-website-redesign/products/sand-trap-louvers/"
+ },
+ {
+  "slug": "wind-driven-rain-louvers",
+  "name": "Wind-driven Rain Louvers",
+  "family": "Acoustics & Louvers",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Intake louver that rejects wind-driven rain at the plant room wall.",
+  "teaser": "CVS Wind Driven Rain Louvers prevent water penetration during major storm events, where high winds could push heavy rainfall through a standard louver. In many cases, a wind driven rain louver will provide better protection from rainwater than a standard louver rated for water penetration.",
+  "certifications": [
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Wind-driven-Rain-Louvers.webp",
+  "url": "/cvs-website-redesign/products/wind-driven-rain-louvers/"
+ },
+ {
+  "slug": "adjustable-louvers",
+  "name": "Adjustable Louvers",
+  "family": "Acoustics & Louvers",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Adjustable louver on the facade, controlling outside air for free cooling.",
+  "teaser": "CVS Adjustable Louver has blades that can be opened or closed either manually or mechanically with an electric actuator. This type of louver is used when the opening needs to be closed up to provide a more positive rain barrier. Operable extruded aluminum and fabricated steel CVS Adjustable Blade Louvers protect air intake and exhaust openings in exterior walls. When in the open position these louvers function as a conventional louver while providing tight shutoff from air and other elements when in the closed position. These products are most often provided with factory-mounted manual quadrants or electric actuators.",
+  "certifications": [
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Adjustable-Louvers.webp",
+  "url": "/cvs-website-redesign/products/adjustable-louvers/"
+ },
+ {
+  "slug": "combination-louvers",
+  "name": "Combination Louvers",
+  "family": "Acoustics & Louvers",
+  "scene": "tower",
+  "floor": "roof",
+  "where": "Combination louver on the plant room: weather protection and airflow control in one.",
+  "teaser": "CVS Combination Louvers act as a Louver/Damper combination. They utilize fixed louver blades in the front and adjustable blades in the rear that can be opened or closed with manual quadrant or electric actuator. These louvers are popular for warehouse applications and other structures in which you want to close the airflow without the use of a damper.",
+  "certifications": [
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Combination-Louvers.webp",
+  "url": "/cvs-website-redesign/products/combination-louvers/"
+ },
+ {
+  "slug": "airfoil-blade-combination-fire-smoke-dampers",
+  "name": "Airfoil Blade Combination Fire & Smoke Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l7",
+  "where": "Combination fire/smoke damper where the main duct leaves the riser shaft.",
+  "teaser": "FSD-AF and F/S-AFM is a series of CVS-SAFE4 UL/ULC classified combination fire & smoke dampers manufactured with “Airfoil” type blades. These dampers have been investigated for fire protection rating of 1-1/2-hour or 3-hour (UL555) and at minimum velocities of 2000 feet per minute at 4 in. w.g. of static pressure for the range of “3V” blade models and maximum velocities of 4000 feet per minute at 6 in. w.g. of static pressure for the range of “Airfoil” blade models for a leakage rating as defined under Class I or Class II (UL555S).",
+  "certifications": [
+   "UL C",
+   "UL 555",
+   "UL 555S"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Airfoil-Blade-Combination-Fire-Smoke-Dampers.webp",
+  "url": "/cvs-website-redesign/products/airfoil-blade-combination-fire-smoke-dampers/"
+ },
+ {
+  "slug": "spiral-round-seamed-ductwork",
+  "name": "Spiral & Round Seamed Ductwork",
+  "family": "Air Distribution",
+  "scene": "tower",
+  "floor": "l7",
+  "where": "Spiral round ductwork distributing supply air across the open-plan office.",
+  "teaser": "CVS Round Ductwork offers advantages such as faster installation, lower costs, reduced leakage, lower pressure drops, and improved operational efficiency. Spiral wound ductwork and fittings, fabricated to industry standards, are utilized in large-scale projects due to their notably low leakage rates and selfsealing mechanisms.",
+  "certifications": [
+   "DW/144",
+   "SMACNA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Spiral-Round-Seamed-Ductwork.webp",
+  "url": "/cvs-website-redesign/products/spiral-round-seamed-ductwork/"
+ },
+ {
+  "slug": "round-dampers",
+  "name": "Round Dampers",
+  "family": "Air Control",
+  "scene": "tower",
+  "floor": "l7",
+  "where": "Round control damper balancing airflow in the branch ducts.",
+  "teaser": "CVS Round Control Dampers are suitable for installation in round ductwork and comply with the requirements of SMACNA, DW144 and AMCA relating to these dampers. Available in various materials including Galvanized Steel, and Stainless-Steel construction.",
+  "certifications": [
+   "SMACNA",
+   "DW/144",
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Round-Dampers.webp",
+  "url": "/cvs-website-redesign/products/round-dampers/"
+ },
+ {
+  "slug": "bypass-vav-cav-boxes",
+  "name": "Bypass VAV/CAV Boxes",
+  "family": "Air Distribution",
+  "scene": "tower",
+  "floor": "l7",
+  "where": "Bypass VAV box for zones served by constant-volume air handling units.",
+  "teaser": "CVS Bypass Air Terminals units are used to achieve variable air volume delivery of conditioned air to a space or zone where constant volume air handlers exist. Variable air volume control is achieved by directing air flow either to the space or to a bypass port in direct response to a signal from the room thermostat. A locking quadrant on the inlet balancing damper determines the total air flow through the box.",
+  "certifications": [
+   "AHRI (IN PROGRESS)"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Bypass-VAV.webp",
+  "url": "/cvs-website-redesign/products/bypass-vav-cav-boxes/"
+ },
+ {
+  "slug": "round-access-doors",
+  "name": "Round Access Doors",
+  "family": "Air Distribution",
+  "scene": "tower",
+  "floor": "l7",
+  "where": "Round access door on the spiral duct for inspection.",
+  "teaser": "CVS access doors are available in hingeless and hinged types of round access doors. They are designed to provide efficient and secure service access to critical areas in both fire-rated and non-fire-rated ducts for a wide range of commercial, industrial, and residential applications. These doors are available in various materials, including galvanized steel, mild steel, aluminum, Aluzinc, and stainless steel.",
+  "certifications": [],
+  "image": "/cvs-website-redesign/assets/img/cut/Round-Access-Doors.webp",
+  "url": "/cvs-website-redesign/products/round-access-doors/"
+ },
+ {
+  "slug": "3v-blade-combination-fire-smoke-dampers",
+  "name": "3V Blade Combination Fire & Smoke Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l5",
+  "where": "3V-blade combination fire/smoke damper where the corridor duct crosses into the riser.",
+  "teaser": "FSD-3V is a series of CVS-SAFE4 UL/ULC classified combination fire & smoke dampers manufactured with “3V” type blades. These dampers have been investigated for fire protection rating of 1-1/2-hour or 3-hour (UL555) and at minimum 2000 feet per minute at 4 in. w.g. of static pressure for a leakage rating as defined under Class I or Class II (UL555S).",
+  "certifications": [
+   "UL C",
+   "UL 555",
+   "UL 555S"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/3V-Blade-Combination-Fire-Smoke-Dampers.webp",
+  "url": "/cvs-website-redesign/products/3v-blade-combination-fire-smoke-dampers/"
+ },
+ {
+  "slug": "corridor-dampers",
+  "name": "Corridor Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l5",
+  "where": "UL-classified corridor damper in the corridor ceiling, part of the corridor smoke management system.",
+  "teaser": "CVS-SAFE4 Corridor Dampers are intended for use where air ducts penetrate or terminate at horizontal openings in the ceilings of interior corridors, as defined in the IBC, or where permitted by the authority having jurisdiction.",
+  "certifications": [
+   "UL 555",
+   "UL 555S"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Corridor-Dampers.webp",
+  "url": "/cvs-website-redesign/products/corridor-dampers/"
+ },
+ {
+  "slug": "out-of-wall-front-access-combination-fire-smoke-dampers",
+  "name": "Out of Wall & Front Access Combination Fire & Smoke Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l5",
+  "where": "Combination fire/smoke damper with out-of-wall, front-access installation.",
+  "teaser": "CVS-SAFE4 Out of Wall and Front Access Combination Fire & Smoke Dampers are UL555 and UL555S tested and intended to protect HVAC penetrations made through fire and smoke rated walls and floors. These fire and leakage-rated dampers have been investigated for both a fire protection rating of 1-1/2-hour and a leakage rating as defined under Class I or Class II. Leakage ratings of combination fire & smoke dampers are determined at an elevated temperature 350°F. Leakage ratings of combination fire & smoke dampers are established based on test conditions using heated air. The basic requirement for combination fire & smoke dampers is operation at 2000 feet per minute when open and 4 w.g. of static pressure when closed.",
+  "certifications": [
+   "UL 555",
+   "UL 555S"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Out-of-Wall-Front-Access-Combination-Fire-Smoke-Dampers.webp",
+  "url": "/cvs-website-redesign/products/out-of-wall-front-access-combination-fire-smoke-dampers/"
+ },
+ {
+  "slug": "3v-blade-smoke-dampers",
+  "name": "3V Blade Smoke Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l5",
+  "where": "3V-blade smoke damper on the corridor branch duct.",
+  "teaser": "SSD-3V is a series of CVS-SAFE4 UL/ULC classified smoke dampers manufactured with “3V” type blades. These dampers are tested under UL555S at a minimum of 2000 feet per minute at 4 in. w.g. of static pressure and labelled Class I or Class II leakage rated smoke damper",
+  "certifications": [
+   "UL C",
+   "UL 555S"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/3V-Blade-Smoke-Dampers.webp",
+  "url": "/cvs-website-redesign/products/3v-blade-smoke-dampers/"
+ },
+ {
+  "slug": "out-of-wall-front-access-smoke-dampers",
+  "name": "Out of Wall & Front Access Smoke Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l5",
+  "where": "Smoke damper installed out of the wall with front access, for tight corridor ceilings.",
+  "teaser": "CVS-SAFE4 Out of Wall and Front Access Smoke Dampers are tested to UL555S standard. These UL Classified dampers are intended to protect HVAC penetrations made through only smoke rated walls and floors. These leakage rated dampers have been investigated for a leakage rating as defined under Class I or Class II at an elevated temperature 350 deg. F. Leage ratings of smoke dampers are established based on test conditions using heated air. The basic requirement for a smoke damper is to operate at 2000 feet per minute when open and 4″ w.g. of static pressure when closed.",
+  "certifications": [
+   "UL 555S"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Out-of-Wall-and-Front-Access-Smoke-Dampers.webp",
+  "url": "/cvs-website-redesign/products/out-of-wall-front-access-smoke-dampers/"
+ },
+ {
+  "slug": "smoke-dampers",
+  "name": "Smoke Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l5",
+  "where": "Smoke damper controlling how smoke moves through the duct system during a fire.",
+  "teaser": "CVS-SAFE4 Smoke dampers which are also known as leakage-rated dampers are tested and labelled under UL555S and are constructed to restrict the spread of smoke in HVAC systems that are designed to be automatically shut down in the event of a fire, or open to control the movement of smoke within a building when the HVAC system is part of an engineered smoke control system as specified in NFPA 90A.",
+  "certifications": [
+   "UL 555S"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Smoke-Dampers.webp",
+  "url": "/cvs-website-redesign/products/smoke-dampers/"
+ },
+ {
+  "slug": "out-of-wall-and-front-access-dampers",
+  "name": "Out of Wall and Front Access Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l5",
+  "where": "Corridor smoke management damper serviced from the front where the wall itself cannot be reached.",
+  "teaser": "CVS-SAFE4 Out of Wall and Front Access Combination Fire & Smoke Dampers are tested to UL555 and UL555S standards. These UL Classified dampers are intended to protect HVAC penetrations made through fire and smoke rated walls and floors. These fire and leakage-rated dampers have been investigated for both a fire protection rating of 1-1/2-hour and a leakage rating as defined under Class I or Class II at an elevated temperature of 350°F.",
+  "certifications": [
+   "UL 555",
+   "UL 555S"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Out-of-Wall-and-Front-Access-Dampers.webp",
+  "url": "/cvs-website-redesign/products/out-of-wall-and-front-access-dampers/"
+ },
+ {
+  "slug": "rectangular-ductwork",
+  "name": "Rectangular Ductwork",
+  "family": "Air Distribution",
+  "scene": "tower",
+  "floor": "l4",
+  "where": "Main rectangular supply duct running through the ceiling void from the riser.",
+  "teaser": "CVS Rectangular Ducts are manufactured to meet the most stringent HVAC and industrial specifications and quality standards. Rectangular GI ducts are fabricated from hot-dipped galvanized steel sheets of lock-forming quality, which is the standard duct material. All types of duct accessories, including flanges, raw ends, and airtight clamps, are also available.",
+  "certifications": [
+   "DW/144",
+   "SMACNA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Rectangular-Ductwork.webp",
+  "url": "/cvs-website-redesign/products/rectangular-ductwork/"
+ },
+ {
+  "slug": "multi-blade-fire-dampers",
+  "name": "Multi-blade Fire Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l4",
+  "where": "Multi-blade fire damper where the large supply main leaves the riser shaft.",
+  "teaser": "In high-rise buildings, when riser shaft ducts penetrate fire/smoke barriers and enter compartments, it is mandatory to install a fire damper in the HVAC opening to maintain the integrity of the barrier, as required by international and local standards and codes such as the UAE Fire & Life Safety Code, IBC, and NFPA. Additionally, air balancing is required when the HVAC branch duct enters a compartment. To achieve this, a volume control damper must also be installed after the fire damper.",
+  "certifications": [
+   "UL"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Multi-blade-Fire-Dampers.webp",
+  "url": "/cvs-website-redesign/products/multi-blade-fire-dampers/"
+ },
+ {
+  "slug": "square-rectangular-access-doors",
+  "name": "Square & Rectangle Access Doors",
+  "family": "Air Distribution",
+  "scene": "tower",
+  "floor": "l4",
+  "where": "Access door in the duct for inspecting and cleaning dampers and coils.",
+  "teaser": "CVS access doors are available in hingeless and hinged types, including square and rectangular access doors. These doors are designed to provide efficient and secure service access to critical areas in both fire-rated and non-fire-rated ducts for a wide range of commercial, industrial, and residential applications. They are available in various materials, including galvanized steel, mild steel, aluminum, Aluzinc, and stainless steel.",
+  "certifications": [],
+  "image": "/cvs-website-redesign/assets/img/cut/Square-Rectangle-Access-Doors.webp",
+  "url": "/cvs-website-redesign/products/square-rectangular-access-doors/"
+ },
+ {
+  "slug": "rectangular-dampers",
+  "name": "Rectangular Dampers",
+  "family": "Air Control",
+  "scene": "tower",
+  "floor": "l4",
+  "where": "Rectangular control damper balancing supply air to each office zone.",
+  "teaser": "CVS Rectangular Control Dampers are suitable for installation in rectangular ductwork and comply with the requirements of SMACNA, DW144 and AMCA relating to these dampers. Available in various materials including Extruded Aluminum, Galvanized Steel, and Stainless-Steel construction.",
+  "certifications": [
+   "SMACNA",
+   "DW/144",
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Rectangular-Dampers.webp",
+  "url": "/cvs-website-redesign/products/rectangular-dampers/"
+ },
+ {
+  "slug": "static-fire-dampers",
+  "name": "Static Fire Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l4",
+  "where": "Static fire damper for systems that shut down on a fire alarm.",
+  "teaser": "CVS offers a comprehensive range of UL Classified Life Safety Dampers, including fire dampers, smoke dampers, combination fire and smoke dampers, corridor dampers, and ceiling dampers. These life safety dampers are designed to prevent the spread of flame, smoke, and heat during a fire. The complete range of CVS-SAFE4 dampers complies with all applicable codes and standards, including UL, NFPA, and ICC.",
+  "certifications": [
+   "UL"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Static-Fire-Dampers.webp",
+  "url": "/cvs-website-redesign/products/static-fire-dampers/"
+ },
+ {
+  "slug": "pressure-independent-vav-cav-boxes",
+  "name": "Pressure Independent VAV/CAV Boxes",
+  "family": "Air Distribution",
+  "scene": "tower",
+  "floor": "l4",
+  "where": "Pressure-independent VAV box delivering exactly the airflow each zone needs, whatever the duct pressure.",
+  "teaser": "CVS pressure-independent duct terminal units are essential for HVAC systems, as variable air volume (VAV) systems reduce operating costs by minimizing central fan and refrigeration energy usage. Furthermore, VAV systems lower initial costs by allowing designers to capitalize on the building’s diversity.",
+  "certifications": [
+   "AHRI (IN PROGRESS)"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Pressure-Independent-VAV-CAV-Boxes-1.webp",
+  "url": "/cvs-website-redesign/products/pressure-independent-vav-cav-boxes/"
+ },
+ {
+  "slug": "ceiling-dampers",
+  "name": "Ceiling Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l4",
+  "where": "Ceiling radiation damper keeping the fire-rated ceiling intact at diffuser openings.",
+  "teaser": "CVS-SAFE4 Ceiling Dampers are tested to either UL 555C (for non-wood truss/joist construction) or UL 263 (for wood truss/joist construction). They are designed to serve as a heat barrier in air-handling openings that penetrate the ceiling membrane of fire-resistive floor-ceiling or roof-ceiling assemblies for which they have been evaluated.",
+  "certifications": [
+   "UL 555C"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Ceiling-Dampers-1.webp",
+  "url": "/cvs-website-redesign/products/ceiling-dampers/"
+ },
+ {
+  "slug": "airfoil-blade-smoke-dampers",
+  "name": "Airfoil Blade Smoke Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l4",
+  "where": "Low-leakage airfoil-blade smoke damper that opens on the fire floor to extract smoke.",
+  "teaser": "SSD-AF and S-AFM is a series of CVS-SAFE4 UL/ULC classified smoke dampers manufactured with “Airfoil” type blades. These dampers are tested under UL555S at a maximum of 4000 feet per minute at 6 in. w.g. of static pressure and labelled Class I or Class II leakage rated smoke damper",
+  "certifications": [
+   "UL C",
+   "UL 555S"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Airfoil-Blade-Smoke-Dampers.webp",
+  "url": "/cvs-website-redesign/products/airfoil-blade-smoke-dampers/"
+ },
+ {
+  "slug": "non-coated-fire-rated-ductwork",
+  "name": "Non-Coated Fire-Rated Ductwork",
+  "family": "Passive Fire Protection",
+  "scene": "tower",
+  "floor": "l4",
+  "where": "SAFE4 fire-rated ductwork forming the smoke extract riser, crossing compartment walls without fire dampers and with no coating needed.",
+  "teaser": "SAFE4 Fire-Resisting Ductwork is a non-coated system suitable for installation in multi-compartment and single-compartment applications, including smoke extracts, kitchen extracts, pressurization, and ventilation systems. SAFE4 is also your sustainable partner, designed to reduce energy consumption in construction, create a low carbon footprint, and offer a product that is 99% recyclable.",
+  "certifications": [
+   "BS 476",
+   "EN 1366-1",
+   "DW/144",
+   "SMACNA",
+   "CERTIFIRE"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Non-Coated-Fire-Rated-Ductwork-1.webp",
+  "url": "/cvs-website-redesign/products/non-coated-fire-rated-ductwork/"
+ },
+ {
+  "slug": "combination-fire-smoke-dampers",
+  "name": "Combination Fire & Smoke Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l1",
+  "where": "Combination fire/smoke damper at the riser connection on this floor.",
+  "teaser": "CVS-SAFE4 Combination Fire & Smoke Dampers are UL555 and UL555S tested and intended to protect HVAC penetrations made through fire and smoke rated walls and floors. These fire and leakage-rated dampers have been investigated for both a fire protection rating of 1-1/2-hour or 3-hour and a leakage rating as defined under Class I or Class II. Leakage ratings of combination fire & smoke dampers are determined at an elevated temperature of 250°F or 350°F. Leakage ratings of combination fire & smoke dampers are established based on test conditions using heated air.",
+  "certifications": [
+   "UL 555",
+   "UL 555S"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Combination-Fire-Smoke-Dampers.webp",
+  "url": "/cvs-website-redesign/products/combination-fire-smoke-dampers/"
+ },
+ {
+  "slug": "fire-dampers",
+  "name": "Fire Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l1",
+  "where": "Fire damper where the duct passes through the compartment wall between restaurant and kitchen.",
+  "teaser": "CVS-SAFE4 Fire Dampers are UL555 tested and labelled devices that are intended for installation where air ducts penetrate or terminate at openings in walls or partitions; in air transfer openings in partitions; and where air ducts extend through floors as specified in NFPA 90A, designed to close upon the detection of heat to further maintain the integrity of the fire-rated barrier. Fire dampers can be installed vertically or horizontally in Static or Dynamic Systems.",
+  "certifications": [
+   "UL 555"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Fire-Dampers.webp",
+  "url": "/cvs-website-redesign/products/fire-dampers/"
+ },
+ {
+  "slug": "true-round-combination-fire-smoke-dampers",
+  "name": "True Round Combination Fire & Smoke Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l1",
+  "where": "True-round combination fire/smoke damper at a fire-rated wall on round duct.",
+  "teaser": "FSD-RD is a series of CVS-SAFE4 UL/ULC classified combination fire & smoke dampers manufactured with “True Round” type blades. These dampers have been investigated for both a fire protection rating of 1-1/2-hour or 3-hour (UL555) and at minimum 2000 feet per minute at 4 in. w.g. of static pressure for a leakage rating as defined under Class I or Class II (UL555S).",
+  "certifications": [
+   "UL C",
+   "UL 555",
+   "UL 555S"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/True-Round-Combination-Fire-Smoke-Dampers.webp",
+  "url": "/cvs-website-redesign/products/true-round-combination-fire-smoke-dampers/"
+ },
+ {
+  "slug": "true-round-smoke-dampers",
+  "name": "True Round Smoke Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l1",
+  "where": "True-round smoke damper on round branch ducts in the restaurant.",
+  "teaser": "CVS offers a comprehensive range of UL Classified Life Safety Dampers, including fire dampers, smoke dampers, combination fire and smoke dampers, corridor dampers, and ceiling dampers. These life safety dampers are designed to prevent the spread of flame, smoke, and heat during a fire. The complete range of CVS-SAFE4 dampers complies with all applicable codes and standards, including UL, NFPA, and ICC.",
+  "certifications": [
+   "UL"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/True-Round-Smoke-Dampers.webp",
+  "url": "/cvs-website-redesign/products/true-round-smoke-dampers/"
+ },
+ {
+  "slug": "kitchen-exhaust-grease-duct-insulation",
+  "name": "Kitchen Exhaust Grease Duct Insulation",
+  "family": "Passive Fire Protection",
+  "scene": "tower",
+  "floor": "l1",
+  "where": "Grease duct insulation wrapped around the kitchen extract duct, to NFPA 96.",
+  "teaser": "CVS offers FyreWrap Elite 1.5 Insulation, which meets local authority requirements, complies with NFPA 96 requirements, and has been tested to various standards including ASTM E2336, ASTM E2816, UL 2221, ISO 6944, BS 476 Part24, EN 1366-1, ASTM E119, and ASTM E814, etc. which covers almost all the applications.",
+  "certifications": [
+   "NFPA 96",
+   "BS 476",
+   "EN 1366-1",
+   "INTERTEK",
+   "UL"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Fyre-Wrap-Elite-Insulation.webp",
+  "url": "/cvs-website-redesign/products/kitchen-exhaust-grease-duct-insulation/"
+ },
+ {
+  "slug": "fire-rated-access-doors",
+  "name": "Fire-rated Access Doors",
+  "family": "Air Distribution",
+  "scene": "tower",
+  "floor": "l1",
+  "where": "Fire-rated access door on the grease duct for cleaning and inspection.",
+  "teaser": "CVS offers some of the most versatile solutions for fire-rated access panels designed for use in fire-rated ductwork, meeting the requirements of BS476: Part 24 and EN 1366-1 standards. Our industry-leading SAFE4 branded range of fire-rated access panels is certified and tested by Exova-Warringtonfire under Certifire Certificate CF761. Available in both insulated, uninsulated and welded constructions in various materials, our fire-rated panels are suitable for a variety of applications, including fully welded kitchen extract ductwork and smoke and life safety ventilation ductwork. These panels are custom manufactured according to certified standards, providing the highest degree of installation flexibility while maintaining system integrity. All fire-rated access panels are sealed with high-temperature calcium silicate woven gaskets, ensuring tight sealing and functionality at temperatures of up to 1200 °C.",
+  "certifications": [
+   "BS 476",
+   "EN 1366-1"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Fire-rated-Access-Doors.webp",
+  "url": "/cvs-website-redesign/products/fire-rated-access-doors/"
+ },
+ {
+  "slug": "dynamic-fire-dampers",
+  "name": "Dynamic Fire Dampers",
+  "family": "Life Safety Dampers",
+  "scene": "tower",
+  "floor": "l0",
+  "where": "Dynamic fire damper, rated to close against airflow in systems that keep running during a fire.",
+  "teaser": "CVS-SAFE4 Dynamic Fire Dampers are intended for use in dynamic HVAC systems that remain operational during an event of a fire, and may also be employed in static systems. CVS-SAFE4 dynamic fire dampers are available in a wide range with 1-1/2-hour & 3-hour fire endurance ratings; tested at minimum 2000 feet per minute at 4 in. w.g. of static pressure. As required by the NFPA-90A Chapter 5 & IBC Chapter 7, 1-1/2-hour fire dampers are required in walls, floors, and partitions with a fire-resistance rating of less than 3 hours; whereas, 3-hour dampers are applied when there are fire ratings of 3-hours or more.",
+  "certifications": [
+   "UL"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Dynamic-Fire-Dampers.webp",
+  "url": "/cvs-website-redesign/products/dynamic-fire-dampers/"
+ },
+ {
+  "slug": "car-park-jet-fans",
+  "name": "Car Park Jet Fans",
+  "family": "Fans & Air Movement",
+  "scene": "carpark",
+  "floor": null,
+  "where": "Jet fans push air and smoke towards the extract points, with no ductwork needed.",
+  "teaser": "The NOVENCO® car park jet fans are designed for effective ventilation in both compact and large car park facilities, ensuring the removal of exhaust gases and enhancing user comfort and safety. In emergencies, these fans assist fire-fighting services by controlling smoke spread.",
+  "certifications": [
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Car-Park-Jet-Fans.webp",
+  "url": "/cvs-website-redesign/products/car-park-jet-fans/"
+ },
+ {
+  "slug": "tunnel-ventilation-fans",
+  "name": "Tunnel Ventilation Fans",
+  "family": "Fans & Air Movement",
+  "scene": "tunnel",
+  "floor": null,
+  "where": "Reversible jet fans at the tunnel crown, controlling air quality and the direction of smoke.",
+  "teaser": "The NOVENCO® tunnel jet fans are designed for large road, metro, and train tunnels, ensuring effective ventilation and removal of exhaust gases for user safety and comfort. In emergencies, they aid fire-fighting efforts by controlling smoke spread.",
+  "certifications": [
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/Tunnel-Ventilation-Fans.webp",
+  "url": "/cvs-website-redesign/products/tunnel-ventilation-fans/"
+ },
+ {
+  "slug": "tunnel-dampers",
+  "name": "Tunnel Dampers",
+  "family": "Air Control",
+  "scene": "tunnel",
+  "floor": null,
+  "where": "Heavy-duty tunnel damper in the ventilation shaft, opening or isolating the shaft as needed.",
+  "teaser": "CVS Tunnel Dampers are designed for infrastructure and severe-duty air applications. These dampers feature heavy-duty flanged frames and are available in a variety of blade styles and pressure classes. They come in several materials, including galvanized steel, mild steel, and stainless steel.",
+  "certifications": [],
+  "image": "/cvs-website-redesign/assets/img/cut/Tunnel-Dampers-1.webp",
+  "url": "/cvs-website-redesign/products/tunnel-dampers/"
+ },
+ {
+  "slug": "atex-ex",
+  "name": "ATEX & EX",
+  "family": "Fans & Air Movement",
+  "scene": "warehouse",
+  "floor": null,
+  "where": "ATEX-certified fan for explosive atmospheres in the process area.",
+  "teaser": "The NOVENCO® ATEX and EX fans are designed for safe operation in hazardous environments, including land, marine, and offshore ventilation systems. Compact and robust, these fans are suitable for harsh conditions in industrial and process ventilation.",
+  "certifications": [
+   "ATEX",
+   "AMCA"
+  ],
+  "image": "/cvs-website-redesign/assets/img/cut/ATEX-EX.webp",
+  "url": "/cvs-website-redesign/products/atex-ex/"
+ },
+ {
+  "slug": "industrial-dampers",
+  "name": "Industrial Dampers",
+  "family": "Air Control",
+  "scene": "warehouse",
+  "floor": null,
+  "where": "Heavy-duty industrial damper for process and high-temperature airflow.",
+  "teaser": "CVS Industrial Dampers are designed for infrastructure and severe-duty air applications. These dampers feature heavy-duty flanged frames and are available in a variety of blade styles and pressure classes. They come in several materials, including galvanized steel, mild steel, and stainless steel.",
+  "certifications": [],
+  "image": "/cvs-website-redesign/assets/img/cut/Industrial-Dampers-1.webp",
+  "url": "/cvs-website-redesign/products/industrial-dampers/"
+ }
+]
