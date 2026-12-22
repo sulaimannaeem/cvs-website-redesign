@@ -817,7 +817,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/hd-392-round-blades-industrial-control-damper.pdf",
-   "t": "HD-392 – Round Blades, Industrial Control Damper"
+   "t": "HD-392 – Round Blades, Industrial Control Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "6000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "10 in. w.g."
+    ]
+   ]
   },
   {
    "c": "HD-492",
@@ -884,7 +894,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/hd-492-round-blades-industrial-control-damper.pdf",
-   "t": "HD-492 – Round Blades, Industrial Control Damper"
+   "t": "HD-492 – Round Blades, Industrial Control Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "6400 fpm"
+    ],
+    [
+     "Rated pressure",
+     "20 in. w.g."
+    ]
+   ]
   },
   {
    "c": "HD-492-ISO",
@@ -951,12 +971,19 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/hd-492-iso-round-blades-industrial-isolation-damper.pdf",
-   "t": "HD-492-ISO – Round Blades, Industrial Isolation Damper"
+   "t": "HD-492-ISO – Round Blades, Industrial Isolation Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "6400 fpm"
+    ]
+   ]
   }
  ],
  "src": [
   "Submittal titles (blade, operation, control/isolation)",
-  "Industrial/tunnel damper description: galvanized, mild and stainless steel"
+  "Industrial/tunnel damper description: galvanized, mild and stainless steel",
+  "CVS datasheet PDFs (mined/facts.json): 12 items enriched with sizes and ratings"
  ],
  "gaps": [
   "Pressure classes and size ranges for NAH-720/721 variants -1 to -4 and HD series"

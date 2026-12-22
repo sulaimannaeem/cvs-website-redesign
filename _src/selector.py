@@ -613,8 +613,44 @@ def access_doors():
 BUILDERS = [life_safety, control, industrial, louvers, attenuators, fans, vav, ductwork, insulation, access_doors]
 
 
+FACTS = SEL / 'mined' / 'facts.json'
+
+
+def _fact_for(models, code):
+    if code in models: return models[code]
+    best = max((m for m in models if code.startswith(m + '-')), key=len, default=None)
+    return models[best] if best else None
+
+
 def apply_facts(f):
     """Merge datasheet facts (sizes, ratings) from mined/facts.json where they map cleanly onto items."""
+    if not FACTS.exists(): return f
+    facts = json.loads(FACTS.read_text())
+    n = 0
+    for it in f['items']:
+        m = _fact_for(facts.get(it['s'], {}).get('models', {}), it['c'])
+        if not m: continue
+        num = lambda v: isinstance(v, (int, float))
+        if 'size' not in it:
+            lo, hi = m.get('size_min_mm'), m.get('size_max_mm')
+            if lo and hi:
+                it['size'] = {'w': [lo[0], hi[0]], 'h': [lo[1], hi[1]]}
+            elif num(m.get('dia_min_mm')) and num(m.get('dia_max_mm')):
+                it['size'] = {'d': [m['dia_min_mm'], m['dia_max_mm']]}
+        sp = it.setdefault('sp', [])
+        have = {k for k, _ in sp}
+        if num(m.get('depth_mm')) and 'Depth' not in have:
+            sp.append(['Depth', f"{m['depth_mm']:g} mm"])
+        if num(m.get('velocity_fpm')):
+            v = f"{m['velocity_fpm']:g} fpm" + (f" ({m['velocity_ms']:g} m/s)" if num(m.get('velocity_ms')) else '')
+            sp.append(['Rated velocity', v])
+        if num(m.get('pressure_inwg')):
+            sp.append(['Rated pressure', f"{m['pressure_inwg']:g} in. w.g."])
+        if num(m.get('water_penetration_fpm')) and 'Water penetration begins at' not in have:
+            sp.append(['Water penetration begins at', f"{m['water_penetration_fpm']:g} fpm"])
+        if not sp: del it['sp']
+        n += 1
+    if n: f.setdefault('src', []).append(f'CVS datasheet PDFs (mined/facts.json): {n} items enriched with sizes and ratings')
     return f
 
 
@@ -670,7 +706,7 @@ def translatable(s):
     s = s.strip()
     if not re.search(r'[A-Za-z]{2}', s): return False
     if CODE.fullmatch(s): return False
-    if re.fullmatch(r'[\d.,½\s×–-]+(mm|ga)', s): return False
+    if not re.search(r'[A-Za-z]{2}', re.sub(r'\b(mm|ga|fpm|m/s|in\. w\.g\.)', '', s)): return False
     return True
 
 
@@ -700,7 +736,8 @@ def build(root, P_site=None):
     t.update({n: tr(n) for f in fams for n in f['names'].values()})
     t = {k: v for k, v in t.items() if v != k}
     (d / 'selector.ar.json').write_text(json.dumps({'t': t}, ensure_ascii=False, separators=(',', ':')))
-    (SEL / 'missing_ar.txt').write_text('\n'.join(sorted(set(miss))) + ('\n' if miss else ''))
+    if miss: (SEL / 'missing_ar.txt').write_text('\n'.join(sorted(set(miss))) + '\n')
+    else: (SEL / 'missing_ar.txt').unlink(missing_ok=True)
     print(f'selector: {len(fams)} families, {sum(len(f["items"]) for f in fams)} items, ar missing {len(set(miss))}')
 
 

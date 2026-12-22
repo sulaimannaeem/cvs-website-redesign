@@ -413,7 +413,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/3v-blade-smoke-dampers/submittals/ssd-3v-201-class-I-3v-blade-smoke-damper.pdf",
-   "t": "SSD-3V-201 – Class I, 3V-Blade Smoke Damper"
+   "t": "SSD-3V-201 – Class I, 3V-Blade Smoke Damper",
+   "sp": [
+    [
+     "Depth",
+     "127 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "SSD-3V-202",
@@ -585,7 +599,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/3v-blade-smoke-dampers/submittals/ssd-3v-202-class-II-3v-blade-smoke-damper.pdf",
-   "t": "SSD-3V-202 – Class II, 3V-Blade Smoke Damper"
+   "t": "SSD-3V-202 – Class II, 3V-Blade Smoke Damper",
+   "sp": [
+    [
+     "Depth",
+     "127 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "SSD-AF-201",
@@ -757,7 +785,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/airfoil-blade-smoke-dampers/submittals/ssd-af-201-class-I-airfoil-blade-smoke-damper.pdf",
-   "t": "SSD-AF-201 – Class I, Airfoil Blade Smoke Damper"
+   "t": "SSD-AF-201 – Class I, Airfoil Blade Smoke Damper",
+   "sp": [
+    [
+     "Depth",
+     "127 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "SSD-AF-202",
@@ -929,7 +971,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/airfoil-blade-smoke-dampers/submittals/ssd-af-202-class-II-airfoil-blade-smoke-damper.pdf",
-   "t": "SSD-AF-202 – Class II, Airfoil Blade Smoke Damper"
+   "t": "SSD-AF-202 – Class II, Airfoil Blade Smoke Damper",
+   "sp": [
+    [
+     "Depth",
+     "127 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "S-AFM-PB-I",
@@ -3161,7 +3217,17 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-211-1.5-hour-class-I-3v-blade-combination-fire-smoke-damper.pdf",
-   "t": "FSD-3V-211 – 1.5 Hour, Class I, 3V Blade Combination Fire & Smoke Damper"
+   "t": "FSD-3V-211 – 1.5 Hour, Class I, 3V Blade Combination Fire & Smoke Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "2000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FSD-3V-231",
@@ -3365,7 +3431,17 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-231-3-hour-class-I-3v-blade-combination-fire-smoke-damper.pdf",
-   "t": "FSD-3V-231 – 3 Hour, Class I, 3V Blade Combination Fire & Smoke Damper"
+   "t": "FSD-3V-231 – 3 Hour, Class I, 3V Blade Combination Fire & Smoke Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "2000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FSD-3V-212",
@@ -3569,7 +3645,17 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-212-1.5-hour-class-II-3v-blade-combination-fire-smoke-damper.pdf",
-   "t": "FSD-3V-212 – 1.5 Hour, Class II, 3V Blade Combination Fire & Smoke Damper"
+   "t": "FSD-3V-212 – 1.5 Hour, Class II, 3V Blade Combination Fire & Smoke Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "2000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FSD-3V-232",
@@ -3773,7 +3859,17 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-232-3-hour-class-II-3v-blade-combination-fire-smoke-damper.pdf",
-   "t": "FSD-3V-232 – 3 Hour, Class II, 3V Blade Combination Fire & Smoke Damper"
+   "t": "FSD-3V-232 – 3 Hour, Class II, 3V Blade Combination Fire & Smoke Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "2000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FSD-AF-211",
@@ -3977,7 +4073,17 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-211-1.5-hour-class-I-airfoil-blade-combination-fire-smoke-damper.pdf",
-   "t": "FSD-AF-211 – 1.5 Hour, Class I, Airfoil Blade Combination Fire & Smoke Damper"
+   "t": "FSD-AF-211 – 1.5 Hour, Class I, Airfoil Blade Combination Fire & Smoke Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "2000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FSD-AF-231",
@@ -4181,7 +4287,17 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-231-3-hour-class-I-airfoil-blade-combination-fire-smoke-damper.pdf",
-   "t": "FSD-AF-231 – 3 Hour, Class I, Airfoil Blade Combination Fire & Smoke Damper"
+   "t": "FSD-AF-231 – 3 Hour, Class I, Airfoil Blade Combination Fire & Smoke Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "2000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FSD-AF-212",
@@ -4385,7 +4501,17 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-212-1.5-hour-class-II-airfoil-blade-combination-fire-smoke-damper.pdf",
-   "t": "FSD-AF-212 – 1.5 Hour, Class II, Airfoil Blade Combination Fire & Smoke Damper"
+   "t": "FSD-AF-212 – 1.5 Hour, Class II, Airfoil Blade Combination Fire & Smoke Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "2000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FSD-AF-232",
@@ -4589,7 +4715,17 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-231-3-hour-class-II-airfoil-blade-combination-fire-smoke-damper.pdf",
-   "t": "FSD-AF-232 – 3 Hour, Class II, Airfoil Blade Combination Fire & Smoke Damper"
+   "t": "FSD-AF-232 – 3 Hour, Class II, Airfoil Blade Combination Fire & Smoke Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "2000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "F/S-AFM-PB-I",
@@ -12046,7 +12182,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-sl-slimline-frame-curtain-type-static-fire-damper.pdf",
-   "t": "FD-SL – Slimline Frame, Curtain Type Static Fire Damper"
+   "t": "FD-SL – Slimline Frame, Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "55 mm"
+    ]
+   ]
   },
   {
    "c": "FD-SL-B",
@@ -12189,7 +12331,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-sl-slimline-frame-curtain-type-static-fire-damper.pdf",
-   "t": "FD-SL – Slimline Frame, Curtain Type Static Fire Damper"
+   "t": "FD-SL – Slimline Frame, Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "55 mm"
+    ]
+   ]
   },
   {
    "c": "FD-A",
@@ -12332,7 +12480,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-curtain-type-static-fire-damper.pdf",
-   "t": "FD – Curtain Type Static Fire Damper"
+   "t": "FD – Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ]
+   ]
   },
   {
    "c": "FD-B",
@@ -12475,7 +12629,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-curtain-type-static-fire-damper.pdf",
-   "t": "FD – Curtain Type Static Fire Damper"
+   "t": "FD – Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ]
+   ]
   },
   {
    "c": "FD-C-S/R",
@@ -12618,7 +12778,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-curtain-type-static-fire-damper.pdf",
-   "t": "FD – Curtain Type Static Fire Damper"
+   "t": "FD – Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ]
+   ]
   },
   {
    "c": "FD-A-I",
@@ -12761,7 +12927,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-curtain-type-static-fire-damper.pdf",
-   "t": "FD – Curtain Type Static Fire Damper"
+   "t": "FD – Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ]
+   ]
   },
   {
    "c": "FD-B-I",
@@ -12904,7 +13076,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-curtain-type-static-fire-damper.pdf",
-   "t": "FD – Curtain Type Static Fire Damper"
+   "t": "FD – Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ]
+   ]
   },
   {
    "c": "FD-C-S/R-I",
@@ -13047,7 +13225,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-curtain-type-static-fire-damper.pdf",
-   "t": "FD – Curtain Type Static Fire Damper"
+   "t": "FD – Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ]
+   ]
   },
   {
    "c": "FD-A-OW",
@@ -13187,7 +13371,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-ow-out-of-wall-curtain-type-static-fire-damper.pdf",
-   "t": "FD-OW – Out-of-Wall, Curtain Type Static Fire Damper"
+   "t": "FD-OW – Out-of-Wall, Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ]
+   ]
   },
   {
    "c": "FD-B-OW",
@@ -13327,7 +13517,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-ow-out-of-wall-curtain-type-static-fire-damper.pdf",
-   "t": "FD-OW – Out-of-Wall, Curtain Type Static Fire Damper"
+   "t": "FD-OW – Out-of-Wall, Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ]
+   ]
   },
   {
    "c": "FD-C-OW",
@@ -13467,7 +13663,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-ow-out-of-wall-curtain-type-static-fire-damper.pdf",
-   "t": "FD-OW – Out-of-Wall, Curtain Type Static Fire Damper"
+   "t": "FD-OW – Out-of-Wall, Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ]
+   ]
   },
   {
    "c": "FD-SL-OW-A",
@@ -13607,7 +13809,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-sl-ow-out-of-wall-curtain-type-static-fire-damper.pdf",
-   "t": "FD-SL-OW – Slimline Frame, Out-of-Wall, Curtain Type Static Fire Damper"
+   "t": "FD-SL-OW – Slimline Frame, Out-of-Wall, Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "55 mm"
+    ]
+   ]
   },
   {
    "c": "FD-SL-OW-B",
@@ -13747,7 +13955,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-sl-ow-out-of-wall-curtain-type-static-fire-damper.pdf",
-   "t": "FD-SL-OW – Slimline Frame, Out-of-Wall, Curtain Type Static Fire Damper"
+   "t": "FD-SL-OW – Slimline Frame, Out-of-Wall, Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "55 mm"
+    ]
+   ]
   },
   {
    "c": "FD-SL-OW-C",
@@ -13887,7 +14101,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-sl-ow-out-of-wall-curtain-type-static-fire-damper.pdf",
-   "t": "FD-SL-OW – Slimline Frame, Out-of-Wall, Curtain Type Static Fire Damper"
+   "t": "FD-SL-OW – Slimline Frame, Out-of-Wall, Curtain Type Static Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "55 mm"
+    ]
+   ]
   },
   {
    "c": "FDD-SL-A",
@@ -14030,7 +14250,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-sl-slimline-frame-curtain-type-dynamic-fire-damper.pdf",
-   "t": "FDD-SL – Slimline Frame, Curtain Type Dynamic Fire Damper"
+   "t": "FDD-SL – Slimline Frame, Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "55 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-SL-B",
@@ -14173,7 +14407,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-sl-slimline-frame-curtain-type-dynamic-fire-damper.pdf",
-   "t": "FDD-SL – Slimline Frame, Curtain Type Dynamic Fire Damper"
+   "t": "FDD-SL – Slimline Frame, Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "55 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-A",
@@ -14316,7 +14564,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-curtain-type-dynamic-fire-damper.pdf",
-   "t": "FDD – Curtain Type Dynamic Fire Damper"
+   "t": "FDD – Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-B",
@@ -14459,7 +14721,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-curtain-type-dynamic-fire-damper.pdf",
-   "t": "FDD – Curtain Type Dynamic Fire Damper"
+   "t": "FDD – Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-C-S/R",
@@ -14602,7 +14878,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-curtain-type-dynamic-fire-damper.pdf",
-   "t": "FDD – Curtain Type Dynamic Fire Damper"
+   "t": "FDD – Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-A-I",
@@ -14745,7 +15035,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-curtain-type-dynamic-fire-damper.pdf",
-   "t": "FDD – Curtain Type Dynamic Fire Damper"
+   "t": "FDD – Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-B-I",
@@ -14888,7 +15192,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-curtain-type-dynamic-fire-damper.pdf",
-   "t": "FDD – Curtain Type Dynamic Fire Damper"
+   "t": "FDD – Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-C-S/R-I",
@@ -15031,7 +15349,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-curtain-type-dynamic-fire-damper.pdf",
-   "t": "FDD – Curtain Type Dynamic Fire Damper"
+   "t": "FDD – Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-A-OW",
@@ -15171,7 +15503,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-ow-out-of-wall-dynamic-curtain-style-fire-damper.pdf",
-   "t": "FDD-OW – Out-of-Wall, Curtain Type Dynamic Fire Damper"
+   "t": "FDD-OW – Out-of-Wall, Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-B-OW",
@@ -15311,7 +15657,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-ow-out-of-wall-dynamic-curtain-style-fire-damper.pdf",
-   "t": "FDD-OW – Out-of-Wall, Curtain Type Dynamic Fire Damper"
+   "t": "FDD-OW – Out-of-Wall, Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-C-OW",
@@ -15451,7 +15811,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-ow-out-of-wall-dynamic-curtain-style-fire-damper.pdf",
-   "t": "FDD-OW – Out-of-Wall, Curtain Type Dynamic Fire Damper"
+   "t": "FDD-OW – Out-of-Wall, Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "94 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-SL-OW-A",
@@ -15591,7 +15965,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-ow-out-of-wall-dynamic-curtain-style-fire-damper.pdf",
-   "t": "FDD-OW – Out-of-Wall, Curtain Type Dynamic Fire Damper"
+   "t": "FDD-OW – Out-of-Wall, Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "55 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-SL-OW-B",
@@ -15731,7 +16119,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-ow-out-of-wall-dynamic-curtain-style-fire-damper.pdf",
-   "t": "FDD-OW – Out-of-Wall, Curtain Type Dynamic Fire Damper"
+   "t": "FDD-OW – Out-of-Wall, Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "55 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FDD-SL-OW-C",
@@ -15871,7 +16273,21 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-ow-out-of-wall-dynamic-curtain-style-fire-damper.pdf",
-   "t": "FDD-OW – Out-of-Wall, Curtain Type Dynamic Fire Damper"
+   "t": "FDD-OW – Out-of-Wall, Curtain Type Dynamic Fire Damper",
+   "sp": [
+    [
+     "Depth",
+     "55 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FD-USL",
@@ -15939,7 +16355,23 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-usl-ultra-slimline-frame-curtain-type-static-fire-damper.pdf",
-   "t": "FD-USL – Ultra-Slimline Frame, Curtain Type Static Fire Damper"
+   "t": "FD-USL – Ultra-Slimline Frame, Curtain Type Static Fire Damper",
+   "size": {
+    "w": [
+     102,
+     1219
+    ],
+    "h": [
+     102,
+     1219
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "38 mm"
+    ]
+   ]
   },
   {
    "c": "FD-RD",
@@ -15987,7 +16419,19 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-rd-static-true-round-fire-damper.pdf",
-   "t": "FD-RD – Static, True Round Fire Damper"
+   "t": "FD-RD – Static, True Round Fire Damper",
+   "size": {
+    "d": [
+     203,
+     610
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "406 mm"
+    ]
+   ]
   },
   {
    "c": "FDD-RD",
@@ -16035,7 +16479,27 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-rd-dynamic-true-round-fire-damper.pdf",
-   "t": "FDD-RD – Dynamic, True Round Fire Damper"
+   "t": "FDD-RD – Dynamic, True Round Fire Damper",
+   "size": {
+    "d": [
+     203,
+     610
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "406 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm (10.2 m/s)"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "SSD-RD-201",
@@ -16083,7 +16547,19 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/true-round-smoke-dampers/submittals/ssd-rd-201-class%20I,true-round-blade-smoke-damper.pdf",
-   "t": "SSD-RD-201 – Class I, True Round Blade Smoke Damper"
+   "t": "SSD-RD-201 – Class I, True Round Blade Smoke Damper",
+   "size": {
+    "d": [
+     203,
+     610
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "406 mm"
+    ]
+   ]
   },
   {
    "c": "SSD-RD-202",
@@ -16131,7 +16607,19 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/true-round-smoke-dampers/submittals/ssd-rd-202-class-II-true-round-blade-smoke-damper.pdf",
-   "t": "SSD-RD-202 – Class II, True Round Blade Smoke Damper"
+   "t": "SSD-RD-202 – Class II, True Round Blade Smoke Damper",
+   "size": {
+    "d": [
+     203,
+     610
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "406 mm"
+    ]
+   ]
   },
   {
    "c": "FSD-RD-211",
@@ -16189,7 +16677,13 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/true-round-combination-fire-&-smoke-dampers/submittals/fsd-rd-211-1.5-hour-class-I-true-round-combination-fire-smoke-damper.pdf",
-   "t": "FSD-RD-211 – 1.5 Hour, Class I, True Round Combination Fire & Smoke Damper"
+   "t": "FSD-RD-211 – 1.5 Hour, Class I, True Round Combination Fire & Smoke Damper",
+   "size": {
+    "d": [
+     203,
+     610
+    ]
+   }
   },
   {
    "c": "FSD-RD-212",
@@ -16247,7 +16741,13 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/true-round-combination-fire-&-smoke-dampers/submittals/fsd-rd-212-1.5-hour-class-II-true-round-combination-fire-smoke-damper.pdf",
-   "t": "FSD-RD-212 – 1.5 Hour, Class II, True Round Combination Fire & Smoke Damper"
+   "t": "FSD-RD-212 – 1.5 Hour, Class II, True Round Combination Fire & Smoke Damper",
+   "size": {
+    "d": [
+     203,
+     610
+    ]
+   }
   },
   {
    "c": "FSD-3V-CR-211",
@@ -16325,7 +16825,31 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/corridor-damper/submittals/fsd-3v-cr-211-1-hour-class-I-3v-blade-combination-fire-smoke-corridor-damper.pdf",
-   "t": "FSD-3V-CR-211 – 1 Hour, Class I, 3V Blade Corridor Damper"
+   "t": "FSD-3V-CR-211 – 1 Hour, Class I, 3V Blade Corridor Damper",
+   "size": {
+    "w": [
+     203,
+     610
+    ],
+    "h": [
+     203,
+     610
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "127 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FSD-3V-CR-212",
@@ -16403,7 +16927,31 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/corridor-damper/submittals/fsd-3v-cr-212-1-hour-class-II-3v-blade-combination-fire-smoke-corridor-damper.pdf",
-   "t": "FSD-3V-CR-212 – 1 Hour, Class II, 3V Blade Corridor Damper"
+   "t": "FSD-3V-CR-212 – 1 Hour, Class II, 3V Blade Corridor Damper",
+   "size": {
+    "w": [
+     203,
+     610
+    ],
+    "h": [
+     203,
+     610
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "127 mm"
+    ],
+    [
+     "Rated velocity",
+     "2000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FSD-3V-CR-231",
@@ -16461,7 +17009,27 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-cr-231-3-hour-class-I-3v-blade-corridor-fire-smoke-damper.pdf",
-   "t": "FSD-3V-CR-231 – 3 Hour, Class I, 3V Blade Combination Fire & Smoke Corridor Damper"
+   "t": "FSD-3V-CR-231 – 3 Hour, Class I, 3V Blade Combination Fire & Smoke Corridor Damper",
+   "size": {
+    "w": [
+     203,
+     610
+    ],
+    "h": [
+     203,
+     610
+    ]
+   },
+   "sp": [
+    [
+     "Rated velocity",
+     "2000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "FSD-3V-CR-232",
@@ -16519,7 +17087,27 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-cr-232-3-hour-class-I-3v-blade-corridor-fire-smoke-damper.pdf",
-   "t": "FSD-3V-CR-232 – 3 Hour, Class II, 3V Blade Combination Fire & Smoke Corridor Damper"
+   "t": "FSD-3V-CR-232 – 3 Hour, Class II, 3V Blade Combination Fire & Smoke Corridor Damper",
+   "size": {
+    "w": [
+     203,
+     610
+    ],
+    "h": [
+     203,
+     610
+    ]
+   },
+   "sp": [
+    [
+     "Rated velocity",
+     "2000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "C-RD",
@@ -16567,7 +17155,13 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-rd-butterfly-style-round-ceiling-radiation-damper.pdf",
-   "t": "C-RD – Butterfly Style, Round Ceiling Damper"
+   "t": "C-RD – Butterfly Style, Round Ceiling Damper",
+   "size": {
+    "d": [
+     127,
+     457
+    ]
+   }
   },
   {
    "c": "C-RD-A",
@@ -16615,7 +17209,13 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-rd-a-butterfly-style-round-ceiling-radiation-damper-with-volume-adjuster.pdf",
-   "t": "C-RD-A – Butterfly Style, Round Ceiling Damper with Volume Adjuster"
+   "t": "C-RD-A – Butterfly Style, Round Ceiling Damper with Volume Adjuster",
+   "size": {
+    "d": [
+     127,
+     457
+    ]
+   }
   },
   {
    "c": "C-RD-T",
@@ -16663,7 +17263,13 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-rd-t-butterfly-style-round-to-square-ceiling-radiation-damper.pdf",
-   "t": "C-RD-T – Butterfly Style, Round-to-Square Ceiling Damper"
+   "t": "C-RD-T – Butterfly Style, Round-to-Square Ceiling Damper",
+   "size": {
+    "d": [
+     127,
+     457
+    ]
+   }
   },
   {
    "c": "C-RD-A/T",
@@ -16711,7 +17317,13 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-rd-a-t-butterfly-style-round-to-Square-ceiling-radiation-damper-with-volume-adjuster.pdf",
-   "t": "C-RD-A/T – Butterfly Style, Round-to-Square Ceiling Damper with Volume Adjuster"
+   "t": "C-RD-A/T – Butterfly Style, Round-to-Square Ceiling Damper with Volume Adjuster",
+   "size": {
+    "d": [
+     127,
+     457
+    ]
+   }
   },
   {
    "c": "C-RD-HC",
@@ -16855,7 +17467,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-fs-fabric-curtain-type-blade-square-rectangular-ceiling-radiation-damper.pdf",
-   "t": "C/FS – Fabric Curtain Type Blade, Square/Rectangular Ceiling Damper"
+   "t": "C/FS – Fabric Curtain Type Blade, Square/Rectangular Ceiling Damper",
+   "size": {
+    "w": [
+     102,
+     610
+    ],
+    "h": [
+     102,
+     610
+    ]
+   }
   },
   {
    "c": "C/FSB",
@@ -16903,7 +17525,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-fsb-fabric-curtain-type-blade-square-rectangular-ceiling-radiation-damper.pdf",
-   "t": "C/FSB – Fabric Curtain Type Blade, Square/Rectangular Ceiling Damper"
+   "t": "C/FSB – Fabric Curtain Type Blade, Square/Rectangular Ceiling Damper",
+   "size": {
+    "w": [
+     102,
+     610
+    ],
+    "h": [
+     102,
+     559
+    ]
+   }
   },
   {
    "c": "C/FSX",
@@ -16951,7 +17583,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-fsx-fabric-curtain-type-blade-square-rectangular-ceiling-radiation-damper.pdf",
-   "t": "C/FSX – Fabric Curtain Type Blade, Square/Rectangular Ceiling Damper"
+   "t": "C/FSX – Fabric Curtain Type Blade, Square/Rectangular Ceiling Damper",
+   "size": {
+    "w": [
+     102,
+     610
+    ],
+    "h": [
+     102,
+     610
+    ]
+   }
   },
   {
    "c": "C/FS-2F",
@@ -16999,7 +17641,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-fs-2fc-fabric-curtain-type-blade-slimline-square-rectangular-ceiling-radiation-damper.pdf",
-   "t": "C/FS-2F – Fabric Curtain Type Blade, Slimline Square/Rectangular Ceiling Damper"
+   "t": "C/FS-2F – Fabric Curtain Type Blade, Slimline Square/Rectangular Ceiling Damper",
+   "size": {
+    "w": [
+     101,
+     609
+    ],
+    "h": [
+     101,
+     609
+    ]
+   }
   },
   {
    "c": "C/FSR-1",
@@ -17095,7 +17747,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-s-r-butterfly-style-square-rectangular-ceiling-radiation-damper.pdf",
-   "t": "C-S/R – Butterfly Style, Square/Rectangular Ceiling Damper"
+   "t": "C-S/R – Butterfly Style, Square/Rectangular Ceiling Damper",
+   "size": {
+    "w": [
+     101,
+     559
+    ],
+    "h": [
+     152,
+     559
+    ]
+   }
   },
   {
    "c": "C-S/R (-A)",
@@ -17143,7 +17805,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-s-r-a-butterfly-style-square-rectangular-ceiling-radiation-damper-with-volume-adjuster.pdf",
-   "t": "C-S/R (-A) – Butterfly Style, Square/Rectangular Ceiling Damper with Volume Adjuster"
+   "t": "C-S/R (-A) – Butterfly Style, Square/Rectangular Ceiling Damper with Volume Adjuster",
+   "size": {
+    "w": [
+     101,
+     559
+    ],
+    "h": [
+     152,
+     559
+    ]
+   }
   },
   {
    "c": "C-S/R-HC",
@@ -17369,7 +18041,8 @@
  "src": [
   "CVS Product Selection Tool catalogue (damper construction records, size limits, actuator and rating options)",
   "Submittal titles on CVS product pages (FD-USL, FD-RD, FDD-RD, SSD-RD, FSD-RD, FSD-3V-CR, ceiling dampers)",
-  "Corridor damper page: 1-hour (UL 555), Class I/II at 350°F"
+  "Corridor damper page: 1-hour (UL 555), Class I/II at 350°F",
+  "CVS datasheet PDFs (mined/facts.json): 69 items enriched with sizes and ratings"
  ],
  "gaps": [
   "Size limits for true-round, corridor and ceiling dampers (datasheets needed)",

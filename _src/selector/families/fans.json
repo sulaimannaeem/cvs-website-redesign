@@ -1152,7 +1152,8 @@
  ],
  "src": [
   "NOVENCO catalogue titles on the fan pages",
-  "Fan page descriptions (applications, VSD operation, EN 12101-3)"
+  "Fan page descriptions (applications, VSD operation, EN 12101-3)",
+  "CVS datasheet PDFs (mined/facts.json): 4 items enriched with sizes and ratings"
  ],
  "gaps": [
   "Diameters, airflow, pressure and temperature classes per series (NOVENCO catalogues)",

@@ -1,0 +1,4095 @@
+{
+  "static-fire-dampers": {
+    "models": {
+      "FD": {
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "depth_mm": 94,
+        "depth_in": "3-11/16\"",
+        "frame": "22 ga galvanized roll-formed steel (20 ga integral sleeve)",
+        "closure_spring": "stainless steel",
+        "free_area_pct": {
+          "Type A": "75-85",
+          "Type B": "80-90",
+          "Type C": "95-100"
+        },
+        "size_min_mm": [
+          102,
+          102
+        ],
+        "size_min_in": "4x4 (Type A); 4x3 (Type B)",
+        "size_max_mm": [
+          1524,
+          1524
+        ],
+        "size_max_note": "largest single section listed (60x60 in, 1.5 h vertical); 3 h vertical 48x48 (1219x1219)",
+        "size_max_multi_mm": [
+          3048,
+          3048
+        ],
+        "dia_min_mm": 102,
+        "dia_max_mm": 1473,
+        "dia_note": "round transition 4-58 in",
+        "sleeve_lengths_in": [
+          "12",
+          "14",
+          "16"
+        ],
+        "blade": "curtain, 22 ga galvanized roll-formed steel",
+        "fusible_link": [
+          "165°F (74°C) standard",
+          "212°F (100°C) optional"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "system": "static",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-curtain-type-static-fire-damper.pdf"
+      },
+      "FD-SL": {
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "depth_mm": 55,
+        "depth_in": "2-3/8\"",
+        "size_min_mm": [
+          102,
+          102
+        ],
+        "size_max_mm": [
+          1524,
+          1524
+        ],
+        "size_max_multi_mm": [
+          3048,
+          3048
+        ],
+        "blade": "curtain, 22 ga galvanized roll-formed steel",
+        "fusible_link": [
+          "165°F (74°C) standard",
+          "212°F (100°C) optional"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "system": "static",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-sl-slimline-frame-curtain-type-static-fire-damper.pdf"
+      },
+      "FD-USL": {
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "depth_mm": 38,
+        "depth_in": "1-1/2\"",
+        "size_min_mm": [
+          102,
+          102
+        ],
+        "size_min_in": "4x4 (Type A); 4x3 (Type B)",
+        "size_max_mm": [
+          1219,
+          1219
+        ],
+        "blade": "curtain, 22 ga galvanized roll-formed steel",
+        "fusible_link": [
+          "165°F (74°C) standard",
+          "212°F (100°C) optional"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "system": "static",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-usl-ultra-slimline-frame-curtain-type-static-fire-damper.pdf"
+      },
+      "FD-OW": {
+        "depth_mm": 94,
+        "depth_in": "3-11/16\"",
+        "fire_rating_h": [
+          "1.5 h"
+        ],
+        "install": "out-of-wall",
+        "sleeve": "12\" x 20 ga with 0.25\" (6 mm) thermal blanket",
+        "free_area_pct": {
+          "Type A": "75-85"
+        },
+        "size_min_mm": [
+          102,
+          102
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_note": "Type A 4x4 to 36x48 in; Type B 4x3 to 36x43 in (914x1092)",
+        "blade": "curtain, 22 ga galvanized roll-formed steel",
+        "fusible_link": [
+          "165°F (74°C) standard",
+          "212°F (100°C) optional"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "system": "static",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-ow-out-of-wall-curtain-type-static-fire-damper.pdf"
+      },
+      "FD-SL-OW": {
+        "depth_mm": 55,
+        "depth_in": "2-3/8\"",
+        "fire_rating_h": [
+          "1.5 h"
+        ],
+        "install": "out-of-wall",
+        "sleeve": "12\" x 20 ga with 0.25\" (6 mm) thermal blanket",
+        "free_area_pct": {
+          "Type A": "75-85"
+        },
+        "size_min_mm": [
+          102,
+          102
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_note": "Type A 4x4 to 36x48 in; Type B 4x3 to 36x43 in (914x1092)",
+        "blade": "curtain, 22 ga galvanized roll-formed steel",
+        "fusible_link": [
+          "165°F (74°C) standard",
+          "212°F (100°C) optional"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "system": "static",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-sl-ow-out-of-wall-curtain-type-static-fire-damper.pdf"
+      },
+      "FD-MB-3V": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "3V, 16 ga (1.5 mm) galvanized",
+        "blade_width_mm": [
+          108,
+          184
+        ],
+        "actuator": "manual quadrant",
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-3v-static-3v-multi-blade-fire-damper-manual-quadrant.pdf"
+      },
+      "FD-MB-3V(M)": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "3V, 16 ga (1.5 mm) galvanized",
+        "blade_width_mm": [
+          108,
+          184
+        ],
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "heat_responsive_device": [
+          "electric thermostat 165°F (74°C)",
+          "212°F (100°C)"
+        ],
+        "dto_r_options": [
+          "165/250°F",
+          "165/350°F",
+          "212/350°F"
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-3v-m-static-3v-multi-blade-fire-damper-motorised.pdf"
+      },
+      "FD-MB-3V-FA": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "3V, 16 ga (1.5 mm) galvanized",
+        "blade_width_mm": [
+          108,
+          184
+        ],
+        "actuator": "manual quadrant",
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "install": "front access",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "access_panel_max": "6\" (152.4 mm)",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-3v-fa-front-access-static-3v-multi-blade-fire-damper-manual-quadrant.pdf"
+      },
+      "FD-MB-3V-FA(M)": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "3V, 16 ga (1.5 mm) galvanized",
+        "blade_width_mm": [
+          108,
+          184
+        ],
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "heat_responsive_device": [
+          "electric thermostat 165°F (74°C)",
+          "212°F (100°C)"
+        ],
+        "dto_r_options": [
+          "165/250°F",
+          "165/350°F",
+          "212/350°F"
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "install": "front access",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "access_panel_max": "6\" (152.4 mm)",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-3v-fa-m-front-access-static-3v-multi-blade-fire-damper-motorised.pdf"
+      },
+      "FD-MB-3V-OW": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "3V, 16 ga (1.5 mm) galvanized",
+        "blade_width_mm": [
+          108,
+          184
+        ],
+        "actuator": "manual quadrant",
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "install": "out-of-wall",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-3v-ow-out-of-wall-static-3v-multi-blade-fire-damper-manual-quadrant.pdf",
+        "system": "static or dynamic up to allowable tested pressures/velocities"
+      },
+      "FD-MB-3V-OW(M)": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "3V, 16 ga (1.5 mm) galvanized",
+        "blade_width_mm": [
+          108,
+          184
+        ],
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "heat_responsive_device": [
+          "electric thermostat 165°F (74°C)",
+          "212°F (100°C)"
+        ],
+        "dto_r_options": [
+          "165/250°F",
+          "165/350°F",
+          "212/350°F"
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "install": "out-of-wall",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-3v-ow-m-out-of-wall-static-3v-multi-blade-fire-damper-motorised.pdf",
+        "system": "static or dynamic up to allowable tested pressures/velocities"
+      },
+      "FD-MB-AF": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "airfoil double-skin galvanized, equiv. 14 ga (2 mm)",
+        "blade_width_mm": [
+          127,
+          178
+        ],
+        "actuator": "manual quadrant",
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-af-static-airfoil-multi-blade-fire-damper-manual-quadrant.pdf"
+      },
+      "FD-MB-AF(M)": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "airfoil double-skin galvanized, equiv. 14 ga (2 mm)",
+        "blade_width_mm": [
+          127,
+          178
+        ],
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "heat_responsive_device": [
+          "electric thermostat 165°F (74°C)",
+          "212°F (100°C)"
+        ],
+        "dto_r_options": [
+          "165/250°F",
+          "165/350°F",
+          "212/350°F"
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-af-m-static-airfoil-multi-blade-fire-damper-motorised.pdf"
+      },
+      "FD-MB-AF-FA": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "airfoil double-skin galvanized, equiv. 14 ga (2 mm)",
+        "blade_width_mm": [
+          127,
+          178
+        ],
+        "actuator": "manual quadrant",
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "install": "front access",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "access_panel_max": "6\" (152.4 mm)",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-af-fa-front-access-static-airfoil-multi-blade-fire-damper-manual-quadrant.pdf"
+      },
+      "FD-MB-AF-FA(M)": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "airfoil double-skin galvanized, equiv. 14 ga (2 mm)",
+        "blade_width_mm": [
+          127,
+          178
+        ],
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "heat_responsive_device": [
+          "electric thermostat 165°F (74°C)",
+          "212°F (100°C)"
+        ],
+        "dto_r_options": [
+          "165/250°F",
+          "165/350°F",
+          "212/350°F"
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "install": "front access",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "access_panel_max": "6\" (152.4 mm)",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-af-fa-m-front-access-static-airfoil-multi-blade-fire-damper-motorised.pdf"
+      },
+      "FD-MB-AF-OW": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "airfoil double-skin galvanized, equiv. 14 ga (2 mm)",
+        "blade_width_mm": [
+          127,
+          178
+        ],
+        "actuator": "manual quadrant",
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "install": "out-of-wall",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-af-ow-out-of-wall-front-access-static-airfoil-multi-blade-fire-damper-manual-quadrant.pdf"
+      },
+      "FD-MB-AF-OW(M)": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "airfoil double-skin galvanized, equiv. 14 ga (2 mm)",
+        "blade_width_mm": [
+          127,
+          178
+        ],
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "heat_responsive_device": [
+          "electric thermostat 165°F (74°C)",
+          "212°F (100°C)"
+        ],
+        "dto_r_options": [
+          "165/250°F",
+          "165/350°F",
+          "212/350°F"
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "install": "out-of-wall",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-af-ow-m-out-of-wall-front-access-static-airfoil-multi-blade-fire-damper-motorised.pdf"
+      },
+      "FD-RD": {
+        "fire_rating_h": [
+          "1.5 h"
+        ],
+        "dia_min_mm": 203,
+        "dia_max_mm": 610,
+        "dia_in": "8-24",
+        "frame": "integral 20 ga galvanized",
+        "blade": "double-thickness galvanized, equiv. 18 ga",
+        "depth_mm": 406,
+        "depth_options_mm": [
+          508,
+          610
+        ],
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-rd-static-true-round-fire-damper.pdf"
+      }
+    },
+    "family": {
+      "series": "SAFE4",
+      "listings": [
+        "UL 555 R27700 (UAE)",
+        "R41135 (KSA)",
+        "R40068 (Qatar)",
+        "R41122 (Egypt)"
+      ],
+      "standards": [
+        "UL 555",
+        "NFPA 80",
+        "NFPA 90A",
+        "NFPA 92A",
+        "NFPA 92B",
+        "NFPA 101",
+        "ICC IBC"
+      ],
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-curtain-type-static-fire-damper.pdf",
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/static-fire-damper/submittals/fd-mb-3v-static-3v-multi-blade-fire-damper-manual-quadrant.pdf"
+      ]
+    }
+  },
+  "dynamic-fire-dampers": {
+    "models": {
+      "FDD": {
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "depth_mm": 94,
+        "depth_in": "3-11/16\"",
+        "free_area_pct": {
+          "Type A": "75-85",
+          "Type B": "80-90",
+          "Type C": "95-100"
+        },
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          914
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "blade": "curtain, 22 ga galvanized roll-formed steel",
+        "fusible_link": [
+          "165°F (74°C) standard",
+          "212°F (100°C) optional"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "system": "dynamic",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-curtain-type-dynamic-fire-damper.pdf"
+      },
+      "FDD-SL": {
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "depth_mm": 55,
+        "depth_in": "2-3/8\"",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          914
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "blade": "curtain, 22 ga galvanized roll-formed steel",
+        "fusible_link": [
+          "165°F (74°C) standard",
+          "212°F (100°C) optional"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "system": "dynamic",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-sl-slimline-frame-curtain-type-dynamic-fire-damper.pdf"
+      },
+      "FDD-OW": {
+        "fire_rating_h": [
+          "1.5 h"
+        ],
+        "depth_mm": 94,
+        "install": "out-of-wall",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          914
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "blade": "curtain, 22 ga galvanized roll-formed steel",
+        "fusible_link": [
+          "165°F (74°C) standard",
+          "212°F (100°C) optional"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "system": "dynamic",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-ow-out-of-wall-dynamic-curtain-style-fire-damper.pdf"
+      },
+      "FDD-MB-3V": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "3V, 16 ga (1.5 mm) galvanized",
+        "blade_width_mm": [
+          108,
+          184
+        ],
+        "actuator": "manual quadrant",
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-3v-dynamic-3v-multi-blade-fire-damper-manual-quadrant.pdf",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1
+      },
+      "FDD-MB-3V(M)": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "3V, 16 ga (1.5 mm) galvanized",
+        "blade_width_mm": [
+          108,
+          184
+        ],
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "heat_responsive_device": [
+          "electric thermostat 165°F (74°C)",
+          "212°F (100°C)"
+        ],
+        "dto_r_options": [
+          "165/250°F",
+          "165/350°F",
+          "212/350°F"
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-3v-m-dynamic-3v-multi-blade-fire-damper-motorised.pdf",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1
+      },
+      "FDD-MB-3V-FA": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "3V, 16 ga (1.5 mm) galvanized",
+        "blade_width_mm": [
+          108,
+          184
+        ],
+        "actuator": "manual quadrant",
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "install": "front access",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "access_panel_max": "6\" (152.4 mm)",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-3v-fa-front-access-dynamic-3v-multi-blade-fire-damper-manual-qaudrant.pdf",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1
+      },
+      "FDD-MB-3V-FA(M)": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "3V, 16 ga (1.5 mm) galvanized",
+        "blade_width_mm": [
+          108,
+          184
+        ],
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "heat_responsive_device": [
+          "electric thermostat 165°F (74°C)",
+          "212°F (100°C)"
+        ],
+        "dto_r_options": [
+          "165/250°F",
+          "165/350°F",
+          "212/350°F"
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "install": "front access",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "access_panel_max": "6\" (152.4 mm)",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-3v-fa-m-front-access-dynamic-3v-multi-blade-fire-damper-motorised.pdf",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1
+      },
+      "FDD-MB-3V-OW": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "3V, 16 ga (1.5 mm) galvanized",
+        "blade_width_mm": [
+          108,
+          184
+        ],
+        "actuator": "manual quadrant",
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "install": "out-of-wall",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-3v-ow-out-of-wall-dynamic-3v-multi-blade-fire-damper-manual-qaudrant.pdf",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1
+      },
+      "FDD-MB-3V-OW(M)": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "3V, 16 ga (1.5 mm) galvanized",
+        "blade_width_mm": [
+          108,
+          184
+        ],
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "heat_responsive_device": [
+          "electric thermostat 165°F (74°C)",
+          "212°F (100°C)"
+        ],
+        "dto_r_options": [
+          "165/250°F",
+          "165/350°F",
+          "212/350°F"
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "install": "out-of-wall",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-3v-ow-m-out-of-wall-dynamic-3v-multi-blade-fire-damper-motorised.pdf",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1
+      },
+      "FDD-MB-AF": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "airfoil double-skin galvanized, equiv. 14 ga (2 mm)",
+        "blade_width_mm": [
+          127,
+          178
+        ],
+        "actuator": "manual quadrant",
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-af-dynamic-airfoil-multi-blade-fire-damper-manual-qaudrant.pdf",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1
+      },
+      "FDD-MB-AF(M)": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "airfoil double-skin galvanized, equiv. 14 ga (2 mm)",
+        "blade_width_mm": [
+          127,
+          178
+        ],
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "heat_responsive_device": [
+          "electric thermostat 165°F (74°C)",
+          "212°F (100°C)"
+        ],
+        "dto_r_options": [
+          "165/250°F",
+          "165/350°F",
+          "212/350°F"
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-af-m-dynamic-airfoil-multi-blade-fire-damper-motorised.pdf",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1
+      },
+      "FDD-MB-AF-FA": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "airfoil double-skin galvanized, equiv. 14 ga (2 mm)",
+        "blade_width_mm": [
+          127,
+          178
+        ],
+        "actuator": "manual quadrant",
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "install": "front access",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "access_panel_max": "6\" (152.4 mm)",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-af-fa-front-access-dynamic-airfoil-multi-blade-fire-damper-manual-quadrant.pdf",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1
+      },
+      "FDD-MB-AF-FA(M)": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "airfoil double-skin galvanized, equiv. 14 ga (2 mm)",
+        "blade_width_mm": [
+          127,
+          178
+        ],
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "heat_responsive_device": [
+          "electric thermostat 165°F (74°C)",
+          "212°F (100°C)"
+        ],
+        "dto_r_options": [
+          "165/250°F",
+          "165/350°F",
+          "212/350°F"
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "install": "front access",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "access_panel_max": "6\" (152.4 mm)",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-af-fa-m-front-access-dynamic-airfoil-multi-blade-fire-damper-motorised.pdf",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1
+      },
+      "FDD-MB-AF-OW": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "airfoil double-skin galvanized, equiv. 14 ga (2 mm)",
+        "blade_width_mm": [
+          127,
+          178
+        ],
+        "actuator": "manual quadrant",
+        "fusible_link": [
+          "165°F",
+          "212°F"
+        ],
+        "install": "out-of-wall",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-af-ow-out-of-wall-front-access-dynamic-airfoil-multi-blade-fire-damper-manual-quadrant.pdf",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1
+      },
+      "FDD-MB-AF-OW(M)": {
+        "frame": "20 ga (1 mm) galvanized roll-formed hat section",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "fire_rating_h": [
+          "1.5 h",
+          "3 h"
+        ],
+        "orientation": [
+          "vertical (blades horizontal)",
+          "horizontal"
+        ],
+        "bearings": "bronze oilite",
+        "blade": "airfoil double-skin galvanized, equiv. 14 ga (2 mm)",
+        "blade_width_mm": [
+          127,
+          178
+        ],
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "heat_responsive_device": [
+          "electric thermostat 165°F (74°C)",
+          "212°F (100°C)"
+        ],
+        "dto_r_options": [
+          "165/250°F",
+          "165/350°F",
+          "212/350°F"
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "install": "out-of-wall",
+        "sleeve": "16\" x 20 ga",
+        "thermal_blanket": "0.25\"",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-af-ow-m-out-of-wall-front-access-dynamic-airfoil-multi-blade-fire-damper-motorised.pdf",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1
+      },
+      "FDD-RD": {
+        "fire_rating_h": [
+          "1.5 h"
+        ],
+        "dia_min_mm": 203,
+        "dia_max_mm": 610,
+        "dia_in": "8-24",
+        "depth_mm": 406,
+        "depth_options_mm": [
+          508,
+          610
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-rd-dynamic-true-round-fire-damper.pdf"
+      }
+    },
+    "family": {
+      "series": "SAFE4",
+      "listings": [
+        "UL 555 R27700 (UAE)",
+        "R41135 (KSA)",
+        "R40068 (Qatar)",
+        "R41122 (Egypt)"
+      ],
+      "standards": [
+        "UL 555",
+        "NFPA 80",
+        "NFPA 90A",
+        "NFPA 92A",
+        "NFPA 92B",
+        "NFPA 101",
+        "ICC IBC"
+      ],
+      "velocity_fpm": 2000,
+      "pressure_inwg": 4,
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-curtain-type-dynamic-fire-damper.pdf",
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/fire-damper/dynamic-fire-damper/submittals/fdd-mb-3v-dynamic-3v-multi-blade-fire-damper-manual-quadrant.pdf"
+      ]
+    }
+  },
+  "3v-blade-smoke-dampers": {
+    "models": {
+      "SSD-3V-201": {
+        "leakage_class": "Class I",
+        "temp_rating_f": "350°F (177°C)",
+        "blade": "3V 16 ga galvanized",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi_mm": [
+          3657,
+          2438
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "frame": "20 ga galvanized",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/3v-blade-smoke-dampers/submittals/ssd-3v-201-class-I-3v-blade-smoke-damper.pdf"
+      },
+      "SSD-3V-FA-201": {
+        "leakage_class": "Class I",
+        "temp_rating_f": "350°F (177°C)",
+        "install": "front access",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "frame": "20 ga galvanized",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/3v-blade-smoke-dampers/submittals/ssd-3v-fa-201-front-access-class-I-3v-blade-smoke-damper.pdf"
+      },
+      "SSD-3V-OW-201": {
+        "leakage_class": "Class I",
+        "temp_rating_f": "350°F (177°C)",
+        "install": "out-of-wall",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "frame": "20 ga galvanized",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/3v-blade-smoke-dampers/submittals/ssd-3v-ow-201-out-of-wall-class-I-3v-blade-smoke-damper.pdf"
+      },
+      "SSD-3V-202": {
+        "leakage_class": "Class II",
+        "temp_rating_f": "350°F (177°C)",
+        "blade": "3V 16 ga galvanized",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi_mm": [
+          3657,
+          2438
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "frame": "20 ga galvanized",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/3v-blade-smoke-dampers/submittals/ssd-3v-202-class-II-3v-blade-smoke-damper.pdf"
+      },
+      "SSD-3V-FA-202": {
+        "leakage_class": "Class II",
+        "temp_rating_f": "350°F (177°C)",
+        "install": "front access",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "frame": "20 ga galvanized",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/3v-blade-smoke-dampers/submittals/ssd-3v-fa-202-front-access-class-II-3v-blade-smoke-damper.pdf"
+      },
+      "SSD-3V-OW-202": {
+        "leakage_class": "Class II",
+        "temp_rating_f": "350°F (177°C)",
+        "install": "out-of-wall",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "frame": "20 ga galvanized",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/3v-blade-smoke-dampers/submittals/ssd-3v-ow-202-out-of-wall-class-II-3v-blade-smoke-damper.pdf"
+      }
+    },
+    "family": {
+      "standards": [
+        "UL 555S"
+      ],
+      "leakage_class_def": {
+        "Class I": "<8 cfm/ft² @ 4 in wg",
+        "Class II": "<20 cfm/ft² @ 4 in wg"
+      },
+      "series": "SAFE4",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/3v-blade-smoke-dampers/submittals/ssd-3v-201-class-I-3v-blade-smoke-damper.pdf"
+      ]
+    }
+  },
+  "airfoil-blade-smoke-dampers": {
+    "models": {
+      "SSD-AF-201": {
+        "leakage_class": "Class I",
+        "temp_rating_f": [
+          "250°F (121°C)",
+          "350°F (177°C)"
+        ],
+        "blade": "airfoil",
+        "seals": "450°F silicone",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi_mm": [
+          3657,
+          2438
+        ],
+        "high_velocity": "4000 fpm (20.4 m/s) @ 6 in wg (1.5 kPa) for sizes up to 36x36 in with 20 Nm actuators",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "frame": "20 ga galvanized",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/airfoil-blade-smoke-dampers/submittals/ssd-af-201-class-I-airfoil-blade-smoke-damper.pdf"
+      },
+      "SSD-AF-FA-201": {
+        "leakage_class": "Class I",
+        "temp_rating_f": "350°F",
+        "install": "front access",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "frame": "20 ga galvanized",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/airfoil-blade-smoke-dampers/submittals/ssd-af-fa-201-front-access-class-I-airfoil-blade-smoke-damper.pdf"
+      },
+      "SSD-AF-OW-201": {
+        "leakage_class": "Class I",
+        "temp_rating_f": "350°F",
+        "install": "out-of-wall",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "frame": "20 ga galvanized",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/airfoil-blade-smoke-dampers/submittals/ssd-af-ow-201-out-of-wall-class-I-airfoil-blade-smoke-damper.pdf"
+      },
+      "SSD-AF-202": {
+        "leakage_class": "Class II",
+        "temp_rating_f": [
+          "250°F (121°C)",
+          "350°F (177°C)"
+        ],
+        "blade": "airfoil",
+        "seals": "450°F silicone",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi_mm": [
+          3657,
+          2438
+        ],
+        "high_velocity": "4000 fpm (20.4 m/s) @ 6 in wg (1.5 kPa) for sizes up to 36x36 in with 20 Nm actuators",
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "frame": "20 ga galvanized",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/airfoil-blade-smoke-dampers/submittals/ssd-af-202-class-II-airfoil-blade-smoke-damper.pdf"
+      },
+      "SSD-AF-FA-202": {
+        "leakage_class": "Class II",
+        "temp_rating_f": "350°F",
+        "install": "front access",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "frame": "20 ga galvanized",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/airfoil-blade-smoke-dampers/submittals/ssd-af-fa-202-front-access-class-II-airfoil-blade-smoke-damper.pdf"
+      },
+      "SSD-AF-OW-202": {
+        "leakage_class": "Class II",
+        "temp_rating_f": "350°F",
+        "install": "out-of-wall",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "velocity_ms": 10.2,
+        "pressure_inwg": 4,
+        "pressure_kpa": 1,
+        "frame": "20 ga galvanized",
+        "depth_mm": 127,
+        "depth_in": "5\"",
+        "actuator": [
+          "electric",
+          "pneumatic"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/airfoil-blade-smoke-dampers/submittals/ssd-af-ow-202-out-of-wall-class-II-airfoil-blade-smoke-damper.pdf"
+      },
+      "S-AFM-PB/OB-I": {
+        "leakage_class": "Class I",
+        "temp_rating_f": "250°F (121°C)",
+        "actuator": "modulating",
+        "blade": [
+          "airfoil parallel (PB)",
+          "airfoil opposed (OB)"
+        ],
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          813,
+          762
+        ],
+        "size_max_multi_mm": [
+          2438,
+          1524
+        ],
+        "_note": "not in products.json models list",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/airfoil-blade-smoke-dampers/submittals/s-afm-pb-I-&-s-afm-ob-I-modulating-class-I-parallel-or-opposed-airfoil-blade.pdf"
+      },
+      "S-AFM-PB/OB-II": {
+        "leakage_class": "Class II",
+        "temp_rating_f": "250°F (121°C)",
+        "actuator": "modulating",
+        "blade": [
+          "airfoil parallel (PB)",
+          "airfoil opposed (OB)"
+        ],
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          813,
+          762
+        ],
+        "size_max_multi_mm": [
+          2438,
+          1524
+        ],
+        "_note": "not in products.json models list",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/airfoil-blade-smoke-dampers/submittals/s-afm-pb-II-&-s-afm-ob-II-modulating-class-II-parallel-or-opposed-airfoil-blade.pdf"
+      }
+    },
+    "family": {
+      "standards": [
+        "UL 555S"
+      ],
+      "leakage_class_def": {
+        "Class I": "<8 cfm/ft² @ 4 in wg",
+        "Class II": "<20 cfm/ft² @ 4 in wg"
+      },
+      "series": "SAFE4",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/airfoil-blade-smoke-dampers/submittals/ssd-af-201-class-I-airfoil-blade-smoke-damper.pdf"
+      ]
+    }
+  },
+  "true-round-smoke-dampers": {
+    "models": {
+      "SSD-RD-201": {
+        "leakage_class": "Class I",
+        "temp_rating_f": "350°F",
+        "dia_min_mm": 203,
+        "dia_max_mm": 610,
+        "dia_in": "8-24",
+        "depth_mm": 406,
+        "depth_options_mm": [
+          508,
+          610
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/true-round-smoke-dampers/submittals/ssd-rd-201-class%20I,true-round-blade-smoke-damper.pdf"
+      },
+      "SSD-RD-202": {
+        "leakage_class": "Class II",
+        "temp_rating_f": "350°F",
+        "dia_min_mm": 203,
+        "dia_max_mm": 610,
+        "dia_in": "8-24",
+        "depth_mm": 406,
+        "depth_options_mm": [
+          508,
+          610
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/true-round-smoke-dampers/submittals/ssd-rd-202-class-II-true-round-blade-smoke-damper.pdf"
+      }
+    },
+    "family": {
+      "standards": [
+        "UL 555S"
+      ],
+      "leakage_class_def": {
+        "Class I": "<8 cfm/ft² @ 4 in wg",
+        "Class II": "<20 cfm/ft² @ 4 in wg"
+      },
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/smoke-damper/true-round-smoke-dampers/submittals/ssd-rd-201-class%20I,true-round-blade-smoke-damper.pdf"
+      ]
+    }
+  },
+  "3v-blade-combination-fire-smoke-dampers": {
+    "models": {
+      "FSD-3V-211": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class I",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-211-1.5-hour-class-I-3v-blade-combination-fire-smoke-damper.pdf"
+      },
+      "FSD-3V-FA-211": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class I",
+        "install": "front access",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-fa-211-front-access-1.5-hour-class-I-3v-blade-combination-fire-smoke-damper.pdf"
+      },
+      "FSD-3V-OW-211": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class I",
+        "install": "out-of-wall",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-ow-211-out-of-wall-1.5-hour-class-I-3v-blade-combination-fire-smoke-damper.pdf"
+      },
+      "FSD-3V-212": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class II",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-212-1.5-hour-class-II-3v-blade-combination-fire-smoke-damper.pdf"
+      },
+      "FSD-3V-FA-212": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class II",
+        "install": "front access",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-fa-212-front-access-1.5-hour-class-II-3v-blade-combination-fire-smoke-damper.pdf"
+      },
+      "FSD-3V-OW-212": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class II",
+        "install": "out-of-wall",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-ow-212-out-of-wall-1.5-hour-class-II-3v-blade-combination-fire-smoke-damper.pdf"
+      },
+      "FSD-3V-231": {
+        "fire_rating_h": "3 h",
+        "leakage_class": "Class I",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi_mm": [
+          1828,
+          2438
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-231-3-hour-class-I-3v-blade-combination-fire-smoke-damper.pdf"
+      },
+      "FSD-3V-232": {
+        "fire_rating_h": "3 h",
+        "leakage_class": "Class II",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi_mm": [
+          1828,
+          2438
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-232-3-hour-class-II-3v-blade-combination-fire-smoke-damper.pdf"
+      },
+      "FSD-3V-CR-211": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class I",
+        "install": "corridor",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          610,
+          610
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-cr-211-1.5-hour-class-I-3v-blade-corridor-fire-smoke-damper.pdf"
+      },
+      "FSD-3V-CR-212": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class II",
+        "install": "corridor",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          610,
+          610
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-cr-212-1.5-hour-class-II-3v-blade-corridor-fire-smoke-damper.pdf"
+      },
+      "FSD-3V-CR-231": {
+        "fire_rating_h": "3 h",
+        "leakage_class": "Class I",
+        "install": "corridor",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          610,
+          610
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-cr-231-3-hour-class-I-3v-blade-corridor-fire-smoke-damper.pdf"
+      },
+      "FSD-3V-CR-232": {
+        "fire_rating_h": "3 h",
+        "leakage_class": "Class II",
+        "install": "corridor",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          610,
+          610
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-cr-232-3-hour-class-I-3v-blade-corridor-fire-smoke-damper.pdf"
+      }
+    },
+    "family": {
+      "standards": [
+        "UL 555",
+        "UL 555S"
+      ],
+      "leakage_class_def": {
+        "Class I": "<8 cfm/ft² @ 4 in wg",
+        "Class II": "<20 cfm/ft² @ 4 in wg"
+      },
+      "series": "SAFE4",
+      "listings": [
+        "UL 555 R27700 (UAE)",
+        "R41135 (KSA)",
+        "R40068 (Qatar)",
+        "R41122 (Egypt)"
+      ],
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/3v-blade-combination-fire-&-smoke-dampers/submittals/fsd-3v-211-1.5-hour-class-I-3v-blade-combination-fire-smoke-damper.pdf"
+      ]
+    }
+  },
+  "airfoil-blade-combination-fire-smoke-dampers": {
+    "models": {
+      "FSD-AF-211": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class I",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": [
+          "250°F",
+          "350°F"
+        ],
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "high_velocity": "4000 fpm (20.4 m/s) @ 6 in wg (1.5 kPa) for sizes up to 36x36 in with 20 Nm actuators",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-211-1.5-hour-class-I-airfoil-blade-combination-fire-smoke-damper.pdf"
+      },
+      "FSD-AF-FA-211": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class I",
+        "install": "front access",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-fa-211-front-access-1.5-hour-class-I-airfoil-blade-combination-fire-&-smoke-damper.pdf"
+      },
+      "FSD-AF-OW-211": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class I",
+        "install": "out-of-wall",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-ow-211-out-of-wall-1.5-hour-class-I-airfoil-blade-combination-fire-&-smoke-damper.pdf"
+      },
+      "FSD-AF-212": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class II",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi_mm": [
+          2743,
+          2438
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": [
+          "250°F",
+          "350°F"
+        ],
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "high_velocity": "4000 fpm (20.4 m/s) @ 6 in wg (1.5 kPa) for sizes up to 36x36 in with 20 Nm actuators",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-212-1.5-hour-class-II-airfoil-blade-combination-fire-smoke-damper.pdf"
+      },
+      "FSD-AF-FA-212": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class II",
+        "install": "front access",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-fa-212-front-access-1.5-hour-class-II-airfoil-blade-combination-fire-&-smoke-damper.pdf"
+      },
+      "FSD-AF-OW-212": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class II",
+        "install": "out-of-wall",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-ow-212-out-of-wall-1.5-hour-class-II-airfoil-blade-combination-fire-&-smoke-damper.pdf"
+      },
+      "FSD-AF-231": {
+        "fire_rating_h": "3 h",
+        "leakage_class": "Class I",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi_mm": [
+          1829,
+          2438
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-231-3-hour-class-I-airfoil-blade-combination-fire-smoke-damper.pdf"
+      },
+      "FSD-AF-232": {
+        "fire_rating_h": "3 h",
+        "leakage_class": "Class II",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi_mm": [
+          1829,
+          2438
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "temp_rating_f": "350°F",
+        "heat_responsive_device": "electric thermostat 165°F standard; 212/250/350°F optional",
+        "_note": "site file is named fsd-af-231...class-II",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-231-3-hour-class-II-airfoil-blade-combination-fire-smoke-damper.pdf"
+      },
+      "F/S-AFM-PB/OB-I": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class I",
+        "actuator": "modulating",
+        "temp_rating_f": "250°F",
+        "blade": [
+          "airfoil parallel (PB)",
+          "airfoil opposed (OB)"
+        ],
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          813,
+          762
+        ],
+        "size_max_multi_mm": [
+          2438,
+          1524
+        ],
+        "_note": "not in products.json models list",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fs-afm-pb-I-&-fs-afm-ob-I-modulating-1.5-hour-class-I-parallel-or-opposed-airfoil-blade-combination-fire-&-smoke-damper.pdf"
+      },
+      "F/S-AFM-PB/OB-II": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class II",
+        "actuator": "modulating",
+        "temp_rating_f": "250°F",
+        "blade": [
+          "airfoil parallel (PB)",
+          "airfoil opposed (OB)"
+        ],
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          813,
+          762
+        ],
+        "size_max_multi_mm": [
+          2438,
+          1524
+        ],
+        "_note": "not in products.json models list",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fs-afm-pb-II-&-fs-afm-ob-II-modulating-1.5-hour-class-II-parallel-or-opposed-airfoil-blade-combination-fire-&-smoke-damper.pdf"
+      },
+      "F/S-AFM-PB/OB-3-I": {
+        "fire_rating_h": "3 h",
+        "leakage_class": "Class I",
+        "actuator": "modulating",
+        "temp_rating_f": "250°F",
+        "blade": [
+          "airfoil parallel (PB)",
+          "airfoil opposed (OB)"
+        ],
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          813,
+          762
+        ],
+        "size_max_multi_mm": [
+          1829,
+          1524
+        ],
+        "_note": "not in products.json models list",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fs-afm-pb-3-I-&-fs-afm-ob-3-I-modulating-3-hour-class-I-parallel-or-opposed-airfoil-blade-combination-fire-&-smoke-damper.pdf"
+      },
+      "F/S-AFM-PB/OB-3-II": {
+        "fire_rating_h": "3 h",
+        "leakage_class": "Class II",
+        "actuator": "modulating",
+        "temp_rating_f": "250°F",
+        "blade": [
+          "airfoil parallel (PB)",
+          "airfoil opposed (OB)"
+        ],
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          813,
+          762
+        ],
+        "size_max_multi_mm": [
+          1829,
+          1524
+        ],
+        "_note": "not in products.json models list",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fs-afm-pb-3-II-&-fs-afm-ob-3-II-modulating-3-hour-class-II-parallel-or-opposed-airfoil-blade-combination-fire-&-smoke-damper.pdf"
+      }
+    },
+    "family": {
+      "standards": [
+        "UL 555",
+        "UL 555S"
+      ],
+      "leakage_class_def": {
+        "Class I": "<8 cfm/ft² @ 4 in wg",
+        "Class II": "<20 cfm/ft² @ 4 in wg"
+      },
+      "series": "SAFE4",
+      "listings": [
+        "UL 555 R27700 (UAE)",
+        "R41135 (KSA)",
+        "R40068 (Qatar)",
+        "R41122 (Egypt)"
+      ],
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/airfoil-blade-combination-fire-&-smoke-dampers/submittals/fsd-af-211-1.5-hour-class-I-airfoil-blade-combination-fire-smoke-damper.pdf"
+      ]
+    }
+  },
+  "true-round-combination-fire-smoke-dampers": {
+    "models": {
+      "FSD-RD-211": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class I",
+        "temp_rating_f": "350°F",
+        "dia_min_mm": 203,
+        "dia_max_mm": 610,
+        "dia_in": "8-24",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/true-round-combination-fire-&-smoke-dampers/submittals/fsd-rd-211-1.5-hour-class-I-true-round-combination-fire-smoke-damper.pdf"
+      },
+      "FSD-RD-212": {
+        "fire_rating_h": "1.5 h",
+        "leakage_class": "Class II",
+        "temp_rating_f": "350°F",
+        "dia_min_mm": 203,
+        "dia_max_mm": 610,
+        "dia_in": "8-24",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/true-round-combination-fire-&-smoke-dampers/submittals/fsd-rd-212-1.5-hour-class-II-true-round-combination-fire-smoke-damper.pdf"
+      }
+    },
+    "family": {
+      "standards": [
+        "UL 555",
+        "UL 555S"
+      ],
+      "leakage_class_def": {
+        "Class I": "<8 cfm/ft² @ 4 in wg",
+        "Class II": "<20 cfm/ft² @ 4 in wg"
+      },
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/combination-of-fire-and-smoke-damper/true-round-combination-fire-&-smoke-dampers/submittals/fsd-rd-211-1.5-hour-class-I-true-round-combination-fire-smoke-damper.pdf"
+      ]
+    }
+  },
+  "corridor-dampers": {
+    "models": {
+      "FSD-3V-CR-211": {
+        "fire_rating_h": "1 h",
+        "leakage_class": "Class I",
+        "install": "corridor ceiling",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          610,
+          610
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "frame": "20 ga",
+        "depth_mm": 127,
+        "sleeve": "16\" x 20 ga",
+        "seals": "450°F silicone",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/corridor-damper/submittals/fsd-3v-cr-211-1-hour-class-I-3v-blade-combination-fire-smoke-corridor-damper.pdf"
+      },
+      "FSD-3V-CR-212": {
+        "fire_rating_h": "1 h",
+        "leakage_class": "Class II",
+        "install": "corridor ceiling",
+        "size_min_mm": [
+          203,
+          203
+        ],
+        "size_max_mm": [
+          610,
+          610
+        ],
+        "velocity_fpm": 2000,
+        "pressure_inwg": 4,
+        "frame": "20 ga",
+        "depth_mm": 127,
+        "sleeve": "16\" x 20 ga",
+        "seals": "450°F silicone",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/corridor-damper/submittals/fsd-3v-cr-212-1-hour-class-II-3v-blade-combination-fire-smoke-corridor-damper.pdf"
+      }
+    },
+    "family": {
+      "leakage_class_def": {
+        "Class I": "<8 cfm/ft² @ 4 in wg",
+        "Class II": "<20 cfm/ft² @ 4 in wg"
+      },
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/corridor-damper/submittals/fsd-3v-cr-211-1-hour-class-I-3v-blade-combination-fire-smoke-corridor-damper.pdf"
+      ]
+    }
+  },
+  "ceiling-dampers": {
+    "models": {
+      "C-RD": {
+        "blade": "butterfly",
+        "dia_min_mm": 127,
+        "dia_max_mm": 457,
+        "dia_in": "5-18",
+        "fire_rating_h": "assemblies up to 3 h",
+        "frame": "24 ga galvanized",
+        "fusible_link": "212°F (100°C) standard",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-rd-butterfly-style-round-ceiling-radiation-damper.pdf"
+      },
+      "C-RD-A": {
+        "blade": "butterfly",
+        "dia_min_mm": 127,
+        "dia_max_mm": 457,
+        "volume_adjuster": true,
+        "fire_rating_h": "assemblies up to 3 h",
+        "frame": "24 ga galvanized",
+        "fusible_link": "212°F (100°C) standard",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-rd-a-butterfly-style-round-ceiling-radiation-damper-with-volume-adjuster.pdf"
+      },
+      "C-RD-T": {
+        "blade": "butterfly",
+        "dia_min_mm": 127,
+        "dia_max_mm": 457,
+        "diffuser_max_mm": [
+          559,
+          559
+        ],
+        "fire_rating_h": "assemblies up to 3 h",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-rd-t-butterfly-style-round-to-square-ceiling-radiation-damper.pdf"
+      },
+      "C-RD-A/T": {
+        "blade": "butterfly",
+        "dia_min_mm": 127,
+        "dia_max_mm": 457,
+        "diffuser_max_mm": [
+          559,
+          559
+        ],
+        "volume_adjuster": true,
+        "fire_rating_h": "assemblies up to 3 h",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-rd-a-t-butterfly-style-round-to-Square-ceiling-radiation-damper-with-volume-adjuster.pdf"
+      },
+      "C-RD-HC": {
+        "fire_rating_h": "1 h",
+        "dia_min_mm": 127,
+        "fusible_link": [
+          "212°F standard",
+          "165°F available"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-rd-hc-butterfly-style-round-ceiling-radiation-damper.pdf"
+      },
+      "C-RD-HC (-A)": {
+        "fire_rating_h": "1 h",
+        "dia_min_mm": 127,
+        "volume_adjuster": true,
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-rd-hc-a-butterfly-style-round-ceiling-radiation-damper-with-volume-adjuster.pdf"
+      },
+      "C/FS": {
+        "blade": "fabric curtain",
+        "size_min_mm": [
+          102,
+          102
+        ],
+        "size_max_mm": [
+          610,
+          610
+        ],
+        "fire_rating_h": "assemblies up to 3 h",
+        "frame": "22 ga galvanized",
+        "fusible_link": "212°F (100°C) standard",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-fs-fabric-curtain-type-blade-square-rectangular-ceiling-radiation-damper.pdf"
+      },
+      "C/FSB": {
+        "blade": "fabric curtain",
+        "size_min_mm": [
+          102,
+          102
+        ],
+        "size_max_mm": [
+          610,
+          559
+        ],
+        "fire_rating_h": "assemblies up to 2 h",
+        "frame": "22 ga galvanized",
+        "fusible_link": "212°F (100°C) standard",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-fsb-fabric-curtain-type-blade-square-rectangular-ceiling-radiation-damper.pdf"
+      },
+      "C/FSX": {
+        "blade": "fabric curtain",
+        "size_min_mm": [
+          102,
+          102
+        ],
+        "size_max_mm": [
+          610,
+          610
+        ],
+        "install": "non-ducted",
+        "fire_rating_h": "assemblies up to 3 h",
+        "frame": "22 ga galvanized",
+        "fusible_link": "212°F (100°C) standard",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-fsx-fabric-curtain-type-blade-square-rectangular-ceiling-radiation-damper.pdf"
+      },
+      "C/FS-2F": {
+        "blade": "fabric curtain",
+        "frame_style": "slimline",
+        "size_min_mm": [
+          101,
+          101
+        ],
+        "size_max_mm": [
+          609,
+          609
+        ],
+        "fire_rating_h": "assemblies up to 3 h",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-fs-2fc-fabric-curtain-type-blade-slimline-square-rectangular-ceiling-radiation-damper.pdf"
+      },
+      "C/FSR-1": {
+        "blade": "fabric curtain",
+        "transition": "square-to-round",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "dia_min_mm": 101,
+        "fire_rating_h": "assemblies up to 3 h",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-fsr-1-fabric-curtain-type-blade-square-to-round-ceiling-radiation-damper.pdf"
+      },
+      "C-S/R": {
+        "blade": "butterfly",
+        "size_min_mm": [
+          101,
+          152
+        ],
+        "size_max_mm": [
+          559,
+          559
+        ],
+        "fire_rating_h": "assemblies up to 3 h",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-s-r-butterfly-style-square-rectangular-ceiling-radiation-damper.pdf"
+      },
+      "C-S/R (-A)": {
+        "blade": "butterfly",
+        "size_min_mm": [
+          101,
+          152
+        ],
+        "size_max_mm": [
+          559,
+          559
+        ],
+        "volume_adjuster": true,
+        "fire_rating_h": "assemblies up to 3 h",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-s-r-a-butterfly-style-square-rectangular-ceiling-radiation-damper-with-volume-adjuster.pdf"
+      },
+      "C-S/R-HC": {
+        "fire_rating_h": "1 h",
+        "size_min_mm": [
+          101,
+          152
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-s-r-hc-wood-truss-ceiling-radiation-damper.pdf"
+      },
+      "C-S/R-HC (-A)": {
+        "fire_rating_h": "1 h",
+        "size_min_mm": [
+          101,
+          152
+        ],
+        "volume_adjuster": true,
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-s-r-hc-a-wood-truss-ceiling-radiation-damper-with-volume-adjuster.pdf"
+      },
+      "C-S/R-WT": {
+        "fire_rating_h": "1 h (wood truss floor/ceiling)",
+        "blade": "butterfly",
+        "size_max_mm": [
+          457,
+          457
+        ],
+        "fusible_link": [
+          "165°F (75°C) standard",
+          "212°F alternate"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-sr-wt-wood-truss-butterfly-style-ceiling-damper.pdf"
+      },
+      "C-S/R-WT(S)": {
+        "fire_rating_h": "1 h (wood truss)",
+        "blade": "single blade",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-sr-wts-wood-truss-single-blade-style-ceiling-damper.pdf"
+      },
+      "C/D-P": {
+        "blade": "hinged door",
+        "nominal_sizes_mm": [
+          [
+            305,
+            305
+          ]
+        ],
+        "nominal_sizes_in": [
+          "12x12",
+          "24x12"
+        ],
+        "fire_rating_h": "assemblies up to 3 h",
+        "_note": "not in products.json models list",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-d-p-hinged-door-style-square-rectangular-ceiling-radiation-damper.pdf"
+      },
+      "CK-2000-1 (B)": {
+        "type": "thermal blanket",
+        "fire_rating_h": "4 h",
+        "temp_rating": "2000°F (1093°C) at 4 h",
+        "_src": "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/ck-2000-1-b-thermal-blanket.pdf"
+      }
+    },
+    "family": {
+      "standards": [
+        "UL 555C",
+        "ULC S112.2"
+      ],
+      "listings": [
+        "UL R27747"
+      ],
+      "blade_material": "22 ga galvanized",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-fs-fabric-curtain-type-blade-square-rectangular-ceiling-radiation-damper.pdf",
+        "https://cvshvac.com/wp-content/Products/life-safety-dampers/ceiling-damper/submittals/c-rd-butterfly-style-round-ceiling-radiation-damper.pdf"
+      ]
+    }
+  },
+  "rectangular-dampers": {
+    "models": {
+      "CDF 100": {
+        "depth_mm": 100,
+        "frame": "2.3 mm extruded aluminium 6063-T6, flanged",
+        "blade": [
+          "Type 1: 1.4 mm extruded aluminium 6063-T6 airfoil",
+          "Type 2: 16 ga galvanized/stainless double-skin airfoil"
+        ],
+        "blade_action": [
+          "opposed",
+          "parallel"
+        ],
+        "actuator": [
+          "manual quadrant (Q)",
+          "motorized (M): 24V or 230V, spring/non-spring return, on/off or modulating"
+        ],
+        "size_min_mm": [
+          127,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi": "unlimited",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/rectangular-dampers/submittals/cdf-100-flanged-frame-rectangular-control-damper.pdf"
+      },
+      "CDF 165": {
+        "depth_mm": 165,
+        "frame": "20 ga galvanized roll-formed, flanged",
+        "blade": [
+          "16 ga galvanized double-skin airfoil (Type 2, standard)",
+          "3V"
+        ],
+        "blade_action": [
+          "opposed",
+          "parallel"
+        ],
+        "actuator": [
+          "manual quadrant (Q)",
+          "motorized (M): 24V or 230V, spring/non-spring return, on/off or modulating"
+        ],
+        "size_min_mm": [
+          127,
+          152
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi": "unlimited",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/rectangular-dampers/submittals/cdf-165-flanged-frame-rectangular-control-damper.pdf"
+      },
+      "CDH 125": {
+        "depth_mm": 127,
+        "frame": "20 ga galvanized hat-shaped",
+        "blade": "16 ga galvanized 3V",
+        "blade_action": [
+          "opposed",
+          "parallel"
+        ],
+        "actuator": [
+          "manual quadrant (Q)",
+          "motorized (M): 24V or 230V, spring/non-spring return, on/off or modulating"
+        ],
+        "size_min_mm": [
+          101,
+          101
+        ],
+        "size_max_mm": [
+          914,
+          1219
+        ],
+        "size_max_multi": "unlimited",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/rectangular-dampers/submittals/cdh-125-hat-shaped-frame-rectangular-control-damper.pdf"
+      }
+    },
+    "family": {
+      "materials": [
+        "galvanized steel",
+        "aluminium",
+        "stainless steel"
+      ],
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/commercial-control-dampers/rectangular-dampers/submittals/cdf-100-flanged-frame-rectangular-control-damper.pdf"
+      ]
+    }
+  },
+  "round-dampers": {
+    "models": {
+      "ED": {
+        "dia_max_in": 20,
+        "velocity_fpm": 1400,
+        "frame": "24 ga through 12 in; 20 ga through 20 in",
+        "actuator": "manual",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/ed-manual-round-control-damper.pdf"
+      },
+      "ED-I": {
+        "dia_max_in": 12,
+        "velocity_fpm": 1400,
+        "seal": "foam gasket",
+        "actuator": "manual",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/ed-i-manual-round-control-damper.pdf"
+      },
+      "RD": {
+        "dia_in": "4-40",
+        "velocity_fpm": "2600 (4-8 in) to 2000 (32-40 in)",
+        "pressure_inwg": "3 (4-8 in) to 0.75 (32-40 in) max differential",
+        "materials": "G-90 galvanized",
+        "actuator": "heavy-duty locking hand quadrant",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/rd-manual-round-control-damper-with-heavy-duty-quadrant.pdf"
+      },
+      "DW": {
+        "dia_in": "4-66 (ID)",
+        "insulated": true,
+        "insulation": "fiberglass",
+        "install": "spiral duct",
+        "actuator": "manual",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/dw%E2%80%93insulated-manual-round-control-damper.pdf"
+      },
+      "RI": {
+        "dia_in": "4-46",
+        "velocity_fpm": "2600 (4-8 in) to 2000 (32-46 in)",
+        "pressure_inwg": "6 (4-8 in) to 1-3/4 (32-46 in) max differential",
+        "seals": "200°F standard; silicone 400°F optional",
+        "actuator": "factory motorized option",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/ri-motorised-manual-round-control-damper.pdf"
+      },
+      "R-PB, R-OB": {
+        "dia_in": "12-44",
+        "frame": "16 ga galvanized, 8\" deep",
+        "temp_rating_f": "200°F max",
+        "velocity_fpm": 2000,
+        "blade_action": [
+          "parallel (PB)",
+          "opposed (OB)"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/r-pb-r-ob-multi-blade-manual-round-control-damper.pdf"
+      }
+    },
+    "family": {
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/performance-data/round-dampers.pdf"
+      ]
+    }
+  },
+  "backdraft-dampers": {
+    "models": {
+      "CB-600": {
+        "install": "wall mounted",
+        "depth_mm": 75,
+        "frame": "20 ga galvanized",
+        "blade": "24 ga galvanized",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          1016,
+          1016
+        ],
+        "size_max_multi": "unlimited",
+        "counterweight": "optional (pressure relief)",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/cb-600-rectangular-backdraft-damper.pdf"
+      },
+      "CB-601": {
+        "install": "duct mounted",
+        "depth_mm": 127,
+        "frame": "20 ga galvanized",
+        "blade": "24 ga galvanized",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          1016,
+          1016
+        ],
+        "size_max_multi": "unlimited",
+        "counterweight": "optional (pressure relief)",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/cb-601-rectangular-backdraft-damper.pdf"
+      },
+      "HCB-700": {
+        "frame": "0.081 extruded aluminium, 4-1/2\" deep",
+        "blade": "extruded aluminium",
+        "pressure_inwg": 4,
+        "velocity_fpm": 4000,
+        "temp_rating_f": "180°F",
+        "size_min_in": "6x6",
+        "size_max_in": "48x48 single; 96x96 double",
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/hcb-700-heavy-duty-rectangular-backdraft-damper.pdf"
+      },
+      "HCB-750": {
+        "frame": "16 ga galvanized",
+        "blade": "16 ga galvanized V-blade",
+        "pressure_inwg": 4,
+        "velocity_fpm": 4000,
+        "temp_rating_f": "180°F",
+        "size_min_in": "6x6",
+        "size_max_in": "48x48 single; 96x96 double",
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/hcb-750-heavy-duty,-rectangular-backdraft-damper.pdf"
+      },
+      "BF": {
+        "dia_in": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          14,
+          16,
+          18
+        ],
+        "pressure_inwg": "up to 0.30 in w.c.",
+        "opening_pressure": "0.04-0.08 in w.c.",
+        "velocity_fpm": "2200 (4-10 in); 1900 (12-18 in)",
+        "frame": "24 ga galvanized housing",
+        "blade": "aluminium",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/bf-butterfly-round-backdraft-damper.pdf"
+      },
+      "CD": {
+        "dia_in": "4-32",
+        "airflow": "250 cfm (6 in) to 9400 cfm (32 in)",
+        "blade": "counterbalanced",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/cd-counterbalanced-round-backdraft-damper.pdf"
+      }
+    }
+  },
+  "pressure-relief-dampers": {
+    "models": {
+      "CB-600": {
+        "install": "wall mounted",
+        "depth_mm": 75,
+        "frame": "20 ga galvanized",
+        "blade": "24 ga galvanized",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          1016,
+          1016
+        ],
+        "size_max_multi": "unlimited",
+        "counterweight": "optional (pressure relief)",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/cb-600-rectangular-backdraft-damper.pdf"
+      },
+      "CB-601": {
+        "install": "duct mounted",
+        "depth_mm": 127,
+        "frame": "20 ga galvanized",
+        "blade": "24 ga galvanized",
+        "size_min_mm": [
+          152,
+          152
+        ],
+        "size_max_mm": [
+          1016,
+          1016
+        ],
+        "size_max_multi": "unlimited",
+        "counterweight": "optional (pressure relief)",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/cb-601-rectangular-backdraft-damper.pdf"
+      },
+      "HCB-700": {
+        "frame": "0.081 extruded aluminium, 4-1/2\" deep",
+        "blade": "extruded aluminium",
+        "pressure_inwg": 4,
+        "velocity_fpm": 4000,
+        "temp_rating_f": "180°F",
+        "size_min_in": "6x6",
+        "size_max_in": "48x48 single; 96x96 double",
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/hcb-700-heavy-duty-pressure-relief-damper.pdf"
+      },
+      "HCB-750": {
+        "frame": "16 ga galvanized",
+        "blade": "16 ga galvanized V-blade",
+        "pressure_inwg": 4,
+        "velocity_fpm": 4000,
+        "temp_rating_f": "180°F",
+        "size_min_in": "6x6",
+        "size_max_in": "48x48 single; 96x96 double",
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/hcb-750-heavy-duty-pressure-relief-damper.pdf"
+      },
+      "RCD": {
+        "materials": "aluminium",
+        "pressure_inwg": "systems < 0.3 in static",
+        "sizes_in": "12x8 (1000 cfm) to 20x12 (3000 cfm)",
+        "blade": "single counterbalanced",
+        "_src": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/rcd-static-pressure-relief-damper.pdf"
+      }
+    }
+  },
+  "industrial-dampers": {
+    "models": {
+      "NAH-720-1": {
+        "blade_action": "opposed",
+        "frame": "12 ga steel channel",
+        "blade": "airfoil 16 ga",
+        "pressure_inwg": "8-20",
+        "velocity_fpm": "2000-4500",
+        "temp_rating": "180-400°F",
+        "size_min_in": "6w x 8h",
+        "size_max_in": "60w x 96h",
+        "_src": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-720-1-airfoil-blades-opposed-industrial-control-damper.pdf"
+      },
+      "NAH-720-2": {
+        "blade_action": "opposed",
+        "frame": "10 ga steel channel",
+        "blade": "airfoil 16 ga",
+        "pressure_inwg": "10-30",
+        "velocity_fpm": "3000-6000",
+        "temp_rating": "180-400°F",
+        "size_min_in": "6w x 8h",
+        "size_max_in": "60w x 96h",
+        "_src": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-720-2-airfoil-blades-opposed-industrial-control-damper.pdf"
+      },
+      "NAH-720-3": {
+        "blade_action": "opposed",
+        "frame": "1/4\" steel channel",
+        "blade": "airfoil 14 ga",
+        "pressure_inwg": "10-35",
+        "velocity_fpm": "3000-6000",
+        "temp_rating": "180-400°F",
+        "size_min_in": "6w x 8h",
+        "size_max_in": "60w x 96h",
+        "_src": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-720-3-airfoil-blades-opposed-industrial-control-damper.pdf"
+      },
+      "NAH-720-4": {
+        "blade_action": "opposed",
+        "frame": "3/8\" steel channel",
+        "blade": "airfoil 12 ga",
+        "pressure_inwg": "10-40",
+        "velocity_fpm": "3000-8000",
+        "temp_rating": "-20 to 1000°F",
+        "size_min_in": "6w x 8h",
+        "size_max_in": "60w x 96h",
+        "_src": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-720-4-airfoil-blades-opposed-industrial-control-damper.pdf"
+      },
+      "NAH-721-1": {
+        "blade_action": "parallel",
+        "frame": "12 ga steel channel",
+        "blade": "airfoil 16 ga",
+        "pressure_inwg": "8-20",
+        "velocity_fpm": "2000-4500",
+        "temp_rating": "180-400°F",
+        "size_min_in": "6w x 8h",
+        "size_max_in": "60w x 96h",
+        "_src": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-721-1-airfoil-blades-parallel-industrial-control-damper.pdf"
+      },
+      "NAH-721-2": {
+        "blade_action": "parallel",
+        "frame": "10 ga steel channel",
+        "blade": "airfoil 16 ga",
+        "pressure_inwg": "10-30",
+        "velocity_fpm": "3000-6000",
+        "temp_rating": "180-400°F",
+        "size_min_in": "6w x 8h",
+        "size_max_in": "60w x 96h",
+        "_src": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-721-2-airfoil-blades-parallel-industrial-control-damper.pdf"
+      },
+      "NAH-721-3": {
+        "blade_action": "parallel",
+        "frame": "1/4\" steel channel",
+        "blade": "airfoil 14 ga",
+        "pressure_inwg": "10-35",
+        "velocity_fpm": "3000-6000",
+        "temp_rating": "180-400°F",
+        "size_min_in": "6w x 8h",
+        "size_max_in": "60w x 96h",
+        "_src": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-721-3-airfoil-blades-parallel-industrial-control-damper.pdf"
+      },
+      "NAH-721-4": {
+        "blade_action": "parallel",
+        "frame": "3/8\" steel channel",
+        "blade": "airfoil 12 ga",
+        "pressure_inwg": "10-40",
+        "velocity_fpm": "3000-8000",
+        "temp_rating": "-20 to 1000°F",
+        "size_min_in": "6w x 8h",
+        "size_max_in": "60w x 96h",
+        "_src": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-721-4-airfoil-blades-parallel-industrial-control-damper.pdf"
+      },
+      "HD-292": {
+        "dia_in": "4-60",
+        "level": "IV",
+        "velocity_fpm": "up to 4000",
+        "pressure_inwg": "up to 5",
+        "bearings": "bronze -20 to 200°F; stainless 200 to 1000°F",
+        "_src": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/hd-292-round-blades-industrial-control-damper.pdf"
+      },
+      "HD-392": {
+        "dia_in": "4-60",
+        "level": "V",
+        "velocity_fpm": 6000,
+        "pressure_inwg": 10,
+        "_src": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/hd-392-round-blades-industrial-control-damper.pdf"
+      },
+      "HD-492": {
+        "dia_in": "4-60",
+        "level": "VI",
+        "velocity_fpm": 6400,
+        "pressure_inwg": 20,
+        "_src": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/hd-492-round-blades-industrial-control-damper.pdf"
+      },
+      "HD-492-ISO": {
+        "dia_in": "4-60",
+        "type": "isolation",
+        "velocity_fpm": 6400,
+        "pressure_inwg": "20 (up to 30 in dia); 15 (up to 60 in dia)",
+        "temp_rating": "-20 to 450°F",
+        "_src": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/hd-492-iso-round-blades-industrial-isolation-damper.pdf"
+      }
+    }
+  },
+  "fixed-louvers": {
+    "models": {
+      "FL-D-2": {
+        "frame": "0.060 aluminium",
+        "depth_in": "2.16\"",
+        "blade_angle": "37°",
+        "water_penetration_fpm": 805,
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/fl-d-2-2-inch-high-performance-fixed-louver.pdf"
+      },
+      "FL-D-4": {
+        "blade": "drainable",
+        "frame": "0.081\" aluminium",
+        "depth_mm": 106,
+        "depth_in": "4.19\"",
+        "blade_centers_mm": 73.15,
+        "size_min_mm": [
+          300,
+          300
+        ],
+        "size_max_mm": [
+          3000,
+          2100
+        ],
+        "size_max_in": "120x84 or 84x120",
+        "water_penetration_fpm": 1068.3,
+        "amca": "AMCA 511",
+        "wind_load": "FBC ±50 psf",
+        "_note": "blade angle stated as both 37° and 39°; omitted",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/fl-d-4-4-inch-high-performance-drainable-blade-fixed-louver.pdf"
+      },
+      "FL-D-4 (standard blade)": {
+        "depth_in": "4.19\"",
+        "blade_angle": "37°",
+        "water_penetration_fpm": ">1250",
+        "size_min_in": "12x12",
+        "size_max_in": "120x84 or 84x120",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/fl-d-4-4-inch-high-performance-standard-blade-fixed-louver.pdf"
+      },
+      "FL-D-6.1": {
+        "frame": "0.125 aluminium",
+        "depth_in": "6.20\"",
+        "blade_angle": "37°",
+        "water_penetration_fpm": ">1250",
+        "size_min_in": "12x12",
+        "size_max_in": "84x120 or 120x84",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/fl-d-6.1-6-inch-high-performance-fixed-louver.pdf"
+      },
+      "EL-4": {
+        "frame": "0.081 aluminium",
+        "depth_in": "4.16\"",
+        "water_penetration_fpm": 812,
+        "_note": "blade angle stated as 40° and 39°; omitted",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/el-4-4-inch-fixed-louver.pdf"
+      },
+      "EL-6": {
+        "frame": "0.125 aluminium",
+        "depth_in": "6.20\"",
+        "blade": "J-blade 0.110",
+        "blade_angle": "45°",
+        "water_penetration_fpm": 834,
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/el-6-6-inch-deep-J-blade-fixed-louver.pdf"
+      },
+      "SFL-2": {
+        "free_area_pct": "39 (48x48)",
+        "size_min_mm": [
+          203,
+          254
+        ],
+        "size_max_mm": [
+          2438,
+          1829
+        ],
+        "materials": "steel",
+        "blade_angle": "45°",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-2-2-inch-fixed-steel-louver.pdf"
+      },
+      "SFL-4": {
+        "frame": "18 ga galvanized",
+        "depth_mm": 105,
+        "depth_in": "4.13\"",
+        "water_penetration_fpm": 840,
+        "size_min_mm": [
+          203,
+          254
+        ],
+        "size_max_mm": [
+          2438,
+          1829
+        ],
+        "materials": "steel",
+        "blade_angle": "45°",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-4-4-inch-fixed-steel-louver.pdf"
+      },
+      "SFL-6": {
+        "depth_mm": 156,
+        "depth_in": "6.13\"",
+        "water_penetration_fpm": 896,
+        "size_min_mm": [
+          203,
+          305
+        ],
+        "size_max_mm": [
+          2438,
+          1829
+        ],
+        "materials": "steel",
+        "blade_angle": "45°",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-6-6-inch-fixed-steel-louver.pdf"
+      },
+      "SFL-D-4": {
+        "blade": "drainable",
+        "water_penetration_fpm": 1056,
+        "materials": "steel",
+        "blade_angle": "45°",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-d-4-4-inch-steel-drainable-blade-fixed-louver.pdf"
+      },
+      "SFL-D-6": {
+        "frame": "18 ga galvanized",
+        "depth_mm": 156,
+        "depth_in": "6.13\"",
+        "size_min_mm": [
+          203,
+          305
+        ],
+        "size_max_mm": [
+          2438,
+          1829
+        ],
+        "materials": "steel",
+        "blade_angle": "45°",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-d-6-6-inch-standard-or-drainable-steel-louver.pdf"
+      }
+    },
+    "family": {
+      "water_penetration_note": "beginning point of water penetration, fpm free-area velocity",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/performance-data/fl-d-4-4-inch-high-performance-drainable-blade-fixed-louver.pdf"
+      ]
+    }
+  },
+  "adjustable-louvers": {
+    "models": {
+      "AFL-D-4": {
+        "frame": "0.081 aluminium",
+        "depth_in": "4.25\"",
+        "blade_angle": "37°",
+        "max_recommended_free_area_velocity_fpm": 1217,
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/adjustable-louvers/submittals/afl-d-4-4-inch-high-performance-adjustable-louver.pdf"
+      },
+      "AFL-D-6": {
+        "frame": "0.125 aluminium",
+        "depth_in": "6.20\"",
+        "water_penetration_fpm": 922,
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/adjustable-louvers/submittals/afl-d-6-6-inch-high-performance-adjustable-louver.pdf"
+      },
+      "SAFL-4": {
+        "frame": "18 ga galvanized",
+        "depth_mm": 105,
+        "depth_in": "4.13\"",
+        "blade_angle": "45°",
+        "water_penetration_fpm": 840,
+        "size_min_mm": [
+          203,
+          254
+        ],
+        "size_max_mm": [
+          1219,
+          1829
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/adjustable-louvers/submittals/safl-4-4-inch-adjustable-steel-louver.pdf"
+      },
+      "SAFL-6": {
+        "frame": "18 ga galvanized",
+        "depth_mm": 156,
+        "depth_in": "6.13\"",
+        "blade_angle": "45°",
+        "water_penetration_fpm": 896,
+        "size_min_mm": [
+          203,
+          305
+        ],
+        "size_max_mm": [
+          1219,
+          1829
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/adjustable-louvers/submittals/safl-6-6-inch-adjustable-steel-louver.pdf"
+      }
+    }
+  },
+  "combination-louvers": {
+    "models": {
+      "CFL-D-4": {
+        "frame": "0.081 aluminium",
+        "depth_mm": 106,
+        "depth_in": "4.16\"",
+        "blade": "fixed 0.081 at 37° + adjustable 0.125",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/combination-louvers/submittals/cfl-d-4-4-inch-high-performance-combination-louver.pdf"
+      },
+      "CFL-D-6": {
+        "frame": "0.125 aluminium",
+        "depth_in": "6.20\"",
+        "blade": "fixed 0.081 at 37° + adjustable 0.125",
+        "water_penetration_fpm": ">1250",
+        "size_min_in": "12x12",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/combination-louvers/submittals/cfl-d-6-6-inch-high-performance-combination-louver.pdf"
+      }
+    }
+  },
+  "wind-driven-rain-louvers": {
+    "models": {
+      "RD-4": {
+        "frame": "0.081 aluminium",
+        "depth_in": "4.16\"",
+        "size_min_in": "12x12",
+        "size_max_in": "60w x 96h",
+        "amca": "AMCA Class A wind-driven rain at 484 fpm core velocity",
+        "free_area_ft2": "6.32 (48x48)",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/rd-4-4-inch-wind-driven-rain-lixed-louver.pdf"
+      },
+      "RD-8": {
+        "blade": "vertical",
+        "depth_mm": 216,
+        "depth_in": "8.50\"",
+        "size_min_mm": [
+          305,
+          457
+        ],
+        "size_max_in": "48x96 or 120x48",
+        "water_penetration_fpm": ">1250",
+        "pressure_drop_inwg": "0.14 intake / 0.12 exhaust @ 1000 fpm",
+        "sand_removal_efficiency": {
+          "1-1100 micron": "96.1% @940, 86.3% @1300, 74.3% @1600 fpm",
+          "1100-1500 micron": "99.9% @940, 99.8% @1300, 99.2% @1600 fpm"
+        },
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/rd-8-8-inch-vertical-blade-sand-or-rain-fixed-louver.pdf"
+      },
+      "SED-4": {
+        "frame": "0.081 aluminium",
+        "depth_in": "4.16\"",
+        "blade_centers_in": "2\"",
+        "amca": "AMCA Class B wind-driven rain (8 in/h, 50 mph)",
+        "water_penetration_fpm": 1086,
+        "free_area_ft2": 5.57,
+        "size_min_in": "12x12",
+        "size_max_in": "120x84 or 84x120",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/sed-4-4-inch-high-performance-fixed-louver.pdf"
+      },
+      "XSD-130": {
+        "type": "sight-proof",
+        "frame": "0.081 aluminium",
+        "depth_mm": 129.5,
+        "depth_in": "5.1\"",
+        "blade": "0.063\" on 2\" (51 mm) centers",
+        "size_min_mm": [
+          305,
+          305
+        ],
+        "size_max_mm": [
+          3048,
+          2134
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/xsd-130-5-inch-high-performance-sight-proof-fixed-louver.pdf"
+      },
+      "D-HV-4": {
+        "type": "snow resistant",
+        "frame": "0.081 aluminium",
+        "depth_mm": 105,
+        "depth_in": "4.16\"",
+        "amca": "AMCA Class A at 984 fpm core velocity",
+        "water_penetration_fpm": ">1250",
+        "free_area_ft2": 7.75,
+        "pressure_drop_inwg": "0.27 exhaust / 0.29 intake @ 1000 fpm",
+        "size_min_in": "12x12",
+        "size_max_in": "120x84 or 84x120",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/d-hv-4-high-performance-fixed-louver-with-snow-resistance.pdf"
+      }
+    }
+  },
+  "acoustical-louvers": {
+    "models": {
+      "XA-8.8": {
+        "depth_mm": 200,
+        "depth_in": "8\"",
+        "frame": "18 ga",
+        "blade": "airfoil, 45°",
+        "free_area_pct": "26 (48x48)",
+        "amca": "AMCA certified sound and air",
+        "size_min_in": "12x24",
+        "size_max_in": "80x120",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/acoustical-louvers/submittals/Acoustical%20Louver%20Model%20XA-8.8_Airfoil%20Blade%20Rev%2000.pdf"
+      }
+    }
+  },
+  "sand-trap-louvers": {
+    "models": {
+      "STL 4.2": {
+        "frame": "0.08\" (2 mm) aluminium, 3\" deep",
+        "blade": "vertical 0.06\" (1.5 mm)",
+        "size_min_mm": [
+          300,
+          300
+        ],
+        "size_max_mm": [
+          3000,
+          3000
+        ],
+        "amca": "AMCA 511 sand",
+        "sand_penetration": "Class D at 197-1378 fpm (as tabulated)",
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/sand-trap-louvers/submittals/stl-4.2-ultra-low-pressure-vertical-blade-sand-trap-louver.pdf"
+      },
+      "STL 4.2–XT": {
+        "frame": "0.08\" (2 mm) aluminium 6063-T6, 3\" deep",
+        "blade": "vertical 0.08\" (2 mm)",
+        "size_min_mm": [
+          300,
+          300
+        ],
+        "size_max_mm": [
+          3000,
+          2100
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/louvers/sand-trap-louvers/submittals/stl-4.2-xt-low-pressure-vertical-blade-sand-trap-louver.pdf"
+      }
+    }
+  },
+  "rectangular-silencer": {
+    "family": {
+      "series": [
+        "RF4A",
+        "RF4C",
+        "RF6E",
+        "RF8C",
+        "RF8G",
+        "RF10D",
+        "RF10I",
+        "RF12K"
+      ],
+      "lengths_mm": [
+        610,
+        1219,
+        1829,
+        2438,
+        3048
+      ],
+      "pressure_inwg": "8 max differential (1987 Pa)",
+      "casing": "22 ga (0.85 mm) galvanized; options 16/18 ga, SS304/SS316, aluminium",
+      "fill": [
+        "standard",
+        "protected",
+        "packless"
+      ],
+      "airtightness": [
+        "LP",
+        "MP",
+        "HP"
+      ],
+      "testing": "ASTM E477 (NVLAP lab)",
+      "standards": [
+        "SMACNA",
+        "DW144"
+      ],
+      "fire_rated": "SAFE4 option: BS476-24, Certifire CF761",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/sound-attenuators/rectangle-silencer/performance-data/sound-attenuators-performance-data.pdf",
+        "https://cvshvac.com/wp-content/Products/sound-attenuators/rectangle-silencer/submittal/sound-attenuators-data-sheet.pdf",
+        "local:~/Downloads/Dampers ADNOC - Pages 7-13.pdf (CVS company profile excerpt)"
+      ],
+      "fire_rated_profile": "up to 4 h stability & integrity (BS476-24)"
+    }
+  },
+  "round-silencer": {
+    "family": {
+      "series": [
+        "CFP (with pod)",
+        "CFS (without pod)",
+        "RP (packless)",
+        "EF (elbow)",
+        "CT crosstalk (CTZ, CTL, CTU, CTS)",
+        "RA (return air)"
+      ],
+      "testing": "ASTM E477",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/sound-attenuators/round-silencer/info-brochure/cvs-product-brochure.pdf"
+      ]
+    }
+  },
+  "pressure-independent-vav-cav-boxes": {
+    "family": {
+      "series": "ATU-PI 500",
+      "sizes": [
+        "504",
+        "505",
+        "506",
+        "508",
+        "510",
+        "512",
+        "514",
+        "516",
+        "520",
+        "524"
+      ],
+      "inlet_sizes": [
+        "3-7/8\" (99)",
+        "4-7/8\" (124)",
+        "5-7/8\" (149)",
+        "7-7/8\" (200)",
+        "9-7/8\" (251)",
+        "11-7/8\" (302)",
+        "13-7/8\" (353)",
+        "15-7/8\" (403)",
+        "oval 19-7/8x15-7/8 (505x403)",
+        "oval 23-7/8x15-7/8 (607x403)"
+      ],
+      "casing": "22 ga",
+      "damper": "18 ga equivalent",
+      "insulated": "1/2\" dual-density coated fiberglass (NFPA 90A, UL 181)",
+      "heating": [
+        "cooling only",
+        "electric heat",
+        "hot water coil 1-4 row"
+      ],
+      "airflow": "50-4200 cfm (24-1982 L/s) in sound tables",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/air-terminal-units-atu-vav-boxes/pressure-independent-vav/performance-data/discharge-sound-power.pdf",
+        "https://cvshvac.com/wp-content/Products/air-terminal-units-atu-vav-boxes/pressure-independent-vav/submittals/single-duct-air-terminal-unit-cooling-only.pdf",
+        "https://cvshvac.com/wp-content/Products/air-terminal-units-atu-vav-boxes/pressure-independent-vav/submittals/single-duct-air-terminal-unit-with-electric-heat.pdf",
+        "https://cvshvac.com/wp-content/Products/air-terminal-units-atu-vav-boxes/pressure-independent-vav/submittals/single-duct-air-terminal-unit-with-hot-water-coil.pdf",
+        "local:~/Downloads/Dampers ADNOC - Pages 7-13.pdf (CVS company profile excerpt)"
+      ],
+      "controls": "multiple VAV controller brands for BMS integration (profile)",
+      "ahri": "in progress (profile)"
+    }
+  },
+  "bypass-vav-cav-boxes": {
+    "family": {
+      "series": "ATU-BP 606-616",
+      "inlet_sizes": [
+        "6\" round",
+        "8\" round",
+        "10\" round",
+        "12\" oval",
+        "14\" oval",
+        "16\" oval"
+      ],
+      "airflow": {
+        "6\"": "0-600 cfm",
+        "8\"": "0-1000 cfm",
+        "10\"": "0-1600 cfm",
+        "12\"": "0-2200 cfm",
+        "14\"": "0-3000 cfm",
+        "16\"": "0-4000 cfm"
+      },
+      "variants": [
+        "standard",
+        "integral sound attenuator"
+      ],
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/air-terminal-units-atu-vav-boxes/bypass-vav/submittals/bypass-air-terminal-unit-with-integral-sound-attenuator.pdf",
+        "https://cvshvac.com/wp-content/Products/air-terminal-units-atu-vav-boxes/bypass-vav/submittals/bypass-air-terminal-unit.pdf"
+      ]
+    }
+  },
+  "square-rectangular-access-doors": {
+    "models": {
+      "AD100": {
+        "hinge": "hingeless",
+        "size_min_mm": [
+          150,
+          150
+        ],
+        "size_max_mm": [
+          600,
+          600
+        ],
+        "frame": "24 ga galvanized",
+        "door": "26 ga galvanized",
+        "insulated": "1\" (25 mm) fiberglass; 2\" optional",
+        "gasket": "neoprene",
+        "pressure_inwg": "4 in wg pressure class",
+        "latch": "cam lock",
+        "materials_options": [
+          "stainless steel",
+          "aluminium",
+          "aluzinc"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/access-doors/square-&-rectangle-access-doors/submittals/ad100-hingeless-type-square-&-rectangle-access-door.pdf"
+      },
+      "AD105": {
+        "hinge": "hinged",
+        "size_min_mm": [
+          150,
+          150
+        ],
+        "size_max_mm": [
+          600,
+          600
+        ],
+        "frame": "24 ga galvanized",
+        "door": "26 ga galvanized",
+        "insulated": "1\" (25 mm) fiberglass; 2\" optional",
+        "gasket": "neoprene",
+        "pressure_inwg": "4 in wg pressure class",
+        "latch": "cam lock",
+        "materials_options": [
+          "stainless steel",
+          "aluminium",
+          "aluzinc"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/access-doors/square-&-rectangle-access-doors/submittals/ad105-hinged-type-square-&-rectangle-access-door.pdf"
+      }
+    }
+  },
+  "round-access-doors": {
+    "models": {
+      "AD200": {
+        "hinge": "hingeless",
+        "size_min_mm": [
+          101,
+          101
+        ],
+        "size_max_mm": [
+          600,
+          600
+        ],
+        "frame": "24 ga galvanized",
+        "door": "26 ga galvanized",
+        "insulated": "1\" (25 mm) fiberglass; 2\" optional",
+        "gasket": "neoprene",
+        "pressure_inwg": "4 in wg pressure class",
+        "latch": "cam lock",
+        "materials_options": [
+          "stainless steel",
+          "aluminium",
+          "aluzinc"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/access-doors/round-access-doors/submittals/ad200-hingeless-type-round-access-door.pdf"
+      },
+      "AD205": {
+        "hinge": "hinged",
+        "size_min_mm": [
+          101,
+          101
+        ],
+        "size_max_mm": [
+          600,
+          600
+        ],
+        "frame": "24 ga galvanized",
+        "door": "26 ga galvanized",
+        "insulated": "1\" (25 mm) fiberglass; 2\" optional",
+        "gasket": "neoprene",
+        "pressure_inwg": "4 in wg pressure class",
+        "latch": "cam lock",
+        "materials_options": [
+          "stainless steel",
+          "aluminium",
+          "aluzinc"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/access-doors/round-access-doors/submittals/ad205-hinged-type-round-access-door.pdf"
+      }
+    }
+  },
+  "fire-rated-access-doors": {
+    "models": {
+      "RAPI": {
+        "insulated": "25 mm rock wool (50/75 mm optional)",
+        "door": "18 ga",
+        "fire_rating_h": "up to 4 h",
+        "standards": [
+          "BS476-24",
+          "EN1366-1"
+        ],
+        "certification": "Certifire CF761",
+        "size_min_mm": [
+          150,
+          150
+        ],
+        "size_max_mm": [
+          1000,
+          1000
+        ],
+        "latch": "wingnut",
+        "gasket": "ceramic",
+        "_src": "https://cvshvac.com/wp-content/Products/access-doors/fire-rated-access-doors/submittals/rapi-insulated-type-fire-rated-access-door.pdf"
+      },
+      "RAPB": {
+        "insulated": false,
+        "construction": "bolted",
+        "fire_rating_h": "up to 4 h",
+        "standards": [
+          "BS476-24",
+          "EN1366-1"
+        ],
+        "certification": "Certifire CF761",
+        "size_min_mm": [
+          150,
+          150
+        ],
+        "size_max_mm": [
+          1000,
+          1000
+        ],
+        "latch": "wingnut",
+        "gasket": "ceramic",
+        "_src": "https://cvshvac.com/wp-content/Products/access-doors/fire-rated-access-doors/submittals/rapb-un-insulated-type-fire-rated-access-door.pdf"
+      },
+      "RAPW": {
+        "construction": "welded",
+        "fire_rating_h": "up to 4 h",
+        "standards": [
+          "BS476-24",
+          "EN1366-1"
+        ],
+        "certification": "Certifire CF761",
+        "size_min_mm": [
+          150,
+          150
+        ],
+        "size_max_mm": [
+          1000,
+          1000
+        ],
+        "latch": "wingnut",
+        "gasket": "ceramic",
+        "_src": "https://cvshvac.com/wp-content/Products/access-doors/fire-rated-access-doors/submittals/rapw-welded-type-fire-rated-access-door.pdf"
+      }
+    }
+  },
+  "rectangular-ductwork": {
+    "family": {
+      "standards": [
+        "DW144",
+        "SMACNA",
+        "ASHRAE"
+      ],
+      "materials": [
+        "galvanized",
+        "stainless steel",
+        "aluminium",
+        "carbon steel"
+      ],
+      "size_max": "no limitation (>=3 m built from multiple panels)",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/hvac-ductwork/rectangular/data-sheets/hvac-ductwork-rectangular.pdf",
+        "local:~/Downloads/Dampers ADNOC - Pages 7-13.pdf (CVS company profile excerpt)"
+      ],
+      "materials_profile": "anti-microbial coated steel"
+    }
+  },
+  "spiral-round-seamed-ductwork": {
+    "family": {
+      "dia_min_mm": 125,
+      "dia_max_mm": 3000,
+      "lengths_mm": {
+        "spiral": "up to 6000",
+        "seamed": "1220 standard"
+      },
+      "gauge_max": {
+        "aluminium": "12g",
+        "galvanized": "14g",
+        "stainless": "16g"
+      },
+      "standards": [
+        "DW144",
+        "SMACNA",
+        "ASHRAE"
+      ],
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/hvac-ductwork/spiral-&-round-seamed-ductwork/data-sheets/hvac-ductwork-round.pdf"
+      ]
+    }
+  },
+  "non-coated-fire-rated-ductwork": {
+    "family": {
+      "series": "SAFE4",
+      "standards": [
+        "BS476-24 Type A & B"
+      ],
+      "fire_rating_h": "2 h stability & integrity (datasheet)",
+      "insulation": "SAFE4i up to 2 h insulation (another line states up to 3 h at 1200°C)",
+      "test_result": "245 minutes achieved",
+      "approvals": [
+        "Lloyds (marine)"
+      ],
+      "shapes": [
+        "square/rectangular",
+        "round",
+        "flat oval"
+      ],
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/non-coated-fire-rated-ductwork/data-sheets/safe4-non-coated-fire-resisting-ductwork.pdf",
+        "local:~/Downloads/Dampers ADNOC - Pages 7-13.pdf (CVS company profile excerpt)"
+      ],
+      "fire_rating_profile": "up to 4 h stability & integrity, up to 3 h insulation; BS476-24, EN1366-1, EN1366-8"
+    }
+  },
+  "kitchen-exhaust-grease-duct-insulation": {
+    "family": {
+      "product": "FyreWrap Elite 1.5",
+      "thickness_in": "1.5\"",
+      "density": "6 pcf",
+      "grease_duct": "2 layers, 2 h, ASTM E2336, zero clearance; ASTM E814 F=2 h, T=2 h",
+      "smoke_extract": "single layer, 1 h and 2 h; 2 h stability, integrity and insulation",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/kitchen-exhaust-grease-duct-insulation/submittal/fyreWrap-elite-1.5-duct-insulation-kitchen-exhaust-grease-duct.pdf",
+        "https://cvshvac.com/wp-content/Products/kitchen-exhaust-grease-duct-insulation/submittal/fyreWrap-elite-1.5-duct-insulation-smoke-extracts.pdf"
+      ]
+    }
+  },
+  "axial-fans": {
+    "models": {
+      "ZerAx AZL/AZN/AZW": {
+        "impeller_dia_mm": "250-2000 (250-500 on Ø160 hub, 500-1250 on Ø350, 1000-2000 on Ø560)",
+        "hubs_mm": {
+          "AZL": [
+            160,
+            350
+          ],
+          "AZN": [
+            160,
+            350,
+            560
+          ],
+          "AZW": [
+            350,
+            560
+          ]
+        },
+        "blade_angle": "25-80°",
+        "airflow": "0.1-125 m³/s",
+        "pressure_pa": "up to 3400 (standard)",
+        "temp_c": "-20 to 50 standard; -40 to 120 max",
+        "casing_mm": {
+          "AZL": "2/3",
+          "AZN": "2/4",
+          "AZW": "10"
+        },
+        "corrosion": "C3 (C4/C5 optional)",
+        "motors": "IE3/IE4",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/axial-fans/catalogues/axial-flow-fans-zerax-azn-azw.pdf"
+      },
+      "NovAx ACN-ACW": {
+        "impeller_dia_mm": "250-1600 (14 sizes)",
+        "hubs_mm": "160-578",
+        "airflow": "0.1-65 m³/s",
+        "pressure_pa": "up to 2000",
+        "temp_c": "-20 to 50 standard; -40 to 120 max; GRP blades max 70",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/axial-fans/catalogues/axial-flow-fans-novax-acn-acw.pdf"
+      },
+      "NovAx ARN": {
+        "impeller_dia_mm": "900-1600",
+        "airflow": "5-50 m³/s",
+        "pressure_pa": "up to 1200",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/axial-fans/catalogues/axial-flow-fans-novax-arn.pdf"
+      }
+    },
+    "family": {
+      "_note": "ZerAx AZL link has identical text to the AZN-AZW catalogue; NovAx ACP-ACG & ARN links serve the NovAx catalogue",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/fans/axial-fans/catalogues/axial-flow-fans-zerax-azl.pdf"
+      ]
+    }
+  },
+  "smoke-fans": {
+    "models": {
+      "ZerAx AZL/AZN": {
+        "temp_class": "F300 ≥1 h (EN 12101-3)",
+        "pressure_pa": "up to 3100 (hot smoke)",
+        "airflow": "0.1-125 m³/s",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/smoke-fans/catalogues/smoke-fans-zerax-azn.pdf"
+      },
+      "NovAx ACN-ACW": {
+        "temp_class": [
+          "F200",
+          "F300",
+          "F400"
+        ],
+        "temp_class_duration": "≥120 min",
+        "impeller_dia_mm": "400-1600 (12 sizes, hot smoke)",
+        "pressure_pa": "up to 1800 (hot smoke)",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/smoke-fans/catalogues/smoke-fans-novax-acn.pdf"
+      },
+      "NovAx ACG-ACP": {
+        "temp_class": "F300 60 min",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/smoke-fans/catalogues/smoke-fans-novax-acp-acg.pdf"
+      }
+    },
+    "family": {
+      "temp_class_profile": "certified up to 2 h at 200/300/400°C",
+      "_src": [
+        "local:~/Downloads/Dampers ADNOC - Pages 7-13.pdf (CVS company profile excerpt)"
+      ]
+    }
+  },
+  "centrifugal-fans": {
+    "models": {
+      "CAL": {
+        "impeller_dia_mm": "400-1250",
+        "pressure_pa": "up to 8500",
+        "efficiency": "up to 82%",
+        "temp_c": "0-70",
+        "motors": "IE1-IE4",
+        "standards": [
+          "EN 12101-3"
+        ],
+        "atex": "2G/D",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/centrifugal-fans-cal-atex-and-ex.pdf"
+      },
+      "CNA": {
+        "sizes": 9,
+        "impeller_dia_mm": "250-1000",
+        "airflow": "0.2-14 m³/s",
+        "pressure_pa": "up to 1000",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/centrifugal-fans-cna-cnb-ex.pdf"
+      },
+      "CNB": {
+        "sizes": 7,
+        "impeller_dia_mm": "400-1000",
+        "airflow": "0.8-18 m³/s",
+        "pressure_pa": "up to 1500",
+        "temp_c": "-20 to 50",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/centrifugal-fans-cna-cnb-ex.pdf"
+      },
+      "CND": {
+        "impeller_dia_mm": "315-710",
+        "airflow": "0.2-10 m³/s",
+        "pressure_pa": "up to 2000",
+        "temp_c": "-20 to 70",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/centrifugal-fans-cnd-cnf-atex-and-ex.pdf"
+      },
+      "CNF": {
+        "impeller_dia_mm": "315-710",
+        "airflow": "0.2-11 m³/s",
+        "pressure_pa": "up to 4000",
+        "temp_c": "-20 to 70",
+        "atex": "2G/D",
+        "ex": "IACS F29/2005",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/centrifugal-fans-cnd-cnf-atex-and-ex.pdf"
+      }
+    },
+    "family": {
+      "_note": "product-page docs are Danish manual-type PDFs without usable specs; model facts sourced from atex-ex catalogues (Standard, ATEX and EX)",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/fans/centrifugal-fans/catalogues/centrifugal-fans-cal.pdf",
+        "https://cvshvac.com/wp-content/Products/fans/centrifugal-fans/catalogues/centrifugal-fans-cna-cnb.pdf",
+        "https://cvshvac.com/wp-content/Products/fans/centrifugal-fans/catalogues/centrifugal-fans-cnd-cnf.pdf"
+      ]
+    }
+  },
+  "car-park-jet-fans": {
+    "models": {
+      "AUO/ARO/ARP/AUZ": {
+        "impeller_dia_mm": "290-500 (with silencers)",
+        "temp_c": "-20 to 40",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/car-park-jet-fans/catalogues/jet-fans-auz-arp.pdf"
+      },
+      "AUT/ART": {
+        "impeller_dia_mm": "400",
+        "temp_c": "-20 to 40",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/car-park-jet-fans/catalogues/jet-fans-auz-arp.pdf"
+      },
+      "AZT": {
+        "impeller_dia_mm": "280/355/450",
+        "temp_c": "-20 to 55",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/car-park-jet-fans/catalogues/jet-fans-auz-arp.pdf"
+      },
+      "CGF": {
+        "impeller_dia_mm": "500 (low height)",
+        "temp_c": "-20 to 40",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/car-park-jet-fans/catalogues/jet-fans-auz-arp.pdf"
+      }
+    },
+    "family": {
+      "temp_class": [
+        "F200 120 min",
+        "F300 60 min",
+        "F400 120 min"
+      ],
+      "standards": [
+        "EN 12101-3:2015"
+      ],
+      "tested": "2 h at 300/400°C",
+      "corrosion": "C3",
+      "_note": "all 5 site links serve the same PDF",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/fans/car-park-jet-fans/catalogues/jet-fans-auz-arp.pdf"
+      ]
+    }
+  },
+  "tunnel-ventilation-fans": {
+    "models": {
+      "AUR/ARR": {
+        "shape": "round",
+        "impeller_dia_mm": "630-1600",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/tunnel-ventilation-fans/catalogues/jet-fans-arr-aur.pdf"
+      },
+      "AUC/ARC": {
+        "shape": "rectangular",
+        "impeller_dia_mm": "630-800",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/tunnel-ventilation-fans/catalogues/jet-fans-arr-aur.pdf"
+      }
+    },
+    "family": {
+      "temp_class": [
+        "F300 60 min",
+        "F300 120 min",
+        "F400 120 min"
+      ],
+      "tested": "2 h at 300 or 400°C",
+      "temp_c": "-20 to 60 continuous",
+      "motors": "IE3",
+      "_note": "both site links serve the same PDF",
+      "_src": [
+        "https://cvshvac.com/wp-content/Products/fans/tunnel-ventilation-fans/catalogues/jet-fans-arr-aur.pdf"
+      ]
+    }
+  },
+  "atex-ex": {
+    "models": {
+      "ZerAx AZN (ATEX)": {
+        "hubs_mm": [
+          350,
+          560
+        ],
+        "atex": "2014/34/EU cat. 2G/D",
+        "pressure_pa": "up to 3300",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/axial-flow-fans-zerax-azn-azw-atex-and-ex.pdf"
+      },
+      "ZerAx AZW (EX)": {
+        "ex": "IACS F29/2005",
+        "pressure_pa": "up to 3300",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/axial-flow-fans-zerax-azn-azw-atex-and-ex.pdf"
+      },
+      "NovAx ACN-ACW": {
+        "atex": "2G/D",
+        "ex": "IACS F29/2005",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/axial-flow-fans-novax-acn-acw-atex-and-ex.pdf"
+      },
+      "CAL": {
+        "atex": "2G/D",
+        "standards": [
+          "EN 12101-3"
+        ],
+        "_src": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/centrifugal-fans-cal-atex-and-ex.pdf"
+      },
+      "CNA-CNB (EX)": {
+        "ex": "marine EX versions",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/centrifugal-fans-cna-cnb-ex.pdf"
+      },
+      "CNF": {
+        "atex": "2G/D",
+        "ex": "IACS F29/2005",
+        "_src": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/centrifugal-fans-cnd-cnf-atex-and-ex.pdf"
+      }
+    }
+  }
+}

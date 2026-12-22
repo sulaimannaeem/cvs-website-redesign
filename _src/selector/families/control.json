@@ -1819,7 +1819,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/cb-600-rectangular-backdraft-damper.pdf",
-   "t": "CB-600 – Rectangular Backdraft Damper"
+   "t": "CB-600 – Rectangular Backdraft Damper",
+   "sp": [
+    [
+     "Depth",
+     "75 mm"
+    ]
+   ]
   },
   {
    "c": "CB-601",
@@ -2011,7 +2017,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/cb-601-rectangular-backdraft-damper.pdf",
-   "t": "CB-601 – Rectangular Backdraft Damper"
+   "t": "CB-601 – Rectangular Backdraft Damper",
+   "sp": [
+    [
+     "Depth",
+     "127 mm"
+    ]
+   ]
   },
   {
    "c": "CB-600",
@@ -2219,7 +2231,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/cb-600-rectangular-backdraft-damper.pdf",
-   "t": "CB-600 – Rectangular Pressure Relief Damper"
+   "t": "CB-600 – Rectangular Pressure Relief Damper",
+   "sp": [
+    [
+     "Depth",
+     "75 mm"
+    ]
+   ]
   },
   {
    "c": "CB-601",
@@ -2435,7 +2453,13 @@
     ]
    },
    "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/cb-601-rectangular-backdraft-damper.pdf",
-   "t": "CB-601 – Rectangular Pressure Relief Damper"
+   "t": "CB-601 – Rectangular Pressure Relief Damper",
+   "sp": [
+    [
+     "Depth",
+     "127 mm"
+    ]
+   ]
   },
   {
    "c": "ED",
@@ -2473,7 +2497,13 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/ed-manual-round-control-damper.pdf",
-   "t": "ED – Manual Round Control Damper"
+   "t": "ED – Manual Round Control Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "1400 fpm"
+    ]
+   ]
   },
   {
    "c": "ED-I",
@@ -2511,7 +2541,13 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/ed-i-manual-round-control-damper.pdf",
-   "t": "ED-I – Manual Round Control Damper"
+   "t": "ED-I – Manual Round Control Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "1400 fpm"
+    ]
+   ]
   },
   {
    "c": "RD",
@@ -2901,7 +2937,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/hcb-700-heavy-duty-rectangular-backdraft-damper.pdf",
-   "t": "HCB-700 – Heavy Duty, Rectangular Backdraft Damper"
+   "t": "HCB-700 – Heavy Duty, Rectangular Backdraft Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "4000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "HCB-750",
@@ -2949,7 +2995,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/hcb-750-heavy-duty,-rectangular-backdraft-damper.pdf",
-   "t": "HCB-750 – Heavy Duty, Rectangular Backdraft Damper"
+   "t": "HCB-750 – Heavy Duty, Rectangular Backdraft Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "4000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "RCD",
@@ -3025,7 +3081,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/hcb-700-heavy-duty-pressure-relief-damper.pdf",
-   "t": "HCB-700 – Heavy Duty, Rectangular Pressure Relief Damper"
+   "t": "HCB-700 – Heavy Duty, Rectangular Pressure Relief Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "4000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   },
   {
    "c": "HCB-750",
@@ -3073,12 +3139,23 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/hcb-750-heavy-duty-pressure-relief-damper.pdf",
-   "t": "HCB-750 – Heavy Duty, Rectangular Pressure Relief Damper"
+   "t": "HCB-750 – Heavy Duty, Rectangular Pressure Relief Damper",
+   "sp": [
+    [
+     "Rated velocity",
+     "4000 fpm"
+    ],
+    [
+     "Rated pressure",
+     "4 in. w.g."
+    ]
+   ]
   }
  ],
  "src": [
   "CVS Product Selection Tool catalogue: CDF-100, CDH-125, CDF-165, CB-600, CB-601 construction, actuator chains, counterweights, size limits",
-  "Submittal titles for round, butterfly, counterbalanced, heavy-duty and static pressure relief models"
+  "Submittal titles for round, butterfly, counterbalanced, heavy-duty and static pressure relief models",
+  "CVS datasheet PDFs (mined/facts.json): 16 items enriched with sizes and ratings"
  ],
  "gaps": [
   "Round control damper (ED, ED-I, RD, DW, RI, R-PB/OB), BF, CD, HCB-700/750 and RCD sizes, materials and blade data",

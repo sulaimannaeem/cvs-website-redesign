@@ -398,6 +398,10 @@
     [
      "Minimum size",
      "300 × 300 mm"
+    ],
+    [
+     "Water penetration begins at",
+     "834 fpm"
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/el-6-6-inch-deep-J-blade-fixed-louver.pdf",
@@ -850,6 +854,10 @@
     [
      "Minimum size",
      "300 × 300 mm"
+    ],
+    [
+     "Water penetration begins at",
+     "896 fpm"
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-6-6-inch-fixed-steel-louver.pdf",
@@ -2707,6 +2715,10 @@
     [
      "Depth",
      "2\""
+    ],
+    [
+     "Water penetration begins at",
+     "805 fpm"
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/fl-d-2-2-inch-high-performance-fixed-louver.pdf",
@@ -2795,6 +2807,10 @@
     [
      "Depth",
      "4\""
+    ],
+    [
+     "Water penetration begins at",
+     "812 fpm"
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/el-4-4-inch-fixed-louver.pdf",
@@ -2859,10 +2875,24 @@
     [
      "Depth",
      "4\""
+    ],
+    [
+     "Water penetration begins at",
+     "840 fpm"
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-4-4-inch-fixed-steel-louver.pdf",
-   "t": "SFL-4 - 4” Fixed Steel Louver"
+   "t": "SFL-4 - 4” Fixed Steel Louver",
+   "size": {
+    "w": [
+     203,
+     2438
+    ],
+    "h": [
+     254,
+     1829
+    ]
+   }
   },
   {
    "c": "SFL-D-6",
@@ -2926,7 +2956,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-d-6-6-inch-standard-or-drainable-steel-louver.pdf",
-   "t": "SFL-D-6 - 6” Standard or Drainable Steel Louver"
+   "t": "SFL-D-6 - 6” Standard or Drainable Steel Louver",
+   "size": {
+    "w": [
+     203,
+     2438
+    ],
+    "h": [
+     305,
+     1829
+    ]
+   }
   },
   {
    "c": "AFL-D-4",
@@ -3011,6 +3051,10 @@
     [
      "Depth",
      "6\""
+    ],
+    [
+     "Water penetration begins at",
+     "922 fpm"
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/louvers/adjustable-louvers/submittals/afl-d-6-6-inch-high-performance-adjustable-louver.pdf",
@@ -3075,10 +3119,24 @@
     [
      "Depth",
      "4\""
+    ],
+    [
+     "Water penetration begins at",
+     "840 fpm"
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/louvers/adjustable-louvers/submittals/safl-4-4-inch-adjustable-steel-louver.pdf",
-   "t": "SAFL-4 – 4” Adjustable Steel Louver"
+   "t": "SAFL-4 – 4” Adjustable Steel Louver",
+   "size": {
+    "w": [
+     203,
+     1219
+    ],
+    "h": [
+     254,
+     1829
+    ]
+   }
   },
   {
    "c": "SAFL-6",
@@ -3139,10 +3197,24 @@
     [
      "Depth",
      "6\""
+    ],
+    [
+     "Water penetration begins at",
+     "896 fpm"
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/louvers/adjustable-louvers/submittals/safl-6-6-inch-adjustable-steel-louver.pdf",
-   "t": "SAFL-6 – 6” Adjustable Steel Louver"
+   "t": "SAFL-6 – 6” Adjustable Steel Louver",
+   "size": {
+    "w": [
+     203,
+     1219
+    ],
+    "h": [
+     305,
+     1829
+    ]
+   }
   },
   {
    "c": "CFL-D-4",
@@ -3382,6 +3454,10 @@
     [
      "Depth",
      "4\""
+    ],
+    [
+     "Water penetration begins at",
+     "1086 fpm"
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/sed-4-4-inch-high-performance-fixed-louver.pdf",
@@ -3439,7 +3515,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/xsd-130-5-inch-high-performance-sight-proof-fixed-louver.pdf",
-   "t": "XSD-130 – 5” High Performance Sight Proof Fixed Louver"
+   "t": "XSD-130 – 5” High Performance Sight Proof Fixed Louver",
+   "size": {
+    "w": [
+     305,
+     3048
+    ],
+    "h": [
+     305,
+     2134
+    ]
+   }
   },
   {
    "c": "D-HV-4",
@@ -3477,12 +3563,19 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/d-hv-4-high-performance-fixed-louver-with-snow-resistance.pdf",
-   "t": "D-HV-4 - High Performance Fixed Louver with Snow Resistance"
+   "t": "D-HV-4 - High Performance Fixed Louver with Snow Resistance",
+   "sp": [
+    [
+     "Depth",
+     "105 mm"
+    ]
+   ]
   }
  ],
  "src": [
   "CVS Product Selection Tool louver catalogue (16 models: depth, materials, thicknesses, blade, bank, min size, water penetration)",
-  "Submittal titles for FL-D, EL-4, SFL-4, SFL-D-6, AFL-D, SAFL, CFL-D, RD, SED, XSD, D-HV"
+  "Submittal titles for FL-D, EL-4, SFL-4, SFL-D-6, AFL-D, SAFL, CFL-D, RD, SED, XSD, D-HV",
+  "CVS datasheet PDFs (mined/facts.json): 24 items enriched with sizes and ratings"
  ],
  "gaps": [
   "Free area, pressure drop and AMCA performance curves (the reference tool computes these server-side)",

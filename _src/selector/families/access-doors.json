@@ -132,7 +132,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/access-doors/square-&-rectangle-access-doors/submittals/ad100-hingeless-type-square-&-rectangle-access-door.pdf",
-   "t": "AD100 – Hingeless Type, Square & Rectangle Access Door"
+   "t": "AD100 – Hingeless Type, Square & Rectangle Access Door",
+   "size": {
+    "w": [
+     150,
+     600
+    ],
+    "h": [
+     150,
+     600
+    ]
+   }
   },
   {
    "c": "AD105",
@@ -195,7 +205,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/access-doors/square-&-rectangle-access-doors/submittals/ad105-hinged-type-square-&-rectangle-access-door.pdf",
-   "t": "AD105 – Hinged Type, Square & Rectangle Access Door"
+   "t": "AD105 – Hinged Type, Square & Rectangle Access Door",
+   "size": {
+    "w": [
+     150,
+     600
+    ],
+    "h": [
+     150,
+     600
+    ]
+   }
   },
   {
    "c": "AD200",
@@ -258,7 +278,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/access-doors/round-access-doors/submittals/ad200-hingeless-type-round-access-door.pdf",
-   "t": "AD200 – Hingeless Type, Round Access Door"
+   "t": "AD200 – Hingeless Type, Round Access Door",
+   "size": {
+    "w": [
+     101,
+     600
+    ],
+    "h": [
+     101,
+     600
+    ]
+   }
   },
   {
    "c": "AD205",
@@ -321,7 +351,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/access-doors/round-access-doors/submittals/ad205-hinged-type-round-access-door.pdf",
-   "t": "AD205 – Hinged Type, Round Access Door"
+   "t": "AD205 – Hinged Type, Round Access Door",
+   "size": {
+    "w": [
+     101,
+     600
+    ],
+    "h": [
+     101,
+     600
+    ]
+   }
   },
   {
    "c": "RAPI",
@@ -365,7 +405,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/access-doors/fire-rated-access-doors/submittals/rapi-insulated-type-fire-rated-access-door.pdf",
-   "t": "RAPI – Insulated Type, Fire-rated Access Door"
+   "t": "RAPI – Insulated Type, Fire-rated Access Door",
+   "size": {
+    "w": [
+     150,
+     1000
+    ],
+    "h": [
+     150,
+     1000
+    ]
+   }
   },
   {
    "c": "RAPB",
@@ -409,7 +459,17 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/access-doors/fire-rated-access-doors/submittals/rapb-un-insulated-type-fire-rated-access-door.pdf",
-   "t": "RAPB – Un-Insulated Type, Fire-rated Access Door"
+   "t": "RAPB – Un-Insulated Type, Fire-rated Access Door",
+   "size": {
+    "w": [
+     150,
+     1000
+    ],
+    "h": [
+     150,
+     1000
+    ]
+   }
   },
   {
    "c": "RAPW",
@@ -453,11 +513,22 @@
     ]
    ],
    "doc": "https://cvshvac.com/wp-content/Products/access-doors/fire-rated-access-doors/submittals/rapw-welded-type-fire-rated-access-door.pdf",
-   "t": "RAPW – Welded Type, Fire-rated Access Door"
+   "t": "RAPW – Welded Type, Fire-rated Access Door",
+   "size": {
+    "w": [
+     150,
+     1000
+    ],
+    "h": [
+     150,
+     1000
+    ]
+   }
   }
  ],
  "src": [
-  "Access door descriptions and submittal titles"
+  "Access door descriptions and submittal titles",
+  "CVS datasheet PDFs (mined/facts.json): 7 items enriched with sizes and ratings"
  ],
  "gaps": [
   "Standard door sizes and fire-rated panel sizes / ratings"
