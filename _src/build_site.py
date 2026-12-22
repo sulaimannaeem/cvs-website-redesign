@@ -335,7 +335,13 @@ def build_data():
 
 # ------------------------------------------------------------------ pages
 PROJECT_NAMES = [x['v'] for x in blocks('projects') if x['t'] == 'h2' and x['v'] not in ('Partnering in Creating Landmarks', 'Iconic Projects')]
-PROJECT_IMG = {n: img_before('projects', n) for n in PROJECT_NAMES}
+def project_img(n):
+    u = img_before('projects', n)
+    enh = u.replace('/assets/img/', '/assets/img/projects-enh/')
+    return enh if (ROOT / enh.lstrip('/')).exists() else u
+
+
+PROJECT_IMG = {n: project_img(n) for n in PROJECT_NAMES}
 FACILITIES = [('United Arab Emirates', 'Sharjah', 'CVS in United Arab Emirates (UAE)'), ('Saudi Arabia', 'Dammam', 'CVS in Kingdom of Saudi Arabia (KSA)'),
               ('Qatar', 'Doha', 'CVS in State of Qatar'), ('Egypt', 'Al Minya', 'CVS in Arab Republic of Egypt')]
 
@@ -752,7 +758,7 @@ def projects():
     intro = paras_after('projects', 'Partnering in Creating Landmarks')
     body = f'''{page_hero('Projects', 'Partnering in creating landmarks', intro[0], [('/', 'Home'), (None, 'Projects')], '/assets/img/hero-projects.webp')}
 <section class="section"><div class="wrap"><div class="section-head"><div class="rv"><span class="eyebrow">Iconic projects</span><h2 class="h-lg">{len(PROJECT_NAMES)} landmarks, 1,000+ projects</h2></div></div>
-  <div class="proj-grid">{''.join(proj_card(n).replace('class="proj"', f'class="proj rv rv-d{i % 3}"').replace('<a ', '<div ').replace('</a>', '</div>').replace(' href="/projects/"', '') for i, n in enumerate(PROJECT_NAMES))}</div></div></section>
+  <div class="proj-grid">{''.join(proj_card(n, i).replace('class="proj"', f'class="proj rv rv-d{i % 3}"').replace('<a ', '<div ').replace('</a>', '</div>').replace(' href="/projects/"', '') for i, n in enumerate(PROJECT_NAMES))}</div></div></section>
 {cta()}'''
     layout('/projects/', 'Projects | Central Ventilation Systems', intro[0], body, '/projects/')
 
