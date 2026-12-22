@@ -350,7 +350,7 @@ def page(P, BY, e, cut, I, FAM_COLOR, layout):
 
     body = f'''<section class="lab" data-lab>
   <aside class="lab-side">
-    <div class="lab-head"><span class="eyebrow">Product Lab</span><h1>See what goes where.</h1>
+    <div class="lab-head"><span class="eyebrow">CVS Lab</span><h1>See what goes where.</h1>
       <p>Every CVS product, installed in one building. Tap a pin, switch on the fire scenario, or take the guided tour.</p></div>
     <label class="lab-search">{I("search")}<input type="search" placeholder="Search products" aria-label="Search products"></label>
     <div class="fam-chips">{chips}</div>
@@ -373,6 +373,6 @@ def page(P, BY, e, cut, I, FAM_COLOR, layout):
     <p class="lab-hint"><i></i>Drag to pan · scroll or pinch to zoom · tap a pin</p>
   </div>
 </section>'''
-    layout('/product-lab/', 'Product Lab – See what goes where | CVS',
+    layout('/product-lab/', 'CVS Lab – See what goes where | CVS',
            'An interactive building showing where every CVS HVAC, damper, fan, louver and passive fire protection product is installed, including a live fire-scenario demo.',
            body, active='/product-lab/', scripts=('main', 'lab'))

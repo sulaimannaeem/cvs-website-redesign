@@ -50,8 +50,8 @@ SERVICES = [
      '/products/', 'brochure datasheet data sheet submittal manual pdf download catalogue catalog IOM', 'كتيب كتالوج دليل تحميل مستندات'),
     ('Request a quote', 'Send an enquiry to your nearest CVS office for pricing, lead times and project support.',
      '/contact/', 'quote quotation price pricing enquiry inquiry RFQ sales', 'عرض سعر استفسار مبيعات'),
-    ('Product selection in the Product Lab', 'Explore a building floor by floor and see which CVS products protect and ventilate each zone.',
-     '/product-lab/', 'selection selector configurator 3D building explorer application', 'اختيار مختبر مبنى'),
+    ('Product selection in the CVS Lab', 'Explore a building floor by floor and see which CVS products protect and ventilate each zone.',
+     '/product-lab/', 'product lab selection selector configurator 3D building explorer application', 'اختيار مختبر مبنى مختبر المنتجات'),
 ]
 
 SPEC_STANDARDS = [
@@ -163,7 +163,7 @@ def entries(g):
     pages = [
         ('Home', '/', 'Certified air distribution, air control, and passive fire protection solutions. Family-owned, with over 25 years of industry experience.', 'CVS Central Ventilation Systems', '/assets/img/hero-airflow-1280.webp'),
         ('Products', '/products/', 'Certified air distribution, air control and passive fire protection products: fire-rated ductwork, UL classified life safety dampers, NOVENCO fans, louvers, sound attenuators, VAV boxes and access doors.', 'catalogue range', ''),
-        ('Product Lab', '/product-lab/', 'Explore a building floor by floor and see which CVS products protect and ventilate each zone.', '3D interactive building explorer', ''),
+        ('CVS Lab', '/product-lab/', 'Explore a building floor by floor and see which CVS products protect and ventilate each zone.', 'product lab 3D interactive building explorer', ''),
         ('About', '/about/', g['paras_after']('about-us', 'Who we are & What we Do')[0], 'company vision mission history', '/assets/img/hero-about-2.webp'),
         ('Projects', '/projects/', g['paras_after']('projects', 'Partnering in Creating Landmarks')[0], 'references landmarks portfolio', '/assets/img/hero-projects.webp'),
         ('Certifications', '/certifications/', g['paras_after']('certifications', 'Certifications and Quality Assurance')[0], 'quality assurance approvals', '/assets/img/hero-certifications-2.webp'),

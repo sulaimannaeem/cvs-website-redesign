@@ -194,7 +194,7 @@ def page(P, BY, e, cut, I, FAM_COLOR, layout, ROOT, VER):
   <div class="l3-stage">
     <canvas class="l3-canvas" role="img" aria-label="3D cutaway of a high-rise tower showing where CVS products are installed"></canvas>
     <div class="l3-pins" aria-hidden="true"></div>
-    <div class="l3-intro"><span class="eyebrow">Product Lab · 3D</span><h1>Inside a high-rise tower</h1>
+    <div class="l3-intro"><span class="eyebrow">CVS Lab · 3D</span><h1>Inside a high-rise tower</h1>
       <p>Every CVS product, installed where it works. Select a product to inspect it, follow the airflow, or run the fire scenario.</p></div>
     <nav class="l3-scenes" aria-label="Scenes">{scenes}</nav>
     <div class="l3-legend" aria-hidden="true">{legend}</div>
@@ -211,7 +211,7 @@ def page(P, BY, e, cut, I, FAM_COLOR, layout, ROOT, VER):
       <div class="l3-fire-bar"><i></i></div>
     </div>
     <div class="l3-load" role="status"><span></span>{e(STRINGS["loading"])}</div>
-    <div class="l3-nogl" hidden><span class="eyebrow">Product Lab</span><h2>3D view unavailable</h2><p>Your browser or device does not support WebGL, which the interactive 3D tower needs. You can still browse every product and its documents.</p><a class="btn btn-primary" href="/products/">Browse all products {I("arrow")}</a></div>
+    <div class="l3-nogl" hidden><span class="eyebrow">CVS Lab</span><h2>3D view unavailable</h2><p>Your browser or device does not support WebGL, which the interactive 3D tower needs. You can still browse every product and its documents.</p><a class="btn btn-primary" href="/products/">Browse all products {I("arrow")}</a></div>
     <p class="l3-hint">Drag to orbit · scroll to zoom · right-drag to pan</p>
   </div>
   <aside class="l3-list" aria-label="Products in this scene">
@@ -232,6 +232,6 @@ def page(P, BY, e, cut, I, FAM_COLOR, layout, ROOT, VER):
 </section>
 <script type="importmap">{imap}</script>
 <script type="module" src="{mods['/assets/js/lab3d/main.js']}"></script>'''
-    layout('/product-lab/', 'Product Lab – Inside a high-rise tower in 3D | CVS',
+    layout('/product-lab/', 'CVS Lab – Inside a high-rise tower in 3D | CVS',
            'An interactive 3D high-rise tower showing where every CVS HVAC, fire and smoke damper, fan, louver, attenuator and passive fire protection product is installed, with live airflow and a fire-scenario demo.',
            body, active='/product-lab/', scripts=('main',))

@@ -70,7 +70,7 @@ def I(name, cls=''):
 
 
 # ------------------------------------------------------------------ layout
-NAV = [('/product-lab/', 'Product Lab'), ('/about/', 'About'), ('/projects/', 'Projects'), ('/certifications/', 'Certifications'), ('/infrastructure/', 'Infrastructure'), ('/media/', 'Media')]
+NAV = [('/product-lab/', 'CVS Lab'), ('/about/', 'About'), ('/projects/', 'Projects'), ('/certifications/', 'Certifications'), ('/infrastructure/', 'Infrastructure'), ('/media/', 'Media')]
 
 
 def mega():
@@ -247,7 +247,7 @@ def explorer_block(dark=True):
     return f'''<div class="explorer">
   <div class="bld-wrap rv"><span class="bld-hint"><i></i>Tap a hotspot</span>{building_svg()}</div>
   <aside class="zone-panel rv rv-d1" aria-live="polite"><div class="zone-tabs"></div><h3>Roof &amp; Plant Room</h3><p></p><div class="zone-list"></div>
-  <a class="link-arrow" href="/product-lab/" style="margin-top:auto;padding-top:22px">Open the full Product Lab {I("arrow")}</a></aside>
+  <a class="link-arrow" href="/product-lab/" style="margin-top:auto;padding-top:22px">Open the full CVS Lab {I("arrow")}</a></aside>
 </div>'''
 
 

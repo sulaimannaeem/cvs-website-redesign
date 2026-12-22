@@ -60,7 +60,7 @@ CVS, CVS-SAFE4, SAFE4, NOVENCO, ZerAx, Unifrax, FyreWrap, all model codes (e.g. 
 | AHU | وحدة مناولة الهواء (AHU) |
 | data centre | مركز البيانات |
 | car park | موقف السيارات |
-| Product Lab | مختبر المنتجات |
+| CVS Lab (formerly Product Lab) | مختبر CVS |
 | Quick view | عرض سريع |
 | Request a quote | اطلب عرض سعر |
 | Contact us | تواصل معنا |
