@@ -106,6 +106,32 @@ def header(active):
 <nav class="mobile-nav" aria-label="Menu">{mlinks}<a class="lang-switch" href="__ALT__" hreflang="ar" lang="ar">عربي</a><a class="btn btn-primary" href="/contact/">Get in touch {I("arrow")}</a></nav><div class="menu-scrim"></div>'''
 
 
+BRANDS = [
+    ('safe4', 'SAFE4', 'Non-coated fire-resisting ductwork & life safety dampers'),
+    ('novenco', 'NOVENCO Building & Industry', 'Smoke exhaust, car park & tunnel ventilation'),
+    ('cvs', 'CVS', 'Control dampers, louvers, sound attenuators & VAV boxes'),
+    ('flamebar', 'FLAMEBAR', 'Coated fire-resisting ductwork'),
+    ('novovent', 'NOVOVENT', 'General ventilation'),
+    ('unifrax', 'UNIFRAX', 'Fire-rated insulation'),
+    ('mayair', 'MAYAIR', 'ESPs & UL listed air filters'),
+]
+
+
+def brand_logo(slug, name, cls='blogo'):
+    return (f'<span class="{cls}"><img class="m" src="/assets/img/brands/{slug}.webp" alt="{e(name)}" loading="lazy">'
+            f'<img class="c" src="/assets/img/brands/{slug}-c.webp" alt="" loading="lazy"></span>')
+
+
+def brand_slider():
+    items = ''.join(f'<li class="bs-item"{" aria-hidden=true" if dup else ""}>{brand_logo(s, n)}<small>{e(t)}</small></li>'
+                    for dup in (False, True) for s, n, t in BRANDS)
+    return f'<section class="brand-strip" aria-label="Our brands"><div class="bs-track"><ul>{items}</ul></div></section>'
+
+
+def year_badge(cls=''):
+    return f'<div class="yr20 {cls}" role="img" aria-label="Celebrating 20 years"><span class="yr-c" aria-hidden="true">Celebrating</span><b aria-hidden="true">20</b><span class="yr-y" aria-hidden="true">years</span></div>'
+
+
 def footer():
     top = [x for x in P if not x['parent']]
     pl = ''.join(f'<li><a href="/products/{p["slug"]}/">{e(p["name"])}</a></li>' for p in top[:8])
@@ -121,6 +147,7 @@ def footer():
     <div><h4>Company</h4><ul>{''.join(f'<li><a href="{u}">{t}</a></li>' for u, t in NAV)}<li><a href="/careers/">Careers</a></li><li><a href="/contact/">Contact</a></li></ul>
       <h4 style="margin-top:28px">Our presence</h4><p style="margin:0">Manufacturing: U.A.E · K.S.A · Qatar · Egypt<br>Distributors: Kuwait · Oman · Bahrain · Canada</p></div>
   </div>
+  <div class="foot-brands"><h4>Our brands</h4><div class="fb-row">{''.join(brand_logo(s, n) for s, n, _ in BRANDS)}</div></div>
   <div class="foot-bottom"><span>© <span data-year>2026</span> – Central Ventilation Systems. All rights reserved.</span><span>UL · AMCA · BS · EN · NFPA · IBC · ASFP · SMACNA · DW144</span></div>
 </div></footer>'''
 
@@ -179,14 +206,14 @@ def layout(path, title, desc, body, active='', scripts=('main',), preload=None):
     out.write_text(full)
 
 
-def page_hero(eyebrow, title, lead='', crumbs=None, bg=None):
+def page_hero(eyebrow, title, lead='', crumbs=None, bg=None, aside=''):
     cr = ''
     if crumbs:
         cr = '<div class="crumbs">' + '<span>/</span>'.join(f'<a href="{u}">{e(t)}</a>' if u else f'<span style="opacity:1">{e(t)}</span>' for u, t in crumbs) + '</div>'
     bgh = f'<div class="bg-img"><img src="{bg}" alt="" fetchpriority="high"></div>' if bg else '<div class="bg-img grid-bg fade" style="opacity:.6"></div>'
     return f'''<section class="page-hero">{bgh}<div class="wrap" style="position:relative;z-index:1">
   {cr}<div style="margin-top:{'34px' if cr else '0'}"><span class="eyebrow">{e(eyebrow)}</span></div>
-  <h1 class="h-xl rv">{title}</h1>{f'<p class="lead rv rv-d1">{e(lead)}</p>' if lead else ''}</div></section>'''
+  <h1 class="h-xl rv">{title}</h1>{f'<p class="lead rv rv-d1">{e(lead)}</p>' if lead else ''}{aside}</div></section>'''
 
 
 def cta(title='Have a project in mind?', text='To learn more about our products and solutions or to discuss your project requirements, please contact your nearest branch. Our team is ready to provide expert guidance and tailored solutions.'):
@@ -315,8 +342,62 @@ CHAPTERS = [
 ]
 
 
+HIGHLIGHTS = [
+    ('safe4', 'Non-coated fire-resisting ductwork', 'safe4-ductwork', 'non-coated-fire-rated-ductwork', ('Certifire', 'UL'),
+     ['Tested to BS 476 Part 24 and EN 1366-1, -8', 'Up to 4 hours stability & integrity, 3 hours insulation', 'Approved for ventilation, smoke, pressurisation and kitchen extract']),
+    ('flamebar', 'Coated fire-resisting ductwork', 'flamebar-ductwork', None, ('BRE', 'UL'),
+     ['Tested to BS 476 Part 24 and EN 1366-1, -8, -9', 'Up to 4 hours stability, integrity and insulation', 'Water-based ablative coating, classified to EN 13501']),
+    ('cvs', 'HVAC ducts', 'hvac-ducts', 'hvac-ductwork', ('SMACNA', 'DW144'),
+     ['SMACNA and DW144 pressure and leakage classes', 'Rectangular and circular / spiral ducts', 'Galvanised, mild, stainless and anti-microbial coated steel']),
+    ('safe4', 'UL classified life safety dampers', 'life-safety-dampers', 'life-safety-dampers', ('UL',),
+     ['Certified to UL 555, UL 555S and UL 555C', 'Combination fire & smoke dampers, 1.5 and 3 hours', 'Dynamic ratings up to 4000 fpm at 6 in. w.g.']),
+    ('safe4', 'Sound attenuators', 'sound-attenuators', 'sound-attenuators', ('Certifire', 'Intertek'),
+     ['Fire resistance tested to BS 476 Part 24', 'Performance tested to ASTM E477', 'Rectangular, round and crosstalk attenuators']),
+    ('cvs', 'Commercial control dampers', 'control-dampers', 'commercial-control-dampers', ('AMCA',),
+     ['AMCA certified performance', 'Volume control, non-return and pressure relief dampers', 'Extruded aluminium, galvanised or stainless steel']),
+    ('cvs', 'Louvers', 'louvers', 'louvers', ('AMCA',),
+     ['AMCA certified performance', 'Sand trap, acoustic, adjustable and wind-driven rain louvers', 'Extruded aluminium, galvanised or stainless steel']),
+    ('cvs', 'VAV boxes', 'vav-boxes', 'vav-boxes', ('AHRI',),
+     ['Pressure independent and bypass types', 'Multiple controller brands for seamless BMS integration', 'AHRI certification in progress']),
+    ('unifrax', 'Fire-rated duct insulation', 'unifrax-insulation', 'kitchen-exhaust-grease-duct-insulation', ('UL', 'Intertek'),
+     ['Insulfrax S Blanket and FyreWrap Elite 1.5', 'Tested to ASTM E2336, ISO 6944 and BS 476', 'Stable at high temperatures, up to 1200 °C']),
+    ('novenco', 'Smoke exhaust & ventilation fans', 'novenco-fans', 'fans', ('AMCA', 'MPA'),
+     ['Up to 92% efficiency with ZerAx®', 'Smoke clearance fans certified for 2 hours at 400 °C', 'Building, car park and tunnel ventilation']),
+    ('novovent', 'General ventilation fans', 'novovent-fans', None, ('Applus+',),
+     ['Tested to EN 12101-3:2015', 'Smoke clearance at 200, 300 and 400 °C for 2 hours', 'Sickle and serrated blades for air and acoustic performance']),
+    ('mayair', 'Electrostatic precipitators & air filters', 'mayair-esp', None, ('UL Listed',),
+     ['UL listed electrostatic precipitators (ESPs)', 'A wide range of air filters']),
+]
+
+
+def highlights():
+    bname = {s: n for s, n, _ in BRANDS}
+    cards = ''
+    for i, (b, name, im, slug, certs, pts) in enumerate(HIGHLIGHTS):
+        href = f'/products/{slug}/' if slug else '/contact/'
+        cards += (f'<a class="hl" href="{href}"><span class="hl-top"><span class="hl-n mono">{i + 1:02d}</span>{brand_logo(b, bname[b], "blogo hl-brand")}</span>'
+                  f'<span class="hl-im"><img src="/assets/img/hl/{im}.webp" alt="" loading="lazy"></span>'
+                  f'<span class="hl-bd"><h3>{e(name)}</h3><ul>{"".join(f"<li>{e(t)}</li>" for t in pts)}</ul>'
+                  f'<span class="hl-certs">{"".join(f"<span>{e(c)}</span>" for c in certs)}</span>'
+                  f'<span class="hl-go">{"View product" if slug else "Enquire"} {I("arrow")}</span></span></a>')
+    return f'''<section class="section-sm rule hl-sec"><div class="wrap">
+  <div class="section-head"><div class="rv"><span class="eyebrow">Highlighted products</span><h2 class="h-md" style="margin-top:14px">12 certified solutions, 7 trusted brands</h2></div>
+    <div class="rail-ctrl"><button aria-label="Previous">{I("left")}</button><button aria-label="Next">{I("arrow")}</button></div></div>
+</div>
+  <div class="rail hl-rail">{cards}</div>
+</section>'''
+
+
+ABOUT_P = [
+    'Central Ventilation Systems (CVS) designs, tests, manufactures, and supplies certified air distribution, air control, and passive fire protection solutions, complying with international standards such as UL, AMCA, BS, EN, NFPA, IBC, ASFP, SMACNA, and DW144.',
+    'We are a family-owned group, that has been understanding the HVAC industry for 20 years; through the experience of providing certified HVAC solutions to over 1000 projects of varied sizes and complexities, primarily for the commercial, residential, healthcare, educational facilities, data centers and different industrial segments.',
+    'The existing range of CVS products includes the BS & EN Certified Fire-Rated Ductwork System, UL Classified Life Safety Dampers, AMCA Certified Louvers, Volume Control Dampers, and Sound Attenuators.',
+    'Our Research and Development team continually strives to improve our existing products as well as introduce new products to serve our customers efficiently. Maintaining quality at every stage, we work with a spirit of teamwork in achieving the various performance objectives of the consultants and building contractors. We inspect and certify our projects, and offer the assurance of all requisite approvals to be in place.',
+]
+
+
 def home():
-    who = paras_after('home', 'WHO WE ARE')
+    who = ABOUT_P[:1]
     chapters = ''
     for i, c in enumerate(CHAPTERS):
         p = BY[c['slug']]
@@ -351,7 +432,6 @@ def home():
     home_news = [n for n in news if n['title'] in ("CIBSE2024 Awards - Manufacturer of the Year – Building Performance and Innovation!", 'Successful Seminar on Kitchen Exhaust Grease Ducts!', 'Highly Commended MEP Awards for the Supplier of the Year Category!')]
     home_news[0] = dict(home_news[0], title='NOVENCO Building & Industry Manufacturing of the Year-Building Performance and Innovation Winner')
     fac = ''.join(f'<div class="fac rv rv-d{i % 3}"><div class="im"><img src="{img_before("infrastructure", h)}" alt="CVS facility in {c}" loading="lazy" width="440" height="330"></div><div class="bd"><small>Manufacturing · {city}</small><h3>{c}</h3><span class="coord">{COORDS[c]}</span></div></div>' for i, (c, city, h) in enumerate(FACILITIES))
-    standards = ''.join(f'<span>{s}</span>' for s in (['UL', 'AMCA', 'BS', 'EN', 'NFPA', 'IBC', 'ASFP', 'SMACNA', 'DW144'] * 4))
     dist = ''.join(f'<span class="d">{c}</span>' for c in ['Kuwait', 'Oman', 'Bahrain', 'Canada'])
     body = f'''
 <section class="hero">
@@ -367,15 +447,16 @@ def home():
   </div>
   <a class="scroll-cue" href="#who" aria-label="Scroll down"></a>
 </section>
-<div class="marquee" aria-label="Standards we comply with"><div class="marquee-track">{standards}</div></div>
+{brand_slider()}
 
 <section class="section" id="who"><div class="wrap">
   <div class="split top">
-    <div class="rv"><span class="eyebrow">Who we are</span><h2 class="h-lg" style="margin-top:24px">Design. Test. Manufacture. Supply.</h2>
-      <a class="link-arrow" href="/about/" style="margin-top:40px">About CVS {I("arrow")}</a></div>
-    <div class="prose rv rv-d1">{''.join(f'<p>{e(t)}</p>' for t in who)}</div>
+    <div class="rv"><span class="eyebrow">Who we are</span><h2 class="h-lg" style="margin-top:24px">Design. Test. Manufacture. Supply.</h2></div>
+    <div class="rv rv-d1 who-intro">{''.join(f'<p class="lead">{e(t)}</p>' for t in who)}
+      <div class="who-foot">{year_badge('sm')}<a class="link-arrow" href="/about/">About CVS {I("arrow")}</a></div></div>
   </div>
 </div></section>
+{highlights()}
 
 {chapters}
 
@@ -504,10 +585,14 @@ def product_page(p):
 
 
 def about():
-    who = paras_after('about-us', 'Who we are & What we Do')
-    vmc = [(t, paras_after('about-us', t)[0]) for t in ('Vision', 'Mission', 'Core Attributes')]
-    adv = paras_after('about-us', '3 Key advantages that make a real impact')
-    body = f'''{page_hero('About us', 'Who we are &amp; what we do', 'Certified air distribution, air control, and passive fire protection solutions for the HVAC industry.', [('/', 'Home'), (None, 'About')], '/assets/img/hero-about-2.webp')}
+    who = ABOUT_P
+    vmc = [('Vision', '<p>To be recognized as a leading player within the HVAC industry having formidable presence across product categories.</p>'),
+           ('Mission', '<p>Striving for superior quality and performance while manufacturing sustainable products. Associate with leading projects that are shaping the infrastructure landscape.</p>'),
+           ('Core Attributes', '<ul class="attr-list">' + ''.join(f'<li>{t}</li>' for t in ('Striving for excellence', 'Achieving technical superiority', 'Commitment to customer satisfaction', 'Conscious of environment and costs', 'Investing in innovative methodologies')) + '</ul>')]
+    adv = [('Fire-safety products tested, approved and certified', 'by renowned labs and local civil defence authority'),
+           ('High quality in-house manufacturing', 'ensuring consistency and timeliness with process automation'),
+           ('Saving time and hassle', 'through understanding of region’s building standards, local regulations and numerous specifications')]
+    body = f'''{page_hero('About us', 'Who we are &amp; what we do', 'Certified air distribution, air control, and passive fire protection solutions for the HVAC industry.', [('/', 'Home'), (None, 'About')], '/assets/img/hero-about-2.webp', year_badge('hero-badge rv rv-d2'))}
 <section class="section"><div class="wrap split top">
   <div class="prose rv">{''.join(f'<p>{e(t)}</p>' for t in who)}</div>
   <div class="img-frame rv rv-d1"><img src="/assets/img/about-team.webp" alt="CVS team in the warehouse" loading="lazy" width="1152" height="864"></div>
@@ -519,10 +604,12 @@ def about():
     <div class="stat"><b><span data-count="8">8</span></b><span>Countries — manufacturing &amp; distribution</span></div>
   </div>
 </div></section>
-<section class="section-sm rule"><div class="wrap"><div class="cards-3">{''.join(f'<div class="vcard rv rv-d{i}"><span class="n">0{i + 1}</span><h3>{t}</h3><p>{e(d)}</p></div>' for i, (t, d) in enumerate(vmc))}</div></div></section>
+<section class="section-sm rule"><div class="wrap">
+  <div class="section-head"><div class="rv"><span class="eyebrow">Our purpose</span><h2 class="h-lg" style="max-width:20ch">High quality delivered with honesty and integrity</h2></div></div>
+  <div class="cards-3">{''.join(f'<div class="vcard rv rv-d{i}"><span class="n">0{i + 1}</span><h3>{t}</h3>{d}</div>' for i, (t, d) in enumerate(vmc))}</div></div></section>
 <section class="section dark grid-bg"><div class="wrap">
   <div class="section-head"><div class="rv"><span class="eyebrow">Why CVS</span><h2 class="h-lg">3 key advantages that make a real impact</h2></div></div>
-  <div class="cards-3">{''.join(f'<div class="vcard rv rv-d{i}"><span class="n">0{i + 1}</span><p style="font-size:19px;color:#fff;line-height:1.45">{e(t)}</p></div>' for i, t in enumerate(adv))}</div>
+  <div class="cards-3">{''.join(f'<div class="vcard rv rv-d{i}"><span class="n">0{i + 1}</span><p class="adv"><b>{e(b)}</b> {e(t)}</p></div>' for i, (b, t) in enumerate(adv))}</div>
 </div></section>
 {cta()}'''
     layout('/about/', 'About Us | Central Ventilation Systems', who[0], body, '/about/')
