@@ -316,7 +316,13 @@ section{position:relative}
 
 /* ---------- CTA ---------- */
 .cta{position:relative;padding:clamp(60px,8vw,120px) 0;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end;border-top:1px solid var(--line)}
-.cta h2{font-size:clamp(38px,5.4vw,88px)}
+.cta h2{font-size:clamp(36px,4.6vw,76px);line-height:1.02}
+.cta h2 .cta-sub{display:block;color:var(--faint)}
+.cta-sec{position:relative;isolation:isolate;overflow:hidden}
+.cta-sec .cta{border-top:0}
+.cta-sec::before,.cta-sec::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+.cta-sec::before{background-image:linear-gradient(rgba(240,240,250,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(240,240,250,.055) 1px,transparent 1px);background-size:48px 48px;background-position:center top;-webkit-mask-image:radial-gradient(60% 85% at 50% 0%,#000 10%,transparent 78%);mask-image:radial-gradient(60% 85% at 50% 0%,#000 10%,transparent 78%)}
+.cta-sec::after{background:linear-gradient(90deg,transparent 8%,rgba(240,240,250,.3) 50%,transparent 92%) top/100% 1px no-repeat,radial-gradient(55% 70% at 50% 0%,rgba(240,240,250,.075),transparent 72%)}
 .cta .actions{display:flex;gap:14px;justify-content:flex-end;flex-wrap:wrap}
 
 /* ---------- footer ---------- */
@@ -688,8 +694,6 @@ body[data-px-view=selector] .px-tools{position:relative;top:auto}
 /* sections get a soft aurora so the black isn't flat */
 #who{background:radial-gradient(50% 60% at 100% 0%,rgba(61,123,255,.12),transparent 70%),radial-gradient(40% 50% at 0% 100%,rgba(255,106,31,.08),transparent 70%)}
 #explore{background:radial-gradient(60% 50% at 20% 50%,rgba(31,200,255,.08),transparent 70%)}
-.cta{background:radial-gradient(60% 120% at 85% 100%,rgba(255,106,31,.22),transparent 60%),radial-gradient(50% 100% at 10% 0%,rgba(61,123,255,.16),transparent 60%)}
-
 /* chapters: product floats in its family colour */
 .chapter{background:radial-gradient(45% 60% at var(--gx,75%) 55%,color-mix(in srgb,var(--c) 24%,transparent),transparent 72%)}
 .chapter.flip{--gx:25%}
