@@ -539,7 +539,7 @@ def home():
 
 
 def products_index():
-    body = f'''{page_hero('Products', 'Find the right solution', f'Browse {len(P)} certified products across {len(set(p["family"] for p in P))} families — search by name or model code, filter by application, and open any product for documents and downloads.', [('/', 'Home'), (None, 'Products')])}
+    body = f'''{page_hero('Products', 'Find the right solution', f'Browse {len(P)} certified products across {len(set(p["family"] for p in P))} families — search by name or model code, filter by application, and open any product for documents and downloads.', [('/', 'Home'), (None, 'Products')], '/assets/img/hero-products.svg')}
 <div class="px-tools"><div class="wrap">
   <div class="px-row"><label class="search"><span class="sr-only">Search products</span>{I("search")}<input id="px-q" type="search" placeholder="Search products or model codes…" autocomplete="off"><kbd>/</kbd></label>
     <div class="seg" id="px-fam"></div></div>
@@ -846,7 +846,7 @@ def contact():
     tail = paras_after('contacts', 'Delivering Highly Accredited and Certified Products & Solutions')
     offices = [('sales@cvshvac.com', 'UAE – Sales (Head office)'), ('ksa@cvshvac.com', 'Saudi Arabia'), ('qatar@cvshvac.com', 'Qatar'), ('egypt@cvshvac.com', 'Egypt'), ('alamana@alamana-oman.com', 'Oman (Al Amana)'), ('ipsalesteam@dasco.com.kw', 'Kuwait (DASCO)')]
     prod_opts = ''.join(f'<option>{e(p["name"])}</option>' for p in P)
-    body = f'''{page_hero('Contact us', CONTACT_T, tail[-1], [('/', 'Home'), (None, 'Contact')])}
+    body = f'''{page_hero('Contact us', CONTACT_T, tail[-1], [('/', 'Home'), (None, 'Contact')], '/assets/img/hero-contact.webp')}
 <section class="section"><div class="wrap"><div class="section-head"><div class="rv"><span class="eyebrow">Our locations</span><h2 class="h-lg">Find your nearest branch</h2></div></div>
   <div class="cards-3">{cards}</div></div></section>
 <section class="section rule"><div class="wrap split top">

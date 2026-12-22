@@ -32,6 +32,8 @@ PRODUCT_LISTS = ('desc', 'bullets')
 OVERRIDES = {
     '<span class="line"><span>Understanding</span></span><span class="line"><span>the HVAC</span></span><span class="line"><span>Industry</span></span>':
     '<span class="line"><span>نفهم</span></span><span class="line"><span>صناعة التكييف</span></span><span class="line"><span>والتهوية</span></span>',
+    '/assets/img/hero-products.svg"': '/assets/img/hero-products-rtl.svg"',
+    '/assets/img/hero-contact.webp"': '/assets/img/hero-contact-rtl.webp"',
 }
 SPLIT = re.compile(r'(<!--.*?-->|<[^>]+>)', re.S)
 ATTR = re.compile(r'\b(alt|title|placeholder|aria-label)="([^"]*)"')
