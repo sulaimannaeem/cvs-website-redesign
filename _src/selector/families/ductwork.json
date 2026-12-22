@@ -1,0 +1,580 @@
+{
+ "id": "ductwork",
+ "name": "Ductwork",
+ "line": "HVAC rectangular, spiral and seamed ductwork plus SAFE4 fire-resisting ductwork",
+ "img": "/assets/img/cut/HVAC-Ductwork-1.webp",
+ "slugs": [
+  "rectangular-ductwork",
+  "spiral-round-seamed-ductwork",
+  "non-coated-fire-rated-ductwork"
+ ],
+ "steps": [
+  {
+   "k": "use",
+   "label": "Application",
+   "kind": "opt",
+   "opts": [
+    "HVAC ventilation",
+    "Smoke extract",
+    "Kitchen extract",
+    "Pressurisation"
+   ]
+  },
+  {
+   "k": "fire",
+   "label": "Fire performance",
+   "kind": "opt",
+   "opts": [
+    "Not fire rated",
+    "4 h stability & integrity",
+    "Up to 3 h insulation"
+   ],
+   "hint": "SAFE4 is tested to BS 476-24 (ISO 834) and EN 1366-1, -8 and -9."
+  },
+  {
+   "k": "shape",
+   "label": "Duct shape",
+   "kind": "opt",
+   "opts": [
+    "Rectangular",
+    "Round",
+    "Oval"
+   ]
+  },
+  {
+   "k": "cons",
+   "label": "Construction",
+   "kind": "opt",
+   "opts": [
+    "Lock-formed",
+    "Spiral wound",
+    "Seamed",
+    "Fully welded"
+   ]
+  },
+  {
+   "k": "mat",
+   "label": "Material",
+   "kind": "opt",
+   "opts": [
+    "Galvanised steel",
+    "Stainless steel",
+    "Aluminium",
+    "Carbon steel"
+   ]
+  },
+  {
+   "k": "size",
+   "label": "Duct diameter",
+   "kind": "size",
+   "unit": "mm"
+  },
+  {
+   "k": "dtype",
+   "label": "Fire-resisting duct type",
+   "kind": "opt",
+   "opts": [
+    "Type A",
+    "Type B"
+   ],
+   "adv": true
+  },
+  {
+   "k": "std",
+   "label": "Standard",
+   "kind": "opt",
+   "opts": [
+    "DW144",
+    "SMACNA",
+    "ASHRAE",
+    "BS 476-24",
+    "EN 1366-1"
+   ],
+   "adv": true
+  }
+ ],
+ "items": [
+  {
+   "c": "Rectangular ductwork",
+   "s": "rectangular-ductwork",
+   "g": [
+    [
+     [
+      "use"
+     ],
+     [
+      [
+       "HVAC ventilation"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Lock-formed"
+      ],
+      [
+       "Fully welded"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel"
+      ],
+      [
+       "Aluminium"
+      ],
+      [
+       "Carbon steel"
+      ]
+     ]
+    ],
+    [
+     [
+      "fire"
+     ],
+     [
+      [
+       "Not fire rated"
+      ]
+     ]
+    ],
+    [
+     [
+      "std"
+     ],
+     [
+      [
+       "DW144"
+      ],
+      [
+       "SMACNA"
+      ],
+      [
+       "ASHRAE"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Size",
+     "Tailor-made, no size limitation"
+    ],
+    [
+     "Panels",
+     "Ducts over 3 m in multiple panels"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/hvac-ductwork/rectangular/data-sheets/hvac-ductwork-rectangular.pdf",
+   "t": "HVAC Ductwork - Rectangular"
+  },
+  {
+   "c": "Spiral round ductwork",
+   "s": "spiral-round-seamed-ductwork",
+   "g": [
+    [
+     [
+      "use"
+     ],
+     [
+      [
+       "HVAC ventilation"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Spiral wound"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel"
+      ],
+      [
+       "Aluminium"
+      ]
+     ]
+    ],
+    [
+     [
+      "fire"
+     ],
+     [
+      [
+       "Not fire rated"
+      ]
+     ]
+    ],
+    [
+     [
+      "std"
+     ],
+     [
+      [
+       "DW144"
+      ],
+      [
+       "SMACNA"
+      ],
+      [
+       "ASHRAE"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "d": [
+     125,
+     3000
+    ]
+   },
+   "sp": [
+    [
+     "Length",
+     "Up to 6000 mm"
+    ],
+    [
+     "Gauge",
+     "Up to 12g Al · 14g GI · 16g SS"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/hvac-ductwork/spiral-&-round-seamed-ductwork/data-sheets/hvac-ductwork-round.pdf",
+   "t": "HVAC Ductwork - Round"
+  },
+  {
+   "c": "Round seamed ductwork",
+   "s": "spiral-round-seamed-ductwork",
+   "g": [
+    [
+     [
+      "use"
+     ],
+     [
+      [
+       "HVAC ventilation"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Seamed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel"
+      ],
+      [
+       "Aluminium"
+      ]
+     ]
+    ],
+    [
+     [
+      "fire"
+     ],
+     [
+      [
+       "Not fire rated"
+      ]
+     ]
+    ],
+    [
+     [
+      "std"
+     ],
+     [
+      [
+       "DW144"
+      ],
+      [
+       "SMACNA"
+      ],
+      [
+       "ASHRAE"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Length",
+     "1220 mm standard"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/hvac-ductwork/spiral-&-round-seamed-ductwork/data-sheets/hvac-ductwork-round.pdf",
+   "t": "HVAC Ductwork - Round"
+  },
+  {
+   "c": "SAFE4 fire-resisting ductwork",
+   "s": "non-coated-fire-rated-ductwork",
+   "g": [
+    [
+     [
+      "use"
+     ],
+     [
+      [
+       "Smoke extract"
+      ],
+      [
+       "Kitchen extract"
+      ],
+      [
+       "Pressurisation"
+      ],
+      [
+       "HVAC ventilation"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ],
+      [
+       "Round"
+      ],
+      [
+       "Oval"
+      ]
+     ]
+    ],
+    [
+     [
+      "fire"
+     ],
+     [
+      [
+       "4 h stability & integrity"
+      ]
+     ]
+    ],
+    [
+     [
+      "std"
+     ],
+     [
+      [
+       "DW144"
+      ],
+      [
+       "SMACNA"
+      ],
+      [
+       "BS 476-24"
+      ],
+      [
+       "EN 1366-1"
+      ]
+     ]
+    ],
+    [
+     [
+      "dtype"
+     ],
+     [
+      [
+       "Type A"
+      ],
+      [
+       "Type B"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Rectangular",
+     "Up to 8 m × 6 m"
+    ],
+    [
+     "Round",
+     "Up to 1500 mm dia."
+    ],
+    [
+     "Orientation",
+     "Horizontal and vertical"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/non-coated-fire-rated-ductwork/data-sheets/safe4-non-coated-fire-resisting-ductwork.pdf",
+   "t": "SAFE4 - Non-Coated Fire-Resisting Ductwork"
+  },
+  {
+   "c": "SAFE4i insulated ductwork",
+   "s": "non-coated-fire-rated-ductwork",
+   "g": [
+    [
+     [
+      "use"
+     ],
+     [
+      [
+       "Smoke extract"
+      ],
+      [
+       "Kitchen extract"
+      ],
+      [
+       "Pressurisation"
+      ],
+      [
+       "HVAC ventilation"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ],
+      [
+       "Round"
+      ],
+      [
+       "Oval"
+      ]
+     ]
+    ],
+    [
+     [
+      "fire"
+     ],
+     [
+      [
+       "4 h stability & integrity"
+      ],
+      [
+       "Up to 3 h insulation"
+      ]
+     ]
+    ],
+    [
+     [
+      "std"
+     ],
+     [
+      [
+       "DW144"
+      ],
+      [
+       "SMACNA"
+      ],
+      [
+       "BS 476-24"
+      ],
+      [
+       "EN 1366-1"
+      ]
+     ]
+    ],
+    [
+     [
+      "dtype"
+     ],
+     [
+      [
+       "Type A"
+      ],
+      [
+       "Type B"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Insulation",
+     "Up to 3 h at up to 1100 °C"
+    ],
+    [
+     "Escape routes",
+     "BS 9999 protected lobbies"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/non-coated-fire-rated-ductwork/data-sheets/safe4-non-coated-fire-resisting-ductwork.pdf",
+   "t": "SAFE4 - Non-Coated Fire-Resisting Ductwork"
+  }
+ ],
+ "src": [
+  "Rectangular, round and SAFE4 product descriptions and system advantages"
+ ],
+ "gaps": [
+  "DW144/SMACNA pressure and leakage classes per duct construction",
+  "Gauge tables by duct size"
+ ]
+}

@@ -547,13 +547,14 @@ def products_index():
 </div></div>
 <section style="padding:0 0 100px"><div class="wrap">
   <div class="px-meta"><span id="px-count"></span>
-    <div class="view-toggle"><button class="on" data-view="grid">{I("grid")}Grid</button><button data-view="building">{I("building")}By building</button></div></div>
-  <div id="view-grid"><div class="px-grid" id="px-grid" aria-live="polite"></div></div>
+    <div class="view-toggle"><button class="on" data-view="selector">{I("check")}Guided selector</button><button data-view="grid">{I("grid")}All products</button><button data-view="building">{I("building")}By building</button></div></div>
+  <div id="view-selector"><div class="selector" id="selector" aria-live="polite"><noscript><p>Pick a family to start</p></noscript></div></div>
+  <div id="view-grid" hidden><div class="px-grid" id="px-grid" aria-live="polite"></div></div>
   <div id="view-building" hidden>{explorer_block()}</div>
 </div></section>
 {cta('Need help choosing?', 'Our team works closely with consultants and contractors to achieve project performance objectives while ensuring full compliance with applicable regulations and certifications.')}
 {DRAWER}'''
-    layout('/products/', 'Products | Central Ventilation Systems', 'Certified air distribution, air control and passive fire protection products: fire-rated ductwork, UL classified life safety dampers, NOVENCO fans, louvers, sound attenuators, VAV boxes and access doors.', body, '/products/', ('main', 'explorer'))
+    layout('/products/', 'Products | Central Ventilation Systems', 'Certified air distribution, air control and passive fire protection products: fire-rated ductwork, UL classified life safety dampers, NOVENCO fans, louvers, sound attenuators, VAV boxes and access doors.', body, '/products/', ('main', 'explorer', 'selector'))
 
 
 def doc_rows(p):
@@ -861,7 +862,7 @@ def contact():
     <label class="full">Message<textarea name="message" required placeholder="Tell us about your project…"></textarea></label>
     <div class="full"><button class="btn btn-primary" type="submit">Send enquiry {I("arrow")}</button></div>
   </form></div></section>
-<script>(()=>{{const p=new URLSearchParams(location.search).get('product');if(p){{const s=document.getElementById('product-select');[...s.options].forEach(o=>{{if(o.text===p)o.selected=true}})}}}})()</script>'''
+<script>(()=>{{const q=new URLSearchParams(location.search),p=q.get('product'),m=q.get('msg');if(p){{const s=document.getElementById('product-select');[...s.options].forEach(o=>{{if(o.text===p)o.selected=true}})}}if(m){{const t=document.querySelector('#enquiry textarea[name=message]');t.value=m.slice(0,2000)}}}})()</script>'''
     layout('/contact/', 'Contact Us | Central Ventilation Systems', tail[0], body, '/contact/')
 
 
@@ -882,5 +883,7 @@ if __name__ == '__main__':
     search.page(globals())
     import i18n
     i18n.build()
+    import selector
+    selector.build(ROOT)
     search.build_index(globals())
     print('built', sum(1 for _ in ROOT.rglob('*.html')), 'pages')

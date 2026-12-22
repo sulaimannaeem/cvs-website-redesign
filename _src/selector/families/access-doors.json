@@ -1,0 +1,465 @@
+{
+ "id": "access-doors",
+ "name": "Access doors",
+ "line": "Square, rectangular, round and fire-rated access doors",
+ "img": "/assets/img/cut/Access-Doors-1.webp",
+ "slugs": [
+  "square-rectangular-access-doors",
+  "round-access-doors",
+  "fire-rated-access-doors"
+ ],
+ "steps": [
+  {
+   "k": "duct",
+   "label": "Duct served",
+   "kind": "opt",
+   "opts": [
+    "Standard ductwork",
+    "Fire-rated ductwork"
+   ]
+  },
+  {
+   "k": "cert",
+   "label": "Fire-rated panel",
+   "kind": "opt",
+   "opts": [
+    "BS 476-24 · EN 1366-1"
+   ],
+   "hint": "SAFE4 fire-rated access panels are certified under Certifire CF761."
+  },
+  {
+   "k": "shape",
+   "label": "Door shape",
+   "kind": "opt",
+   "opts": [
+    "Square / rectangular",
+    "Round"
+   ]
+  },
+  {
+   "k": "hinge",
+   "label": "Opening",
+   "kind": "opt",
+   "opts": [
+    "Hinged",
+    "Hingeless"
+   ]
+  },
+  {
+   "k": "cons",
+   "label": "Fire-rated construction",
+   "kind": "opt",
+   "opts": [
+    "Insulated",
+    "Un-insulated",
+    "Welded"
+   ],
+   "hint": "Welded panels suit fully welded kitchen extract ductwork."
+  },
+  {
+   "k": "mat",
+   "label": "Material",
+   "kind": "opt",
+   "opts": [
+    "Galvanised steel",
+    "Mild steel",
+    "Aluminium",
+    "Aluzinc",
+    "Stainless steel"
+   ],
+   "adv": true
+  }
+ ],
+ "items": [
+  {
+   "c": "AD100",
+   "s": "square-rectangular-access-doors",
+   "g": [
+    [
+     [
+      "duct"
+     ],
+     [
+      [
+       "Standard ductwork"
+      ],
+      [
+       "Fire-rated ductwork"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Square / rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "hinge"
+     ],
+     [
+      [
+       "Hingeless"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Aluminium"
+      ],
+      [
+       "Aluzinc"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/access-doors/square-&-rectangle-access-doors/submittals/ad100-hingeless-type-square-&-rectangle-access-door.pdf",
+   "t": "AD100 – Hingeless Type, Square & Rectangle Access Door"
+  },
+  {
+   "c": "AD105",
+   "s": "square-rectangular-access-doors",
+   "g": [
+    [
+     [
+      "duct"
+     ],
+     [
+      [
+       "Standard ductwork"
+      ],
+      [
+       "Fire-rated ductwork"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Square / rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "hinge"
+     ],
+     [
+      [
+       "Hinged"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Aluminium"
+      ],
+      [
+       "Aluzinc"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/access-doors/square-&-rectangle-access-doors/submittals/ad105-hinged-type-square-&-rectangle-access-door.pdf",
+   "t": "AD105 – Hinged Type, Square & Rectangle Access Door"
+  },
+  {
+   "c": "AD200",
+   "s": "round-access-doors",
+   "g": [
+    [
+     [
+      "duct"
+     ],
+     [
+      [
+       "Standard ductwork"
+      ],
+      [
+       "Fire-rated ductwork"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "hinge"
+     ],
+     [
+      [
+       "Hingeless"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Aluminium"
+      ],
+      [
+       "Aluzinc"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/access-doors/round-access-doors/submittals/ad200-hingeless-type-round-access-door.pdf",
+   "t": "AD200 – Hingeless Type, Round Access Door"
+  },
+  {
+   "c": "AD205",
+   "s": "round-access-doors",
+   "g": [
+    [
+     [
+      "duct"
+     ],
+     [
+      [
+       "Standard ductwork"
+      ],
+      [
+       "Fire-rated ductwork"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "hinge"
+     ],
+     [
+      [
+       "Hinged"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Aluminium"
+      ],
+      [
+       "Aluzinc"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/access-doors/round-access-doors/submittals/ad205-hinged-type-round-access-door.pdf",
+   "t": "AD205 – Hinged Type, Round Access Door"
+  },
+  {
+   "c": "RAPI",
+   "s": "fire-rated-access-doors",
+   "g": [
+    [
+     [
+      "duct"
+     ],
+     [
+      [
+       "Fire-rated ductwork"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Insulated"
+      ]
+     ]
+    ],
+    [
+     [
+      "cert"
+     ],
+     [
+      [
+       "BS 476-24 · EN 1366-1"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Certification",
+     "Certifire CF761"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/access-doors/fire-rated-access-doors/submittals/rapi-insulated-type-fire-rated-access-door.pdf",
+   "t": "RAPI – Insulated Type, Fire-rated Access Door"
+  },
+  {
+   "c": "RAPB",
+   "s": "fire-rated-access-doors",
+   "g": [
+    [
+     [
+      "duct"
+     ],
+     [
+      [
+       "Fire-rated ductwork"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Un-insulated"
+      ]
+     ]
+    ],
+    [
+     [
+      "cert"
+     ],
+     [
+      [
+       "BS 476-24 · EN 1366-1"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Certification",
+     "Certifire CF761"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/access-doors/fire-rated-access-doors/submittals/rapb-un-insulated-type-fire-rated-access-door.pdf",
+   "t": "RAPB – Un-Insulated Type, Fire-rated Access Door"
+  },
+  {
+   "c": "RAPW",
+   "s": "fire-rated-access-doors",
+   "g": [
+    [
+     [
+      "duct"
+     ],
+     [
+      [
+       "Fire-rated ductwork"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Welded"
+      ]
+     ]
+    ],
+    [
+     [
+      "cert"
+     ],
+     [
+      [
+       "BS 476-24 · EN 1366-1"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Certification",
+     "Certifire CF761"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/access-doors/fire-rated-access-doors/submittals/rapw-welded-type-fire-rated-access-door.pdf",
+   "t": "RAPW – Welded Type, Fire-rated Access Door"
+  }
+ ],
+ "src": [
+  "Access door descriptions and submittal titles"
+ ],
+ "gaps": [
+  "Standard door sizes and fire-rated panel sizes / ratings"
+ ]
+}

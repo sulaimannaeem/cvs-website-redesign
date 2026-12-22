@@ -1,0 +1,216 @@
+{
+ "id": "insulation",
+ "name": "Grease duct insulation",
+ "line": "FyreWrap Elite 1.5 for kitchen exhaust and smoke extract ducts",
+ "img": "/assets/img/cut/Fyre-Wrap-Elite-Insulation.webp",
+ "slugs": [
+  "kitchen-exhaust-grease-duct-insulation"
+ ],
+ "steps": [
+  {
+   "k": "app",
+   "label": "Duct application",
+   "kind": "opt",
+   "opts": [
+    "Kitchen exhaust grease duct",
+    "Smoke extract",
+    "Pressurisation",
+    "Ventilation / supply-return",
+    "Dryer exhaust",
+    "Refuse & linen chutes"
+   ],
+   "hint": "Zero clearance to combustibles; complies with NFPA 96."
+  },
+  {
+   "k": "dtype",
+   "label": "Duct type",
+   "kind": "opt",
+   "opts": [
+    "Type A",
+    "Type B"
+   ]
+  },
+  {
+   "k": "rating",
+   "label": "Fire rating",
+   "kind": "opt",
+   "opts": [
+    "2 h"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "c": "FyreWrap Elite 1.5 · Type A",
+   "s": "kitchen-exhaust-grease-duct-insulation",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Kitchen exhaust grease duct"
+      ],
+      [
+       "Smoke extract"
+      ],
+      [
+       "Pressurisation"
+      ],
+      [
+       "Ventilation / supply-return"
+      ],
+      [
+       "Dryer exhaust"
+      ],
+      [
+       "Refuse & linen chutes"
+      ]
+     ]
+    ],
+    [
+     [
+      "dtype"
+     ],
+     [
+      [
+       "Type A"
+      ]
+     ]
+    ],
+    [
+     [
+      "layers"
+     ],
+     [
+      [
+       "1 layer · 38 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "rating"
+     ],
+     [
+      [
+       "2 h"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Thickness",
+     "38 mm (one layer)"
+    ],
+    [
+     "Standards",
+     "NFPA 96 · ASTM E2336 · UL 2221 · BS 476-24 · EN 1366-1"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/kitchen-exhaust-grease-duct-insulation/submittal/fyreWrap-elite-1.5-duct-insulation-kitchen-exhaust-grease-duct.pdf",
+   "t": "FyreWrap Elite 1.5 Duct Insulation - Kitchen Exhaust Grease Duct",
+   "docs": [
+    [
+     "FyreWrap Elite 1.5 Duct Insulation - Smoke Extracts",
+     "https://cvshvac.com/wp-content/Products/kitchen-exhaust-grease-duct-insulation/submittal/fyreWrap-elite-1.5-duct-insulation-smoke-extracts.pdf"
+    ],
+    [
+     "FyreWrap Elite 1.5 Duct Insulation - Kitchen Exhaust Grease Duct",
+     "https://cvshvac.com/wp-content/Products/kitchen-exhaust-grease-duct-insulation/submittal/fyreWrap-elite-1.5-duct-insulation-kitchen-exhaust-grease-duct.pdf"
+    ]
+   ]
+  },
+  {
+   "c": "FyreWrap Elite 1.5 · Type B",
+   "s": "kitchen-exhaust-grease-duct-insulation",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Kitchen exhaust grease duct"
+      ],
+      [
+       "Smoke extract"
+      ],
+      [
+       "Pressurisation"
+      ],
+      [
+       "Ventilation / supply-return"
+      ],
+      [
+       "Dryer exhaust"
+      ],
+      [
+       "Refuse & linen chutes"
+      ]
+     ]
+    ],
+    [
+     [
+      "dtype"
+     ],
+     [
+      [
+       "Type B"
+      ]
+     ]
+    ],
+    [
+     [
+      "layers"
+     ],
+     [
+      [
+       "2 layers · 76 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "rating"
+     ],
+     [
+      [
+       "2 h"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Thickness",
+     "76 mm (two layers)"
+    ],
+    [
+     "Standards",
+     "NFPA 96 · ASTM E2336 · UL 2221 · BS 476-24 · EN 1366-1"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/kitchen-exhaust-grease-duct-insulation/submittal/fyreWrap-elite-1.5-duct-insulation-kitchen-exhaust-grease-duct.pdf",
+   "t": "FyreWrap Elite 1.5 Duct Insulation - Kitchen Exhaust Grease Duct",
+   "docs": [
+    [
+     "FyreWrap Elite 1.5 Duct Insulation - Smoke Extracts",
+     "https://cvshvac.com/wp-content/Products/kitchen-exhaust-grease-duct-insulation/submittal/fyreWrap-elite-1.5-duct-insulation-smoke-extracts.pdf"
+    ],
+    [
+     "FyreWrap Elite 1.5 Duct Insulation - Kitchen Exhaust Grease Duct",
+     "https://cvshvac.com/wp-content/Products/kitchen-exhaust-grease-duct-insulation/submittal/fyreWrap-elite-1.5-duct-insulation-kitchen-exhaust-grease-duct.pdf"
+    ]
+   ]
+  }
+ ],
+ "src": [
+  "Kitchen exhaust grease duct insulation description"
+ ],
+ "gaps": [
+  "Ratings other than 2 h and duct size limits"
+ ]
+}

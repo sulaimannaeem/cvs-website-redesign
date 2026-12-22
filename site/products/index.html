@@ -8,9 +8,9 @@
 <link rel="icon" href="/assets/img/cropped-cropped-CVS-favicon-192x192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=1797902668">
+<link rel="stylesheet" href="/assets/css/style.css?v=1797903876">
 <link rel="alternate" hreflang="en" href="/products/"><link rel="alternate" hreflang="ar" href="/ar/products/">
-<script src="/assets/js/main.js?v=1797902668" defer></script><script src="/assets/js/explorer.js?v=1797902668" defer></script><script src="/assets/js/search.js?v=1797902668" defer></script>
+<script src="/assets/js/main.js?v=1797903876" defer></script><script src="/assets/js/explorer.js?v=1797903876" defer></script><script src="/assets/js/selector.js?v=1797903876" defer></script><script src="/assets/js/search.js?v=1797903876" defer></script>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap bar">
@@ -41,8 +41,9 @@
 </div></div>
 <section style="padding:0 0 100px"><div class="wrap">
   <div class="px-meta"><span id="px-count"></span>
-    <div class="view-toggle"><button class="on" data-view="grid"><svg class=" ic-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Grid</button><button data-view="building"><svg class=" ic-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l8-3 8 3v16"/><path d="M9 21v-4h6v4M8 8h2M14 8h2M8 12h2M14 12h2"/></svg>By building</button></div></div>
-  <div id="view-grid"><div class="px-grid" id="px-grid" aria-live="polite"></div></div>
+    <div class="view-toggle"><button class="on" data-view="selector"><svg class=" ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Guided selector</button><button data-view="grid"><svg class=" ic-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>All products</button><button data-view="building"><svg class=" ic-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l8-3 8 3v16"/><path d="M9 21v-4h6v4M8 8h2M14 8h2M8 12h2M14 12h2"/></svg>By building</button></div></div>
+  <div id="view-selector"><div class="selector" id="selector" aria-live="polite"><noscript><p>Pick a family to start</p></noscript></div></div>
+  <div id="view-grid" hidden><div class="px-grid" id="px-grid" aria-live="polite"></div></div>
   <div id="view-building" hidden><div class="explorer">
   <div class="bld-wrap rv"><span class="bld-hint"><i></i>Tap a hotspot</span><svg class="bld" viewBox="0 30 1000 580" role="img" aria-label="Interactive building cutaway showing where CVS products are used">
   <defs>

@@ -1,0 +1,230 @@
+{
+ "id": "attenuators",
+ "name": "Sound attenuators",
+ "line": "Rectangular and round duct silencers, stackable into large banks",
+ "img": "/assets/img/cut/Sound-Attenuators-1.webp",
+ "slugs": [
+  "rectangular-silencer",
+  "round-silencer"
+ ],
+ "steps": [
+  {
+   "k": "shape",
+   "label": "Duct shape",
+   "kind": "opt",
+   "opts": [
+    "Rectangular",
+    "Round"
+   ],
+   "hint": "Silencers are tested to ASTM E477-13 for static insertion loss, regenerated noise and dynamic pressure drop."
+  },
+  {
+   "k": "size",
+   "label": "Duct diameter",
+   "kind": "size",
+   "unit": "mm"
+  },
+  {
+   "k": "infill",
+   "label": "Acoustic infill",
+   "kind": "opt",
+   "opts": [
+    "Glass fibre",
+    "Reactive (no media)"
+   ]
+  },
+  {
+   "k": "mat",
+   "label": "Casing material",
+   "kind": "opt",
+   "opts": [
+    "Galvanised steel",
+    "Stainless steel",
+    "Aluminium"
+   ],
+   "hint": "Galvanised steel is standard; stainless steel and aluminium on request."
+  },
+  {
+   "k": "conn",
+   "label": "End connection",
+   "kind": "opt",
+   "opts": [
+    "Tapped end ring",
+    "Spigot",
+    "Rolled angle flange"
+   ],
+   "adv": true
+  }
+ ],
+ "items": [
+  {
+   "c": "Rectangular silencer",
+   "s": "rectangular-silencer",
+   "g": [
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel"
+      ],
+      [
+       "Aluminium"
+      ]
+     ]
+    ],
+    [
+     [
+      "infill"
+     ],
+     [
+      [
+       "Glass fibre"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Stackable banks"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Casing",
+     "1.0 mm (20 ga) galvanised steel"
+    ],
+    [
+     "Splitters",
+     "0.8 mm galvanised perforated sheet"
+    ],
+    [
+     "Testing",
+     "ASTM E477-13"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/sound-attenuators/rectangle-silencer/submittal/sound-attenuators-data-sheet.pdf",
+   "t": "Sound Attenuators Data Sheet"
+  },
+  {
+   "c": "Round silencer",
+   "s": "round-silencer",
+   "g": [
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel"
+      ],
+      [
+       "Aluminium"
+      ]
+     ]
+    ],
+    [
+     [
+      "infill"
+     ],
+     [
+      [
+       "Glass fibre"
+      ],
+      [
+       "Reactive (no media)"
+      ]
+     ]
+    ],
+    [
+     [
+      "pod"
+     ],
+     [
+      [
+       "Central pod"
+      ]
+     ]
+    ],
+    [
+     [
+      "conn"
+     ],
+     [
+      [
+       "Tapped end ring"
+      ],
+      [
+       "Spigot"
+      ],
+      [
+       "Rolled angle flange"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "d": [
+     300,
+     2100
+    ]
+   },
+   "sp": [
+    [
+     "Casing 300–650 mm",
+     "22 ga"
+    ],
+    [
+     "Casing 675–1500 mm",
+     "18 ga"
+    ],
+    [
+     "Casing 1525–2100 mm",
+     "16 ga"
+    ],
+    [
+     "Inner casing",
+     "0.7 mm perforated pre-galvanised"
+    ]
+   ]
+  }
+ ],
+ "src": [
+  "Rectangular and round silencer descriptions (casing, splitters, infill, gauges by diameter, end connections)"
+ ],
+ "gaps": [
+  "Model codes, lengths, insertion loss and pressure-drop tables (Sound Attenuators Data Sheet / Performance Data)"
+ ]
+}

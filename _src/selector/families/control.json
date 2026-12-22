@@ -1,0 +1,3087 @@
+{
+ "id": "control",
+ "name": "Control dampers",
+ "line": "Volume control, backdraft and pressure relief dampers — AMCA certified",
+ "img": "/assets/img/cut/Commercial-Control-Dampers-1.webp",
+ "slugs": [
+  "backdraft-dampers",
+  "pressure-relief-dampers",
+  "rectangular-dampers",
+  "round-dampers"
+ ],
+ "steps": [
+  {
+   "k": "func",
+   "label": "Damper function",
+   "kind": "opt",
+   "opts": [
+    "Volume control",
+    "Backdraft",
+    "Pressure relief"
+   ],
+   "hint": "Volume control dampers balance or shut off air; backdraft dampers prevent reverse flow; pressure relief dampers open at a set pressure."
+  },
+  {
+   "k": "shape",
+   "label": "Duct shape",
+   "kind": "opt",
+   "opts": [
+    "Rectangular",
+    "Round"
+   ]
+  },
+  {
+   "k": "op",
+   "label": "Operation",
+   "kind": "opt",
+   "opts": [
+    "Manual quadrant",
+    "Actuator",
+    "Gravity / airflow"
+   ]
+  },
+  {
+   "k": "blade",
+   "label": "Blade type",
+   "kind": "opt",
+   "opts": [
+    "3V",
+    "Airfoil",
+    "1V",
+    "Butterfly",
+    "Multi-blade"
+   ]
+  },
+  {
+   "k": "blades_op",
+   "label": "Blade operation",
+   "kind": "opt",
+   "opts": [
+    "Parallel",
+    "Opposed"
+   ]
+  },
+  {
+   "k": "frame",
+   "label": "Frame type",
+   "kind": "opt",
+   "opts": [
+    "Flanged Frame",
+    "Extruded Frame",
+    "Hat Frame",
+    "L Frame"
+   ]
+  },
+  {
+   "k": "size",
+   "label": "Damper size",
+   "kind": "size",
+   "unit": "mm"
+  },
+  {
+   "k": "mat",
+   "label": "Frame material",
+   "kind": "opt",
+   "opts": [
+    "Galvanised steel",
+    "Stainless steel 304L",
+    "Stainless steel 316L",
+    "Mild steel",
+    "Aluminium",
+    "Extruded aluminium"
+   ],
+   "adv": true
+  },
+  {
+   "k": "bmat",
+   "label": "Blade material",
+   "kind": "opt",
+   "opts": [
+    "Galvanised steel",
+    "Stainless steel 304L",
+    "Stainless steel 316L",
+    "Mild steel",
+    "Aluminium"
+   ],
+   "adv": true
+  },
+  {
+   "k": "finish",
+   "label": "Finish",
+   "kind": "opt",
+   "opts": [
+    "Mill finish",
+    "Red Oxide Paint",
+    "Galvanic Paint"
+   ],
+   "adv": true
+  },
+  {
+   "k": "act",
+   "label": "Actuator brand",
+   "kind": "opt",
+   "opts": [
+    "Honeywell",
+    "Belimo",
+    "Siemens"
+   ],
+   "adv": true
+  },
+  {
+   "k": "atype",
+   "label": "Actuator type",
+   "kind": "opt",
+   "opts": [
+    "Non Spring Return",
+    "Spring Return",
+    "Fire & Smoke"
+   ],
+   "adv": true
+  },
+  {
+   "k": "actl",
+   "label": "Actuator control",
+   "kind": "opt",
+   "opts": [
+    "Modulating",
+    "On/Off + Floating",
+    "On/Off"
+   ],
+   "adv": true
+  },
+  {
+   "k": "power",
+   "label": "Actuator power",
+   "kind": "opt",
+   "opts": [
+    "24V",
+    "120V",
+    "230V",
+    "100V-240V"
+   ],
+   "adv": true
+  },
+  {
+   "k": "counter",
+   "label": "Counterweight",
+   "kind": "opt",
+   "opts": [
+    "Internal",
+    "External",
+    "Counterbalanced"
+   ],
+   "adv": true
+  },
+  {
+   "k": "cweight",
+   "label": "Counterweight type",
+   "kind": "opt",
+   "opts": [
+    "IN-Linkage",
+    "Counter Washer",
+    "EX-Linkage",
+    "Counter Arm"
+   ],
+   "adv": true
+  },
+  {
+   "k": "duty",
+   "label": "Duty",
+   "kind": "opt",
+   "opts": [
+    "Heavy duty"
+   ],
+   "adv": true
+  },
+  {
+   "k": "ins",
+   "label": "Insulation",
+   "kind": "opt",
+   "opts": [
+    "Insulated"
+   ],
+   "adv": true
+  }
+ ],
+ "items": [
+  {
+   "c": "CDF-100",
+   "s": "rectangular-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Volume control"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame"
+     ],
+     [
+      [
+       "Extruded Frame"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Parallel"
+      ],
+      [
+       "Opposed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat",
+      "blade",
+      "bmat",
+      "finish"
+     ],
+     [
+      [
+       "Extruded aluminium",
+       "3V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Extruded aluminium",
+       "3V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Extruded aluminium",
+       "3V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Extruded aluminium",
+       "3V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Extruded aluminium",
+       "3V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Extruded aluminium",
+       "Airfoil",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Extruded aluminium",
+       "Airfoil",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Extruded aluminium",
+       "Airfoil",
+       "Stainless steel 316L",
+       "Mill finish"
+      ]
+     ]
+    ],
+    [
+     [
+      "op",
+      "act",
+      "atype",
+      "actl",
+      "power"
+     ],
+     [
+      [
+       "Manual quadrant",
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "120V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "120V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Spring Return",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Spring Return",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "120V"
+      ],
+      [
+       "Actuator",
+       "Siemens",
+       "Non Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Siemens",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "100V-240V"
+      ],
+      [
+       "Actuator",
+       "Siemens",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Siemens",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "100V-240V"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     100,
+     3000
+    ],
+    "h": [
+     100,
+     3000
+    ]
+   },
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/rectangular-dampers/submittals/cdf-100-flanged-frame-rectangular-control-damper.pdf",
+   "t": "CDF 100 - Flanged Frame, Rectangular Control Damper"
+  },
+  {
+   "c": "CDH-125",
+   "s": "rectangular-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Volume control"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame"
+     ],
+     [
+      [
+       "Hat Frame"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Parallel"
+      ],
+      [
+       "Opposed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat",
+      "blade",
+      "bmat",
+      "finish"
+     ],
+     [
+      [
+       "Galvanised steel",
+       "3V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "3V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "3V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "3V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "3V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "Airfoil",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "Airfoil",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "Airfoil",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "3V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "3V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "3V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "3V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "3V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "Airfoil",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "Airfoil",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "Airfoil",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "3V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "3V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "3V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "3V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "3V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "Airfoil",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "Airfoil",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "Airfoil",
+       "Stainless steel 316L",
+       "Mill finish"
+      ]
+     ]
+    ],
+    [
+     [
+      "op",
+      "act",
+      "atype",
+      "actl",
+      "power"
+     ],
+     [
+      [
+       "Manual quadrant",
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "120V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "120V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Spring Return",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Spring Return",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "120V"
+      ],
+      [
+       "Actuator",
+       "Siemens",
+       "Non Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Siemens",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "100V-240V"
+      ],
+      [
+       "Actuator",
+       "Siemens",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Siemens",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "100V-240V"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     100,
+     3000
+    ],
+    "h": [
+     100,
+     3000
+    ]
+   },
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/rectangular-dampers/submittals/cdh-125-hat-shaped-frame-rectangular-control-damper.pdf",
+   "t": "CDH 125 - Hat-Shaped Frame, Rectangular Control Damper"
+  },
+  {
+   "c": "CDF-165",
+   "s": "rectangular-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Volume control"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame"
+     ],
+     [
+      [
+       "Flanged Frame"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Parallel"
+      ],
+      [
+       "Opposed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat",
+      "blade",
+      "bmat",
+      "finish"
+     ],
+     [
+      [
+       "Galvanised steel",
+       "3V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "3V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "3V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "3V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "3V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "Airfoil",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "Airfoil",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "Airfoil",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "3V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "3V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "3V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "3V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "3V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "Airfoil",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "Airfoil",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "Airfoil",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "3V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "3V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "3V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "3V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "3V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "Airfoil",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "Airfoil",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "Airfoil",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Galvanised steel",
+       "Red Oxide Paint"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Galvanised steel",
+       "Galvanic Paint"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Stainless steel 304L",
+       "Red Oxide Paint"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Stainless steel 304L",
+       "Galvanic Paint"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Stainless steel 316L",
+       "Red Oxide Paint"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Stainless steel 316L",
+       "Galvanic Paint"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Mild steel",
+       "Red Oxide Paint"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Mild steel",
+       "Galvanic Paint"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Aluminium",
+       "Red Oxide Paint"
+      ],
+      [
+       "Mild steel",
+       "3V",
+       "Aluminium",
+       "Galvanic Paint"
+      ],
+      [
+       "Mild steel",
+       "Airfoil",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "Airfoil",
+       "Galvanised steel",
+       "Red Oxide Paint"
+      ],
+      [
+       "Mild steel",
+       "Airfoil",
+       "Galvanised steel",
+       "Galvanic Paint"
+      ],
+      [
+       "Mild steel",
+       "Airfoil",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "Airfoil",
+       "Stainless steel 304L",
+       "Red Oxide Paint"
+      ],
+      [
+       "Mild steel",
+       "Airfoil",
+       "Stainless steel 304L",
+       "Galvanic Paint"
+      ],
+      [
+       "Mild steel",
+       "Airfoil",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "Airfoil",
+       "Stainless steel 316L",
+       "Red Oxide Paint"
+      ],
+      [
+       "Mild steel",
+       "Airfoil",
+       "Stainless steel 316L",
+       "Galvanic Paint"
+      ],
+      [
+       "Aluminium",
+       "3V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "3V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "3V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "3V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "3V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "Airfoil",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "Airfoil",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "Airfoil",
+       "Stainless steel 316L",
+       "Mill finish"
+      ]
+     ]
+    ],
+    [
+     [
+      "op",
+      "act",
+      "atype",
+      "actl",
+      "power"
+     ],
+     [
+      [
+       "Manual quadrant",
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "120V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Honeywell",
+       "Fire & Smoke",
+       "On/Off",
+       "120V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Spring Return",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Spring Return",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "230V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Belimo",
+       "Fire & Smoke",
+       "On/Off",
+       "120V"
+      ],
+      [
+       "Actuator",
+       "Siemens",
+       "Non Spring Return",
+       "Modulating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Siemens",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "100V-240V"
+      ],
+      [
+       "Actuator",
+       "Siemens",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "24V"
+      ],
+      [
+       "Actuator",
+       "Siemens",
+       "Non Spring Return",
+       "On/Off + Floating",
+       "100V-240V"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     100,
+     3000
+    ],
+    "h": [
+     100,
+     3000
+    ]
+   },
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/rectangular-dampers/submittals/cdf-165-flanged-frame-rectangular-control-damper.pdf",
+   "t": "CDF 165 - Flanged Frame, Rectangular Control Damper"
+  },
+  {
+   "c": "CB-600",
+   "s": "backdraft-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Backdraft"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame"
+     ],
+     [
+      [
+       "L Frame"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Parallel"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Gravity / airflow"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat",
+      "blade",
+      "bmat",
+      "finish"
+     ],
+     [
+      [
+       "Galvanised steel",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "1V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "1V",
+       "Mild steel",
+       "Red Oxide Paint"
+      ],
+      [
+       "Mild steel",
+       "1V",
+       "Mild steel",
+       "Galvanic Paint"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     100,
+     1016
+    ],
+    "h": [
+     100,
+     1016
+    ]
+   },
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/cb-600-rectangular-backdraft-damper.pdf",
+   "t": "CB-600 – Rectangular Backdraft Damper"
+  },
+  {
+   "c": "CB-601",
+   "s": "backdraft-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Backdraft"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame"
+     ],
+     [
+      [
+       "Hat Frame"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Parallel"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Gravity / airflow"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat",
+      "blade",
+      "bmat",
+      "finish"
+     ],
+     [
+      [
+       "Galvanised steel",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "1V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "1V",
+       "Mild steel",
+       "Red Oxide Paint"
+      ],
+      [
+       "Mild steel",
+       "1V",
+       "Mild steel",
+       "Galvanic Paint"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     100,
+     1016
+    ],
+    "h": [
+     100,
+     1016
+    ]
+   },
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/cb-601-rectangular-backdraft-damper.pdf",
+   "t": "CB-601 – Rectangular Backdraft Damper"
+  },
+  {
+   "c": "CB-600",
+   "s": "pressure-relief-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Pressure relief"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame"
+     ],
+     [
+      [
+       "L Frame"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Parallel"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Gravity / airflow"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat",
+      "blade",
+      "bmat",
+      "finish"
+     ],
+     [
+      [
+       "Galvanised steel",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "1V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "1V",
+       "Mild steel",
+       "Red Oxide Paint"
+      ],
+      [
+       "Mild steel",
+       "1V",
+       "Mild steel",
+       "Galvanic Paint"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ]
+     ]
+    ],
+    [
+     [
+      "counter",
+      "cweight"
+     ],
+     [
+      [
+       "Internal",
+       "IN-Linkage"
+      ],
+      [
+       "Internal",
+       "Counter Washer"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     100,
+     1016
+    ],
+    "h": [
+     100,
+     1016
+    ]
+   },
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/cb-600-rectangular-backdraft-damper.pdf",
+   "t": "CB-600 – Rectangular Pressure Relief Damper"
+  },
+  {
+   "c": "CB-601",
+   "s": "pressure-relief-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Pressure relief"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame"
+     ],
+     [
+      [
+       "Hat Frame"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Parallel"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Gravity / airflow"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat",
+      "blade",
+      "bmat",
+      "finish"
+     ],
+     [
+      [
+       "Galvanised steel",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Galvanised steel",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 304L",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Stainless steel 316L",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "1V",
+       "Mild steel",
+       "Mill finish"
+      ],
+      [
+       "Mild steel",
+       "1V",
+       "Mild steel",
+       "Red Oxide Paint"
+      ],
+      [
+       "Mild steel",
+       "1V",
+       "Mild steel",
+       "Galvanic Paint"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Galvanised steel",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Stainless steel 304L",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Stainless steel 316L",
+       "Mill finish"
+      ],
+      [
+       "Aluminium",
+       "1V",
+       "Aluminium",
+       "Mill finish"
+      ]
+     ]
+    ],
+    [
+     [
+      "counter",
+      "cweight"
+     ],
+     [
+      [
+       "Internal",
+       "IN-Linkage"
+      ],
+      [
+       "Internal",
+       "Counter Washer"
+      ],
+      [
+       "External",
+       "EX-Linkage"
+      ],
+      [
+       "External",
+       "Counter Arm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     100,
+     1016
+    ],
+    "h": [
+     100,
+     1016
+    ]
+   },
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/cb-601-rectangular-backdraft-damper.pdf",
+   "t": "CB-601 – Rectangular Pressure Relief Damper"
+  },
+  {
+   "c": "ED",
+   "s": "round-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Volume control"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Manual quadrant"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/ed-manual-round-control-damper.pdf",
+   "t": "ED – Manual Round Control Damper"
+  },
+  {
+   "c": "ED-I",
+   "s": "round-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Volume control"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Manual quadrant"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/ed-i-manual-round-control-damper.pdf",
+   "t": "ED-I – Manual Round Control Damper"
+  },
+  {
+   "c": "RD",
+   "s": "round-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Volume control"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Manual quadrant"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/rd-manual-round-control-damper-with-heavy-duty-quadrant.pdf",
+   "t": "RD – Manual Round Control Damper with Heavy Duty Quadrant",
+   "sp": [
+    [
+     "Quadrant",
+     "Heavy duty"
+    ]
+   ]
+  },
+  {
+   "c": "DW",
+   "s": "round-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Volume control"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Manual quadrant"
+      ]
+     ]
+    ],
+    [
+     [
+      "ins"
+     ],
+     [
+      [
+       "Insulated"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/dw%E2%80%93insulated-manual-round-control-damper.pdf",
+   "t": "DW – Insulated, Manual Round Control Damper"
+  },
+  {
+   "c": "RI",
+   "s": "round-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Volume control"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Actuator"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/ri-motorised-manual-round-control-damper.pdf",
+   "t": "RI – Motorised, Manual Round Control Damper"
+  },
+  {
+   "c": "R-PB",
+   "s": "round-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Volume control"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Manual quadrant"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Multi-blade"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Parallel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/r-pb-r-ob-multi-blade-manual-round-control-damper.pdf",
+   "t": "R-PB, R-OB – Multi-Blade, Manual Round Control Damper"
+  },
+  {
+   "c": "R-OB",
+   "s": "round-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Volume control"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Manual quadrant"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Multi-blade"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Opposed"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/round-dampers/submittals/r-pb-r-ob-multi-blade-manual-round-control-damper.pdf",
+   "t": "R-PB, R-OB – Multi-Blade, Manual Round Control Damper"
+  },
+  {
+   "c": "BF",
+   "s": "backdraft-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Backdraft"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Butterfly"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Gravity / airflow"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/bf-butterfly-round-backdraft-damper.pdf",
+   "t": "BF – Butterfly, Round Backdraft Damper"
+  },
+  {
+   "c": "CD",
+   "s": "backdraft-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Backdraft"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Gravity / airflow"
+      ]
+     ]
+    ],
+    [
+     [
+      "counter"
+     ],
+     [
+      [
+       "Counterbalanced"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/cd-counterbalanced-round-backdraft-damper.pdf",
+   "t": "CD – Counterbalanced, Round Backdraft Damper"
+  },
+  {
+   "c": "HCB-700",
+   "s": "backdraft-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Backdraft"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "duty"
+     ],
+     [
+      [
+       "Heavy duty"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Gravity / airflow"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/hcb-700-heavy-duty-rectangular-backdraft-damper.pdf",
+   "t": "HCB-700 – Heavy Duty, Rectangular Backdraft Damper"
+  },
+  {
+   "c": "HCB-750",
+   "s": "backdraft-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Backdraft"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "duty"
+     ],
+     [
+      [
+       "Heavy duty"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Gravity / airflow"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/backdraft-dampers/submittals/hcb-750-heavy-duty,-rectangular-backdraft-damper.pdf",
+   "t": "HCB-750 – Heavy Duty, Rectangular Backdraft Damper"
+  },
+  {
+   "c": "RCD",
+   "s": "pressure-relief-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Pressure relief"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Gravity / airflow"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/rcd-static-pressure-relief-damper.pdf",
+   "t": "RCD – Static Pressure Relief Damper"
+  },
+  {
+   "c": "HCB-700",
+   "s": "pressure-relief-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Pressure relief"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "duty"
+     ],
+     [
+      [
+       "Heavy duty"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Gravity / airflow"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/hcb-700-heavy-duty-pressure-relief-damper.pdf",
+   "t": "HCB-700 – Heavy Duty, Rectangular Pressure Relief Damper"
+  },
+  {
+   "c": "HCB-750",
+   "s": "pressure-relief-dampers",
+   "g": [
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Pressure relief"
+      ]
+     ]
+    ],
+    [
+     [
+      "shape"
+     ],
+     [
+      [
+       "Rectangular"
+      ]
+     ]
+    ],
+    [
+     [
+      "duty"
+     ],
+     [
+      [
+       "Heavy duty"
+      ]
+     ]
+    ],
+    [
+     [
+      "op"
+     ],
+     [
+      [
+       "Gravity / airflow"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/commercial-control-dampers/pressure-relief-dampers/submittals/hcb-750-heavy-duty-pressure-relief-damper.pdf",
+   "t": "HCB-750 – Heavy Duty, Rectangular Pressure Relief Damper"
+  }
+ ],
+ "src": [
+  "CVS Product Selection Tool catalogue: CDF-100, CDH-125, CDF-165, CB-600, CB-601 construction, actuator chains, counterweights, size limits",
+  "Submittal titles for round, butterfly, counterbalanced, heavy-duty and static pressure relief models"
+ ],
+ "gaps": [
+  "Round control damper (ED, ED-I, RD, DW, RI, R-PB/OB), BF, CD, HCB-700/750 and RCD sizes, materials and blade data",
+  "Selection tool lists CDF-100 with an extruded frame; the site submittal calls it a flanged frame"
+ ]
+}

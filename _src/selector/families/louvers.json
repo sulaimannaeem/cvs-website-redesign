@@ -1,0 +1,3491 @@
+{
+ "id": "louvers",
+ "name": "Louvers",
+ "line": "Fixed, sand trap, acoustical, wind-driven rain, adjustable and combination louvers",
+ "img": "/assets/img/cut/Louvers-1.webp",
+ "slugs": [
+  "acoustical-louvers",
+  "adjustable-louvers",
+  "combination-louvers",
+  "fixed-louvers",
+  "sand-trap-louvers",
+  "wind-driven-rain-louvers"
+ ],
+ "steps": [
+  {
+   "k": "type",
+   "label": "Louver type",
+   "kind": "opt",
+   "opts": [
+    "Fixed",
+    "Sand trap",
+    "Acoustical",
+    "Wind-driven rain",
+    "Adjustable",
+    "Combination"
+   ],
+   "hint": "CVS louvers are AMCA certified for air performance, wind-driven sand and water penetration."
+  },
+  {
+   "k": "perf",
+   "label": "Performance need",
+   "kind": "opt",
+   "opts": [
+    "Water penetration rated",
+    "Wind-driven rain",
+    "Sand rejection",
+    "Acoustic attenuation",
+    "Sight proof",
+    "Snow resistance"
+   ]
+  },
+  {
+   "k": "cons",
+   "label": "Construction",
+   "kind": "opt",
+   "opts": [
+    "Formed",
+    "Extruded"
+   ],
+   "hint": "Formed: galvanised, stainless or aluminium sheet. Extruded: extruded aluminium."
+  },
+  {
+   "k": "mat",
+   "label": "Material",
+   "kind": "opt",
+   "opts": [
+    "Galvanised steel",
+    "Stainless steel 304L",
+    "Stainless steel 316L",
+    "Formed aluminium",
+    "Extruded aluminium"
+   ]
+  },
+  {
+   "k": "depth",
+   "label": "Louver depth",
+   "kind": "opt",
+   "opts": [
+    "50 mm",
+    "100 mm",
+    "125 mm",
+    "150 mm",
+    "200 mm",
+    "300 mm",
+    "400 mm",
+    "600 mm"
+   ]
+  },
+  {
+   "k": "blade",
+   "label": "Blade type",
+   "kind": "opt",
+   "opts": [
+    "Fixed",
+    "Drainable",
+    "J-blade",
+    "Airfoil",
+    "Vertical",
+    "Adjustable",
+    "Fixed + adjustable"
+   ]
+  },
+  {
+   "k": "bank",
+   "label": "Bank",
+   "kind": "opt",
+   "opts": [
+    "Single bank",
+    "Double bank"
+   ]
+  },
+  {
+   "k": "size",
+   "label": "Louver size",
+   "kind": "size",
+   "unit": "mm"
+  },
+  {
+   "k": "finish",
+   "label": "Finish",
+   "kind": "opt",
+   "opts": [
+    "Mill Finish",
+    "PVDF",
+    "Powder Coated",
+    "Painted"
+   ],
+   "adv": true,
+   "hint": "PVDF, powder-coated and painted finishes in RAL colours."
+  },
+  {
+   "k": "frame_t",
+   "label": "Frame thickness",
+   "kind": "opt",
+   "opts": [
+    "1.2 mm",
+    "1.5 mm",
+    "2.0 mm",
+    "3.0 mm"
+   ],
+   "adv": true
+  },
+  {
+   "k": "blade_t",
+   "label": "Blade thickness",
+   "kind": "opt",
+   "opts": [
+    "1.2 mm",
+    "1.5 mm",
+    "2.0 mm",
+    "3.0 mm"
+   ],
+   "adv": true
+  }
+ ],
+ "items": [
+  {
+   "c": "EL-2",
+   "s": "fixed-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Extruded"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Extruded aluminium"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "50 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "2.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     300,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "50 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 300 mm"
+    ]
+   ],
+   "t": "2” Fixed Louver"
+  },
+  {
+   "c": "EL-6",
+   "s": "fixed-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Extruded"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Extruded aluminium"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "150 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "2.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     300,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "150 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 300 mm"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/el-6-6-inch-deep-J-blade-fixed-louver.pdf",
+   "t": "EL-6 – 6” Deep “J” Blade Fixed Louver"
+  },
+  {
+   "c": "FL-D-4",
+   "s": "fixed-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Extruded"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Extruded aluminium"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "100 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Drainable"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Water penetration rated"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "2.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     300,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "100 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 300 mm"
+    ],
+    [
+     "Water penetration begins at",
+     "5.43 m/s"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/fl-d-4-4-inch-high-performance-drainable-blade-fixed-louver.pdf",
+   "t": "FL-D-4 – 4” High Performance Drainable Blade Fixed Louver"
+  },
+  {
+   "c": "SFL-2",
+   "s": "fixed-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "50 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     300,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "50 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 300 mm"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-2-2-inch-fixed-steel-louver.pdf",
+   "t": "SFL-2 - 2” Fixed Steel Louver"
+  },
+  {
+   "c": "SFL-6",
+   "s": "fixed-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "150 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     300,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "150 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 300 mm"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-6-6-inch-fixed-steel-louver.pdf",
+   "t": "SFL-6 - 6” Fixed Steel Louver"
+  },
+  {
+   "c": "SFL-D-4",
+   "s": "fixed-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "100 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Drainable"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Water penetration rated"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     300,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "100 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 300 mm"
+    ],
+    [
+     "Water penetration begins at",
+     "6.12 m/s"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-d-4-4-inch-steel-drainable-blade-fixed-louver.pdf",
+   "t": "SFL-D-4 - 4” Steel Drainable Blade Fixed Louver"
+  },
+  {
+   "c": "STL 4.2",
+   "s": "sand-trap-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Sand trap"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ],
+      [
+       "Extruded"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ],
+      [
+       "Extruded aluminium"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "100 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Vertical"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Sand rejection"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     300,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "100 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 300 mm"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/sand-trap-louvers/submittals/stl-4.2-ultra-low-pressure-vertical-blade-sand-trap-louver.pdf",
+   "t": "STL 4.2 – Ultra Low Pressure Vertical Blade Sand Trap Louver"
+  },
+  {
+   "c": "STL 4.2-XT",
+   "s": "sand-trap-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Sand trap"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ],
+      [
+       "Extruded"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ],
+      [
+       "Extruded aluminium"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "100 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Vertical"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Sand rejection"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     300,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "100 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 300 mm"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/sand-trap-louvers/submittals/stl-4.2-xt-low-pressure-vertical-blade-sand-trap-louver.pdf",
+   "t": "STL 4.2–XT – Ultra Low Pressure Vertical Blade Sand Trap Louver"
+  },
+  {
+   "c": "XA-12.12",
+   "s": "acoustical-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Acoustical"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "300 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Airfoil"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Acoustic attenuation"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     900,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "300 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 900 mm"
+    ]
+   ],
+   "t": "XA-12.12 12 Inch Airfoil Blade Acoustical Louver"
+  },
+  {
+   "c": "XA-8.8",
+   "s": "acoustical-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Acoustical"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "200 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Airfoil"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Acoustic attenuation"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     600,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "200 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 600 mm"
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/acoustical-louvers/submittals/Acoustical%20Louver%20Model%20XA-8.8_Airfoil%20Blade%20Rev%2000.pdf",
+   "t": "XA-8.8” Acoustical Louver"
+  },
+  {
+   "c": "XA-D-24.12",
+   "s": "acoustical-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Acoustical"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "600 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Airfoil"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Double bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Acoustic attenuation"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     900,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "600 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 900 mm"
+    ]
+   ],
+   "t": "XA-D-24.12 24 Inch Airfoil Blade Double Bank Acoustical Louver"
+  },
+  {
+   "c": "XJ-12.44",
+   "s": "acoustical-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Acoustical"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "300 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "J-blade"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Acoustic attenuation"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     750,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "300 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 750 mm"
+    ]
+   ],
+   "t": "XJ-12.44 12 Inch J-Blade Acoustical Louver"
+  },
+  {
+   "c": "XJ-8.42",
+   "s": "acoustical-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Acoustical"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "200 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "J-blade"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Acoustic attenuation"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     450,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "200 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 450 mm"
+    ]
+   ],
+   "t": "XJ-8.42 8 Inch J-Blade Acoustical Louver"
+  },
+  {
+   "c": "XJ-8.44",
+   "s": "acoustical-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Acoustical"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "200 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "J-blade"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Single bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Acoustic attenuation"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     600,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "200 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 600 mm"
+    ]
+   ],
+   "t": "XJ-8.44 8 Inch J-Blade Acoustical Louver"
+  },
+  {
+   "c": "XJ-D-16.44",
+   "s": "acoustical-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Acoustical"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "400 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "J-blade"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Double bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Acoustic attenuation"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     600,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "400 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 600 mm"
+    ]
+   ],
+   "t": "XJ-D-16.44 16 Inch J-Blade Double Bank Acoustical Louver"
+  },
+  {
+   "c": "XJ-D-24.44",
+   "s": "acoustical-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Acoustical"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Formed aluminium"
+      ],
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Stainless steel 304L"
+      ],
+      [
+       "Stainless steel 316L"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "600 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "J-blade"
+      ]
+     ]
+    ],
+    [
+     [
+      "bank"
+     ],
+     [
+      [
+       "Double bank"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Acoustic attenuation"
+      ]
+     ]
+    ],
+    [
+     [
+      "finish"
+     ],
+     [
+      [
+       "Mill Finish"
+      ],
+      [
+       "PVDF"
+      ],
+      [
+       "Powder Coated"
+      ],
+      [
+       "Painted"
+      ]
+     ]
+    ],
+    [
+     [
+      "frame_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade_t"
+     ],
+     [
+      [
+       "1.2 mm"
+      ],
+      [
+       "1.5 mm"
+      ],
+      [
+       "2.0 mm"
+      ],
+      [
+       "3.0 mm"
+      ]
+     ]
+    ]
+   ],
+   "size": {
+    "w": [
+     300,
+     null
+    ],
+    "h": [
+     750,
+     null
+    ]
+   },
+   "sp": [
+    [
+     "Depth",
+     "600 mm"
+    ],
+    [
+     "Minimum size",
+     "300 × 750 mm"
+    ]
+   ],
+   "t": "XJ-D-24.44 24 Inch J-Blade Double Bank Acoustical Louver"
+  },
+  {
+   "c": "FL-D-2",
+   "s": "fixed-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "50 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "2\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/fl-d-2-2-inch-high-performance-fixed-louver.pdf",
+   "t": "FL-D-2 – 2” High Performance Fixed Louver"
+  },
+  {
+   "c": "FL-D-6.1",
+   "s": "fixed-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "150 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "6\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/fl-d-6.1-6-inch-high-performance-fixed-louver.pdf",
+   "t": "FL-D-6.1 – 6” High Performance Fixed Louver"
+  },
+  {
+   "c": "EL-4",
+   "s": "fixed-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "100 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "4\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/el-4-4-inch-fixed-louver.pdf",
+   "t": "EL-4 – 4” Fixed Louver"
+  },
+  {
+   "c": "SFL-4",
+   "s": "fixed-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "100 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "4\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-4-4-inch-fixed-steel-louver.pdf",
+   "t": "SFL-4 - 4” Fixed Steel Louver"
+  },
+  {
+   "c": "SFL-D-6",
+   "s": "fixed-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "150 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "6\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/fixed-louvers/submittals/sfl-d-6-6-inch-standard-or-drainable-steel-louver.pdf",
+   "t": "SFL-D-6 - 6” Standard or Drainable Steel Louver"
+  },
+  {
+   "c": "AFL-D-4",
+   "s": "adjustable-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Adjustable"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "100 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Adjustable"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "4\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/adjustable-louvers/submittals/afl-d-4-4-inch-high-performance-adjustable-louver.pdf",
+   "t": "AFL-D-4 – 4” High Performance Adjustable Louver"
+  },
+  {
+   "c": "AFL-D-6",
+   "s": "adjustable-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Adjustable"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "150 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Adjustable"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "6\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/adjustable-louvers/submittals/afl-d-6-6-inch-high-performance-adjustable-louver.pdf",
+   "t": "AFL-D-6 – 6” High Performance Adjustable Louver"
+  },
+  {
+   "c": "SAFL-4",
+   "s": "adjustable-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Adjustable"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "100 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Adjustable"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "4\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/adjustable-louvers/submittals/safl-4-4-inch-adjustable-steel-louver.pdf",
+   "t": "SAFL-4 – 4” Adjustable Steel Louver"
+  },
+  {
+   "c": "SAFL-6",
+   "s": "adjustable-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Adjustable"
+      ]
+     ]
+    ],
+    [
+     [
+      "cons"
+     ],
+     [
+      [
+       "Formed"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "150 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Adjustable"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "6\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/adjustable-louvers/submittals/safl-6-6-inch-adjustable-steel-louver.pdf",
+   "t": "SAFL-6 – 6” Adjustable Steel Louver"
+  },
+  {
+   "c": "CFL-D-4",
+   "s": "combination-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Combination"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "100 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed + adjustable"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "4\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/combination-louvers/submittals/cfl-d-4-4-inch-high-performance-combination-louver.pdf",
+   "t": "CFL-D-4 – 4” High Performance Combination Louver"
+  },
+  {
+   "c": "CFL-D-6",
+   "s": "combination-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Combination"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "150 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed + adjustable"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "6\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/combination-louvers/submittals/cfl-d-6-6-inch-high-performance-combination-louver.pdf",
+   "t": "CFL-D-6 – 6” High Performance Combination Louver"
+  },
+  {
+   "c": "RD-4",
+   "s": "wind-driven-rain-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Wind-driven rain"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "100 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Wind-driven rain"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "4\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/rd-4-4-inch-wind-driven-rain-lixed-louver.pdf",
+   "t": "RD-4 – 4” Wind Driven Rain Fixed Louver"
+  },
+  {
+   "c": "RD-8",
+   "s": "wind-driven-rain-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Wind-driven rain"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "200 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Vertical"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Wind-driven rain"
+      ],
+      [
+       "Sand rejection"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "8\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/rd-8-8-inch-vertical-blade-sand-or-rain-fixed-louver.pdf",
+   "t": "RD-8 – 8” Vertical Blade Sand/Rain Fixed Louver"
+  },
+  {
+   "c": "SED-4",
+   "s": "wind-driven-rain-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Wind-driven rain"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "100 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "4\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/sed-4-4-inch-high-performance-fixed-louver.pdf",
+   "t": "SED-4 – 4” High Performance Fixed Louver"
+  },
+  {
+   "c": "XSD-130",
+   "s": "wind-driven-rain-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Wind-driven rain"
+      ]
+     ]
+    ],
+    [
+     [
+      "depth"
+     ],
+     [
+      [
+       "125 mm"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Sight proof"
+      ]
+     ]
+    ]
+   ],
+   "sp": [
+    [
+     "Depth",
+     "5\""
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/xsd-130-5-inch-high-performance-sight-proof-fixed-louver.pdf",
+   "t": "XSD-130 – 5” High Performance Sight Proof Fixed Louver"
+  },
+  {
+   "c": "D-HV-4",
+   "s": "wind-driven-rain-louvers",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Wind-driven rain"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Fixed"
+      ]
+     ]
+    ],
+    [
+     [
+      "perf"
+     ],
+     [
+      [
+       "Snow resistance"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/louvers/wind-driven-rain-louvers/submittals/d-hv-4-high-performance-fixed-louver-with-snow-resistance.pdf",
+   "t": "D-HV-4 - High Performance Fixed Louver with Snow Resistance"
+  }
+ ],
+ "src": [
+  "CVS Product Selection Tool louver catalogue (16 models: depth, materials, thicknesses, blade, bank, min size, water penetration)",
+  "Submittal titles for FL-D, EL-4, SFL-4, SFL-D-6, AFL-D, SAFL, CFL-D, RD, SED, XSD, D-HV"
+ ],
+ "gaps": [
+  "Free area, pressure drop and AMCA performance curves (the reference tool computes these server-side)",
+  "Materials, thicknesses and minimum sizes for adjustable, combination and wind-driven rain louvers"
+ ]
+}

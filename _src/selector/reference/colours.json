@@ -1,0 +1,124 @@
+{
+ "colours": [
+  {
+   "code": "RAL 9016",
+   "name": "Traffic White",
+   "preview_hex": "#F1F0EA"
+  },
+  {
+   "code": "RAL 9010",
+   "name": "Pure White",
+   "preview_hex": "#F1ECE1"
+  },
+  {
+   "code": "RAL 9003",
+   "name": "Signal White",
+   "preview_hex": "#F4F4F4"
+  },
+  {
+   "code": "RAL 9001",
+   "name": "Cream",
+   "preview_hex": "#E9E0D2"
+  },
+  {
+   "code": "RAL 1013",
+   "name": "Oyster White",
+   "preview_hex": "#E3D9C6"
+  },
+  {
+   "code": "RAL 1015",
+   "name": "Light Ivory",
+   "preview_hex": "#E6D2B5"
+  },
+  {
+   "code": "RAL 1019",
+   "name": "Grey Beige",
+   "preview_hex": "#A48F7A"
+  },
+  {
+   "code": "RAL 1014",
+   "name": "Ivory",
+   "preview_hex": "#DDC49A"
+  },
+  {
+   "code": "RAL 7035",
+   "name": "Light Grey",
+   "preview_hex": "#CBD0CC"
+  },
+  {
+   "code": "RAL 7040",
+   "name": "Window Grey",
+   "preview_hex": "#9DA3A6"
+  },
+  {
+   "code": "RAL 7037",
+   "name": "Dusty Grey",
+   "preview_hex": "#7C7F7E"
+  },
+  {
+   "code": "RAL 7016",
+   "name": "Anthracite Grey",
+   "preview_hex": "#383E42"
+  },
+  {
+   "code": "RAL 7024",
+   "name": "Graphite Grey",
+   "preview_hex": "#45494E"
+  },
+  {
+   "code": "RAL 9005",
+   "name": "Jet Black",
+   "preview_hex": "#17191A"
+  },
+  {
+   "code": "RAL 8017",
+   "name": "Chocolate Brown",
+   "preview_hex": "#45302B"
+  },
+  {
+   "code": "RAL 8019",
+   "name": "Grey Brown",
+   "preview_hex": "#403A3A"
+  },
+  {
+   "code": "RAL 8028",
+   "name": "Terra Brown",
+   "preview_hex": "#513A2A"
+  },
+  {
+   "code": "RAL 9006",
+   "name": "White Aluminium",
+   "preview_hex": "#A5A5A5"
+  },
+  {
+   "code": "RAL 9007",
+   "name": "Grey Aluminium",
+   "preview_hex": "#8F8F8F"
+  },
+  {
+   "code": "RAL 6005",
+   "name": "Moss Green",
+   "preview_hex": "#2F4538"
+  },
+  {
+   "code": "RAL 6009",
+   "name": "Fir Green",
+   "preview_hex": "#27352A"
+  },
+  {
+   "code": "RAL 5010",
+   "name": "Gentian Blue",
+   "preview_hex": "#174570"
+  },
+  {
+   "code": "RAL 3003",
+   "name": "Ruby Red",
+   "preview_hex": "#861A22"
+  },
+  {
+   "code": "RAL 3016",
+   "name": "Coral Red",
+   "preview_hex": "#A53C30"
+  }
+ ]
+}

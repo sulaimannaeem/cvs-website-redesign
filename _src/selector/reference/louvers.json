@@ -1,0 +1,872 @@
+{
+ "models": [
+  {
+   "code": "EL-2",
+   "name": "2” Fixed Louver",
+   "depth_mm": 50,
+   "family": "fixed",
+   "has_acoustics": false,
+   "water_penetration_mps": null,
+   "logo": "air",
+   "subcategory": "EL",
+   "frame_thicknesses": [
+    "2.00"
+   ],
+   "blade_thicknesses": [
+    "1.50",
+    "2.00"
+   ],
+   "types": [
+    "extruded"
+   ],
+   "blade_type": "Fixed Louver",
+   "blade_family": "Fixed Blade",
+   "bank": "Single bank",
+   "image_family": "sfl",
+   "min_width_mm": 300,
+   "min_height_mm": 300,
+   "revision": "EL2-2026-11-01"
+  },
+  {
+   "code": "EL-6",
+   "name": "6” Deep “J” Blade Fixed Louver",
+   "depth_mm": 150,
+   "family": "fixed",
+   "has_acoustics": false,
+   "water_penetration_mps": null,
+   "logo": "air",
+   "subcategory": "EL",
+   "frame_thicknesses": [
+    "2.00"
+   ],
+   "blade_thicknesses": [
+    "1.50",
+    "2.00"
+   ],
+   "types": [
+    "extruded"
+   ],
+   "blade_type": "Fixed Louver",
+   "blade_family": "Fixed Blade",
+   "bank": "Single bank",
+   "image_family": "sfl",
+   "min_width_mm": 300,
+   "min_height_mm": 300,
+   "revision": "EL6-2026-11-01"
+  },
+  {
+   "code": "FLD-4",
+   "name": "4” High Performance Drainable Blade Fixed Louver",
+   "depth_mm": 100,
+   "family": "fixed",
+   "has_acoustics": false,
+   "water_penetration_mps": 5.42696,
+   "logo": "water_air",
+   "subcategory": "FLD",
+   "frame_thicknesses": [
+    "2.00"
+   ],
+   "blade_thicknesses": [
+    "1.50",
+    "2.00"
+   ],
+   "types": [
+    "extruded"
+   ],
+   "blade_type": "Drainable Fixed Louver",
+   "blade_family": "Drainable Fixed Blade",
+   "bank": "Single bank",
+   "image_family": "fl_d",
+   "min_width_mm": 300,
+   "min_height_mm": 300,
+   "revision": "FLD4-2026-11-01"
+  },
+  {
+   "code": "SFL-2",
+   "name": "2” Fixed Steel Louver",
+   "depth_mm": 50,
+   "family": "fixed",
+   "has_acoustics": false,
+   "water_penetration_mps": null,
+   "logo": "air",
+   "subcategory": "SFL",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed"
+   ],
+   "blade_type": "Fixed Louver",
+   "blade_family": "Fixed Blade",
+   "bank": "Single bank",
+   "image_family": "sfl",
+   "min_width_mm": 300,
+   "min_height_mm": 300,
+   "revision": "SFL2-2026-11-01"
+  },
+  {
+   "code": "SFL-6",
+   "name": "6” Fixed Steel Louver",
+   "depth_mm": 150,
+   "family": "fixed",
+   "has_acoustics": false,
+   "water_penetration_mps": null,
+   "logo": "air",
+   "subcategory": "SFL",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed"
+   ],
+   "blade_type": "Fixed Louver",
+   "blade_family": "Fixed Blade",
+   "bank": "Single bank",
+   "image_family": "sfl",
+   "min_width_mm": 300,
+   "min_height_mm": 300,
+   "revision": "SFL6-2026-11-01"
+  },
+  {
+   "code": "SFL-D-4",
+   "name": "4” Steel Drainable Blade Fixed Louver",
+   "depth_mm": 100,
+   "family": "fixed",
+   "has_acoustics": false,
+   "water_penetration_mps": 6.12394,
+   "logo": "water_air",
+   "subcategory": "SFLD",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed"
+   ],
+   "blade_type": "Drainable Fixed Louver",
+   "blade_family": "Drainable Fixed Blade",
+   "bank": "Single bank",
+   "image_family": "sfl_d",
+   "min_width_mm": 300,
+   "min_height_mm": 300,
+   "revision": "SFLD4-2026-11-01"
+  },
+  {
+   "code": "STL 4.2",
+   "name": "CVS Sand Trap Louver STL 4.2",
+   "depth_mm": 100,
+   "family": "trap",
+   "has_acoustics": false,
+   "water_penetration_mps": null,
+   "logo": "sand_trap",
+   "subcategory": "STL",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed",
+    "extruded"
+   ],
+   "blade_type": "Sand Trap Louver",
+   "blade_family": "Fixed Blade",
+   "bank": "Single bank",
+   "image_family": "stl",
+   "min_width_mm": 300,
+   "min_height_mm": 300,
+   "revision": "STL4.2-2026-11-24"
+  },
+  {
+   "code": "STL 4.2-XT",
+   "name": "CVS Sand Trap Louver STL 4.2-XT",
+   "depth_mm": 100,
+   "family": "trap",
+   "has_acoustics": false,
+   "water_penetration_mps": null,
+   "logo": "sand_trap",
+   "subcategory": "STL",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed",
+    "extruded"
+   ],
+   "blade_type": "Sand Trap Louver",
+   "blade_family": "Fixed Blade",
+   "bank": "Single bank",
+   "image_family": "stl_xt",
+   "min_width_mm": 300,
+   "min_height_mm": 300,
+   "revision": "STL4.2XT-2026-11-24"
+  },
+  {
+   "code": "XA-12.12",
+   "name": "XA-12.12 12 Inch Airfoil Blade Acoustical Louver",
+   "depth_mm": 300,
+   "family": "acoustical",
+   "has_acoustics": true,
+   "water_penetration_mps": null,
+   "logo": "sound_air",
+   "subcategory": "AXL",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed"
+   ],
+   "blade_type": "Airfoil Blade",
+   "blade_family": "Airfoil Blade",
+   "bank": "Single bank",
+   "image_family": "airfoil",
+   "min_width_mm": 300,
+   "min_height_mm": 900,
+   "revision": "XA1212-2026-10-19"
+  },
+  {
+   "code": "XA-8.8",
+   "name": "XA-8.8 8 Inch Airfoil Blade Acoustical Louver",
+   "depth_mm": 200,
+   "family": "acoustical",
+   "has_acoustics": true,
+   "water_penetration_mps": null,
+   "logo": "sound_air",
+   "subcategory": "AXL",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed"
+   ],
+   "blade_type": "Airfoil Blade",
+   "blade_family": "Airfoil Blade",
+   "bank": "Single bank",
+   "image_family": "airfoil",
+   "min_width_mm": 300,
+   "min_height_mm": 600,
+   "revision": "XA88-2026-10-19"
+  },
+  {
+   "code": "XA-D-24.12",
+   "name": "XA-D-24.12 24 Inch Airfoil Blade Double Bank Acoustical Louver",
+   "depth_mm": 600,
+   "family": "acoustical",
+   "has_acoustics": true,
+   "water_penetration_mps": null,
+   "logo": "sound_air",
+   "subcategory": "AXL",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed"
+   ],
+   "blade_type": "Airfoil Blade - Double Bank",
+   "blade_family": "Airfoil Blade",
+   "bank": "Double bank",
+   "image_family": "airfoil_double",
+   "min_width_mm": 300,
+   "min_height_mm": 900,
+   "revision": "XAD2412-2026-10-19"
+  },
+  {
+   "code": "XJ-12.44",
+   "name": "XJ-12.44 12 Inch J-Blade Acoustical Louver",
+   "depth_mm": 300,
+   "family": "acoustical",
+   "has_acoustics": true,
+   "water_penetration_mps": null,
+   "logo": "sound_air",
+   "subcategory": "AXL",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed"
+   ],
+   "blade_type": "J Blade",
+   "blade_family": "J Blade",
+   "bank": "Single bank",
+   "image_family": "j",
+   "min_width_mm": 300,
+   "min_height_mm": 750,
+   "revision": "XJ1244-2026-10-19"
+  },
+  {
+   "code": "XJ-8.42",
+   "name": "XJ-8.42 8 Inch J-Blade Acoustical Louver",
+   "depth_mm": 200,
+   "family": "acoustical",
+   "has_acoustics": true,
+   "water_penetration_mps": null,
+   "logo": "sound_air",
+   "subcategory": "AXL",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed"
+   ],
+   "blade_type": "J Blade",
+   "blade_family": "J Blade",
+   "bank": "Single bank",
+   "image_family": "j",
+   "min_width_mm": 300,
+   "min_height_mm": 450,
+   "revision": "XJ842-2026-10-12"
+  },
+  {
+   "code": "XJ-8.44",
+   "name": "XJ-8.44 8 Inch J-Blade Acoustical Louver",
+   "depth_mm": 200,
+   "family": "acoustical",
+   "has_acoustics": true,
+   "water_penetration_mps": null,
+   "logo": "sound_air",
+   "subcategory": "AXL",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed"
+   ],
+   "blade_type": "J Blade",
+   "blade_family": "J Blade",
+   "bank": "Single bank",
+   "image_family": "j",
+   "min_width_mm": 300,
+   "min_height_mm": 600,
+   "revision": "XJ844-2026-10-19"
+  },
+  {
+   "code": "XJ-D-16.44",
+   "name": "XJ-D-16.44 16 Inch J-Blade Double Bank Acoustical Louver",
+   "depth_mm": 400,
+   "family": "acoustical",
+   "has_acoustics": true,
+   "water_penetration_mps": null,
+   "logo": "sound_air",
+   "subcategory": "AXL",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed"
+   ],
+   "blade_type": "J Blade - Double Bank",
+   "blade_family": "J Blade",
+   "bank": "Double bank",
+   "image_family": "j_double",
+   "min_width_mm": 300,
+   "min_height_mm": 600,
+   "revision": "XJD1644-2026-10-19"
+  },
+  {
+   "code": "XJ-D-24.44",
+   "name": "XJ-D-24.44 24 Inch J-Blade Double Bank Acoustical Louver",
+   "depth_mm": 600,
+   "family": "acoustical",
+   "has_acoustics": true,
+   "water_penetration_mps": null,
+   "logo": "sound_air",
+   "subcategory": "AXL",
+   "frame_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "blade_thicknesses": [
+    "1.20",
+    "1.50",
+    "2.00",
+    "3.00"
+   ],
+   "types": [
+    "formed"
+   ],
+   "blade_type": "J Blade - Double Bank",
+   "blade_family": "J Blade",
+   "bank": "Double bank",
+   "image_family": "j_double",
+   "min_width_mm": 300,
+   "min_height_mm": 750,
+   "revision": "XJD2444-2026-10-19"
+  }
+ ],
+ "planned_models": [
+  "XJ-8.42",
+  "XJ-8.44",
+  "XJ-12.44",
+  "XJ-D-16.44",
+  "XJ-D-24.44",
+  "XA-8.8",
+  "XA-12.12",
+  "XA-D-24.12"
+ ],
+ "products": {
+  "subcategories": [
+   {
+    "id": "EL",
+    "label": "Extruded Louvers",
+    "family": "fixed"
+   },
+   {
+    "id": "SFL",
+    "label": "Standard Formed Louvers",
+    "family": "fixed"
+   },
+   {
+    "id": "SFLD",
+    "label": "Standard Formed Drainable Louvers",
+    "family": "fixed"
+   },
+   {
+    "id": "FLD",
+    "label": "Fixed Drainable Louvers",
+    "family": "fixed"
+   },
+   {
+    "id": "STL",
+    "label": "Sand Trap Louvers",
+    "family": "trap"
+   },
+   {
+    "id": "AXL",
+    "label": "Acoustic Louvers",
+    "family": "acoustical"
+   }
+  ],
+  "frame_thicknesses": [
+   "1.20",
+   "1.50",
+   "2.00",
+   "3.00"
+  ],
+  "louvers": [
+   {
+    "id": "fixed",
+    "label": "Fixed Louvers",
+    "available": true,
+    "formed": true,
+    "extruded": true
+   },
+   {
+    "id": "trap",
+    "label": "Sand Trap Louvers",
+    "available": true,
+    "formed": true,
+    "extruded": true
+   },
+   {
+    "id": "acoustical",
+    "label": "Acoustical Louvers",
+    "available": true,
+    "formed": true,
+    "extruded": false
+   },
+   {
+    "id": "rain",
+    "label": "Wind-driven Rain Louvers",
+    "available": false,
+    "formed": true,
+    "extruded": false
+   },
+   {
+    "id": "combination",
+    "label": "Combination Louvers",
+    "available": false,
+    "formed": true,
+    "extruded": false
+   },
+   {
+    "id": "adjustable",
+    "label": "Adjustable Louvers",
+    "available": false,
+    "formed": true,
+    "extruded": false
+   }
+  ],
+  "dampers": [
+   {
+    "id": "commercial",
+    "label": "Commercial Control Dampers",
+    "types": [
+     {
+      "id": "vcd",
+      "label": "Volume Control Dampers",
+      "section": "",
+      "available": true
+     },
+     {
+      "id": "nrd",
+      "label": "Backdraft Dampers",
+      "section": "",
+      "available": true
+     },
+     {
+      "id": "prd",
+      "label": "Pressure Relief Dampers",
+      "section": "",
+      "available": true
+     }
+    ]
+   },
+   {
+    "id": "life_safety",
+    "label": "Life Safety Dampers",
+    "types": [
+     {
+      "id": "fire_static",
+      "label": "Curtain Fire Damper Static",
+      "section": "",
+      "available": true
+     },
+     {
+      "id": "fire_dynamic",
+      "label": "Curtain Fire Damper Dynamic",
+      "section": "",
+      "available": true
+     },
+     {
+      "id": "multiblade_fd",
+      "label": "Multiblade Fire Damper",
+      "section": "",
+      "available": true
+     },
+     {
+      "id": "motorized_fd",
+      "label": "Motorized Fire Damper",
+      "section": "",
+      "available": true
+     },
+     {
+      "id": "mfsd",
+      "label": "Combination of Fire / Smoke Damper",
+      "section": "",
+      "available": true
+     },
+     {
+      "id": "smoke",
+      "label": "Smoke Damper",
+      "section": "",
+      "available": true
+     }
+    ]
+   }
+  ]
+ },
+ "materials": [
+  {
+   "name": "Aluminium",
+   "type": "formed",
+   "formed_aluminium": true
+  },
+  {
+   "name": "GI",
+   "type": "formed",
+   "formed_aluminium": false
+  },
+  {
+   "name": "SS304L",
+   "type": "formed",
+   "formed_aluminium": false
+  },
+  {
+   "name": "SS316L",
+   "type": "formed",
+   "formed_aluminium": false
+  },
+  {
+   "name": "EAL",
+   "type": "extruded",
+   "formed_aluminium": false
+  }
+ ],
+ "finishes": [
+  {
+   "name": "Mill Finish",
+   "uses_ral": false
+  },
+  {
+   "name": "PVDF",
+   "uses_ral": true
+  },
+  {
+   "name": "Powder Coated",
+   "uses_ral": true
+  },
+  {
+   "name": "Painted",
+   "uses_ral": true
+  }
+ ],
+ "banks": [
+  "Single bank",
+  "Double bank"
+ ],
+ "optional": [
+  {
+   "key": "bird_screen",
+   "label": "Bird screen",
+   "options": [
+    "1/4 Inx1/4 Inx0.80mm",
+    "3/8 Inx3/8 Inx0.80mm",
+    "3/8 Inx3/8 Inx1.00mm",
+    "1/2 Inx1/2 Inx1.00mm",
+    "1/2 Inx1/2 Inx1.20mm",
+    "1/2 Inx1/2 Inx1.50mm",
+    "1 Inx1 Inx1.00mm",
+    "1 Inx1 Inx1.50mm"
+   ]
+  },
+  {
+   "key": "extended_sill",
+   "label": "Extended sill",
+   "options": [
+    "No",
+    "Yes"
+   ]
+  },
+  {
+   "key": "aluminium_filter",
+   "label": "Aluminium filter",
+   "options": [
+    "15mm",
+    "25mm",
+    "50mm"
+   ]
+  },
+  {
+   "key": "external_sleeve",
+   "label": "External sleeve",
+   "options": [
+    "No",
+    "Yes"
+   ]
+  },
+  {
+   "key": "sleeve_thickness",
+   "label": "Sleeve thickness",
+   "options": [
+    "1.20 mm",
+    "1.50 mm",
+    "2.00 mm",
+    "3.00 mm"
+   ]
+  },
+  {
+   "key": "sleeve_length",
+   "label": "Sleeve length",
+   "options": [
+    "10 Inch 254mm",
+    "12 Inch 306mm",
+    "14 Inch 355mm",
+    "16 Inch 406mm",
+    "18 Inch 457mm",
+    "20 Inch 508mm",
+    "22 Inch 559mm",
+    "24 Inch 610mm",
+    "26 Inch 660mm",
+    "28 Inch 711mm",
+    "30 Inch 762mm",
+    "32 Inch 813mm",
+    "34 Inch 864mm",
+    "36 Inch 914mm",
+    "38 Inch 965mm",
+    "40 Inch 1016mm"
+   ]
+  },
+  {
+   "key": "flange_size",
+   "label": "Flange size",
+   "options": [
+    "20 mm",
+    "30 mm",
+    "40 mm"
+   ]
+  },
+  {
+   "key": "angle_size",
+   "label": "Angle size",
+   "options": [
+    "40x40x1.5mm",
+    "30x30x3mm",
+    "40x40x4mm",
+    "50x50x5mm"
+   ]
+  }
+ ],
+ "louver_defaults": {
+  "all": {
+   "formed": {
+    "material": "GI",
+    "frame_thickness": 1.2,
+    "blade_thickness": 1.2,
+    "max_depth_mm": 600,
+    "blade_type": "",
+    "bank_type": ""
+   },
+   "extruded": {
+    "material": "EAL",
+    "frame_thickness": 2,
+    "blade_thickness": 1.5,
+    "max_depth_mm": 150,
+    "blade_type": "",
+    "bank_type": ""
+   }
+  },
+  "fixed": {
+   "formed": {
+    "material": "GI",
+    "frame_thickness": 1.2,
+    "blade_thickness": 1.2,
+    "max_depth_mm": 100,
+    "blade_type": "Fixed Blade",
+    "bank_type": ""
+   },
+   "extruded": {
+    "material": "EAL",
+    "frame_thickness": 2,
+    "blade_thickness": 1.5,
+    "max_depth_mm": 100,
+    "blade_type": "Fixed Blade",
+    "bank_type": ""
+   }
+  },
+  "trap": {
+   "formed": {
+    "material": "GI",
+    "frame_thickness": 1.2,
+    "blade_thickness": 1.2,
+    "max_depth_mm": 100,
+    "blade_type": "Fixed Blade",
+    "bank_type": ""
+   },
+   "extruded": {
+    "material": "EAL",
+    "frame_thickness": 2,
+    "blade_thickness": 1.5,
+    "max_depth_mm": 100,
+    "blade_type": "Fixed Blade",
+    "bank_type": ""
+   }
+  },
+  "acoustical": {
+   "formed": {
+    "material": "GI",
+    "frame_thickness": 1.2,
+    "blade_thickness": 1.2,
+    "max_depth_mm": 600,
+    "blade_type": "J Blade",
+    "bank_type": "Single bank"
+   }
+  }
+ }
+}

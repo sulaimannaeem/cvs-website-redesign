@@ -1,0 +1,1161 @@
+{
+ "id": "fans",
+ "name": "Fans",
+ "line": "NOVENCO axial, smoke, centrifugal, jet and ATEX/EX fans",
+ "img": "/assets/img/cut/Axial-Fans.webp",
+ "slugs": [
+  "atex-ex",
+  "axial-fans",
+  "car-park-jet-fans",
+  "centrifugal-fans",
+  "smoke-fans",
+  "tunnel-ventilation-fans"
+ ],
+ "steps": [
+  {
+   "k": "app",
+   "label": "Application",
+   "kind": "opt",
+   "opts": [
+    "General ventilation",
+    "Smoke extraction",
+    "Car park",
+    "Tunnel",
+    "Industrial / corrosive",
+    "Hazardous area (ATEX / EX)"
+   ],
+   "hint": "NOVENCO smoke fans are tested to EN 12101-3 for high-temperature emergency operation."
+  },
+  {
+   "k": "type",
+   "label": "Fan type",
+   "kind": "opt",
+   "opts": [
+    "Axial",
+    "Centrifugal",
+    "Jet fan"
+   ]
+  },
+  {
+   "k": "range",
+   "label": "Fan range",
+   "kind": "opt",
+   "opts": [
+    "ZerAx",
+    "NovAx",
+    "Centrifugal",
+    "Jet fan"
+   ]
+  },
+  {
+   "k": "atex",
+   "label": "Explosion protection",
+   "kind": "opt",
+   "opts": [
+    "ATEX",
+    "EX"
+   ]
+  },
+  {
+   "k": "vsd",
+   "label": "Variable speed drive",
+   "kind": "opt",
+   "opts": [
+    "Yes"
+   ],
+   "adv": true
+  }
+ ],
+ "items": [
+  {
+   "c": "ZerAx AZL",
+   "s": "axial-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "General ventilation"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Axial"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "ZerAx"
+      ]
+     ]
+    ],
+    [
+     [
+      "vsd"
+     ],
+     [
+      [
+       "Yes"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/axial-fans/catalogues/axial-flow-fans-zerax-azl.pdf",
+   "t": "Axial Flow Fans ZerAx AZL"
+  },
+  {
+   "c": "ZerAx AZN / AZW",
+   "s": "axial-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "General ventilation"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Axial"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "ZerAx"
+      ]
+     ]
+    ],
+    [
+     [
+      "vsd"
+     ],
+     [
+      [
+       "Yes"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/axial-fans/catalogues/axial-flow-fans-zerax-azn-azw.pdf",
+   "t": "Axial Flow Fans ZerAx AZN-AZW"
+  },
+  {
+   "c": "NovAx ACN / ACW",
+   "s": "axial-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "General ventilation"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Axial"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "NovAx"
+      ]
+     ]
+    ],
+    [
+     [
+      "vsd"
+     ],
+     [
+      [
+       "Yes"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/axial-fans/catalogues/axial-flow-fans-novax-acn-acw.pdf",
+   "t": "Axial Flow Fans NovAx ACN-ACW"
+  },
+  {
+   "c": "NovAx ACP / ACG",
+   "s": "axial-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "General ventilation"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Axial"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "NovAx"
+      ]
+     ]
+    ],
+    [
+     [
+      "vsd"
+     ],
+     [
+      [
+       "Yes"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/axial-fans/catalogues/axial-flow-fans-novax-acp-acg.pdf",
+   "t": "Axial Flow Fans NovAx ACP-ACG"
+  },
+  {
+   "c": "NovAx ARN",
+   "s": "axial-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "General ventilation"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Axial"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "NovAx"
+      ]
+     ]
+    ],
+    [
+     [
+      "vsd"
+     ],
+     [
+      [
+       "Yes"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/axial-fans/catalogues/axial-flow-fans-novax-arn.pdf",
+   "t": "Axial Flow Fans NovAx ARN"
+  },
+  {
+   "c": "ZerAx AZL (smoke)",
+   "s": "smoke-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Smoke extraction"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Axial"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "ZerAx"
+      ]
+     ]
+    ],
+    [
+     [
+      "vsd"
+     ],
+     [
+      [
+       "Yes"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/smoke-fans/catalogues/smoke-fans-zerax-azl.pdf",
+   "t": "Smoke Fans ZerAx AZL"
+  },
+  {
+   "c": "ZerAx AZN (smoke)",
+   "s": "smoke-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Smoke extraction"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Axial"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "ZerAx"
+      ]
+     ]
+    ],
+    [
+     [
+      "vsd"
+     ],
+     [
+      [
+       "Yes"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/smoke-fans/catalogues/smoke-fans-zerax-azn.pdf",
+   "t": "Smoke Fans ZerAx AZN"
+  },
+  {
+   "c": "NovAx ACN (smoke)",
+   "s": "smoke-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Smoke extraction"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Axial"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "NovAx"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/smoke-fans/catalogues/smoke-fans-novax-acn.pdf",
+   "t": "Smoke Fans NovAx ACN"
+  },
+  {
+   "c": "NovAx ACP / ACG (smoke)",
+   "s": "smoke-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Smoke extraction"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Axial"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "NovAx"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/smoke-fans/catalogues/smoke-fans-novax-acp-acg.pdf",
+   "t": "Smoke Fans NovAx ACP-ACG"
+  },
+  {
+   "c": "NovAx ARN (smoke)",
+   "s": "smoke-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Smoke extraction"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Axial"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "NovAx"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/smoke-fans/catalogues/smoke-fans-novax-arn.pdf",
+   "t": "Smoke Fans NovAx ARN"
+  },
+  {
+   "c": "CAL",
+   "s": "centrifugal-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial / corrosive"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Centrifugal"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Centrifugal"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/centrifugal-fans/catalogues/centrifugal-fans-cal.pdf",
+   "t": "Centrifugal Fans CAL"
+  },
+  {
+   "c": "CNA / CNB",
+   "s": "centrifugal-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial / corrosive"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Centrifugal"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Centrifugal"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/centrifugal-fans/catalogues/centrifugal-fans-cna-cnb.pdf",
+   "t": "Centrifugal Fans CNA-CNB"
+  },
+  {
+   "c": "CND / CNF",
+   "s": "centrifugal-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial / corrosive"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Centrifugal"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Centrifugal"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/centrifugal-fans/catalogues/centrifugal-fans-cnd-cnf.pdf",
+   "t": "Centrifugal Fans CND-CNF"
+  },
+  {
+   "c": "AUZ / ARP",
+   "s": "car-park-jet-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Car park"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/car-park-jet-fans/catalogues/jet-fans-auz-arp.pdf",
+   "t": "Jet Fans AUZ-ARP"
+  },
+  {
+   "c": "AUT / ART",
+   "s": "car-park-jet-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Car park"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/car-park-jet-fans/catalogues/jet-fans-aut-art.pdf",
+   "t": "Jet Fans AUT-ART"
+  },
+  {
+   "c": "AUO / ARO",
+   "s": "car-park-jet-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Car park"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/car-park-jet-fans/catalogues/jet-fans-auo-aro.pdf",
+   "t": "Jet Fans AUO-ARO"
+  },
+  {
+   "c": "AZT",
+   "s": "car-park-jet-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Car park"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/car-park-jet-fans/catalogues/jet-fans-azt.pdf",
+   "t": "Jet Fans AZT"
+  },
+  {
+   "c": "CGF",
+   "s": "car-park-jet-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Car park"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/car-park-jet-fans/catalogues/jet-fans-cgf.pdf",
+   "t": "Jet Fans CGF"
+  },
+  {
+   "c": "ARC / AUC",
+   "s": "tunnel-ventilation-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/tunnel-ventilation-fans/catalogues/jet-fans-arc-auc.pdf",
+   "t": "Jet Fans ARC-AUC"
+  },
+  {
+   "c": "ARR / AUR",
+   "s": "tunnel-ventilation-fans",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Jet fan"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/tunnel-ventilation-fans/catalogues/jet-fans-arr-aur.pdf",
+   "t": "Jet Fans ARR-AUR"
+  },
+  {
+   "c": "ZerAx AZN / AZW ATEX",
+   "s": "atex-ex",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Hazardous area (ATEX / EX)"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Axial"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "ZerAx"
+      ]
+     ]
+    ],
+    [
+     [
+      "atex"
+     ],
+     [
+      [
+       "ATEX"
+      ],
+      [
+       "EX"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/axial-flow-fans-zerax-azn-azw-atex-and-ex.pdf",
+   "t": "Axial Flow Fans ZerAx AZN-AZW ATEX and EX"
+  },
+  {
+   "c": "NovAx ACN / ACW ATEX",
+   "s": "atex-ex",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Hazardous area (ATEX / EX)"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Axial"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "NovAx"
+      ]
+     ]
+    ],
+    [
+     [
+      "atex"
+     ],
+     [
+      [
+       "ATEX"
+      ],
+      [
+       "EX"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/axial-flow-fans-novax-acn-acw-atex-and-ex.pdf",
+   "t": "Axial Flow Fans NovAx ACN-ACW ATEX and EX"
+  },
+  {
+   "c": "CAL ATEX",
+   "s": "atex-ex",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Hazardous area (ATEX / EX)"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Centrifugal"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Centrifugal"
+      ]
+     ]
+    ],
+    [
+     [
+      "atex"
+     ],
+     [
+      [
+       "ATEX"
+      ],
+      [
+       "EX"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/centrifugal-fans-cal-atex-and-ex.pdf",
+   "t": "Centrifugal Fans CAL ATEX and EX"
+  },
+  {
+   "c": "CNA / CNB EX",
+   "s": "atex-ex",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Hazardous area (ATEX / EX)"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Centrifugal"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Centrifugal"
+      ]
+     ]
+    ],
+    [
+     [
+      "atex"
+     ],
+     [
+      [
+       "EX"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/centrifugal-fans-cna-cnb-ex.pdf",
+   "t": "Centrifugal Fans CNA-CNB EX"
+  },
+  {
+   "c": "CND / CNF ATEX",
+   "s": "atex-ex",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Hazardous area (ATEX / EX)"
+      ]
+     ]
+    ],
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Centrifugal"
+      ]
+     ]
+    ],
+    [
+     [
+      "range"
+     ],
+     [
+      [
+       "Centrifugal"
+      ]
+     ]
+    ],
+    [
+     [
+      "atex"
+     ],
+     [
+      [
+       "ATEX"
+      ],
+      [
+       "EX"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/fans/atex-ex/catalogues/centrifugal-fans-cnd-cnf-atex-and-ex.pdf",
+   "t": "Centrifugal Fans CND-CNF ATEX and EX"
+  }
+ ],
+ "src": [
+  "NOVENCO catalogue titles on the fan pages",
+  "Fan page descriptions (applications, VSD operation, EN 12101-3)"
+ ],
+ "gaps": [
+  "Diameters, airflow, pressure and temperature classes per series (NOVENCO catalogues)",
+  "Which jet fan series are unidirectional vs reversible"
+ ]
+}

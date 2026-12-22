@@ -1,0 +1,964 @@
+{
+ "id": "industrial",
+ "name": "Industrial & tunnel dampers",
+ "line": "Heavy-duty airfoil and round-blade dampers for severe duty",
+ "img": "/assets/img/cut/Industrial-Dampers-1.webp",
+ "slugs": [
+  "industrial-dampers",
+  "tunnel-dampers"
+ ],
+ "steps": [
+  {
+   "k": "app",
+   "label": "Application",
+   "kind": "opt",
+   "opts": [
+    "Industrial",
+    "Tunnel"
+   ],
+   "hint": "Severe-duty dampers with heavy-duty flanged frames for infrastructure and tunnel ventilation."
+  },
+  {
+   "k": "func",
+   "label": "Function",
+   "kind": "opt",
+   "opts": [
+    "Control",
+    "Isolation"
+   ]
+  },
+  {
+   "k": "blade",
+   "label": "Blade type",
+   "kind": "opt",
+   "opts": [
+    "Airfoil",
+    "Round"
+   ]
+  },
+  {
+   "k": "blades_op",
+   "label": "Blade operation",
+   "kind": "opt",
+   "opts": [
+    "Opposed",
+    "Parallel"
+   ]
+  },
+  {
+   "k": "series",
+   "label": "Series",
+   "kind": "opt",
+   "opts": [
+    "NAH",
+    "HD-292",
+    "HD-392",
+    "HD-492"
+   ]
+  },
+  {
+   "k": "mat",
+   "label": "Material",
+   "kind": "opt",
+   "opts": [
+    "Galvanised steel",
+    "Mild steel",
+    "Stainless steel"
+   ],
+   "adv": true
+  }
+ ],
+ "items": [
+  {
+   "c": "NAH-720-1",
+   "s": "industrial-dampers",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial"
+      ],
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Airfoil"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Opposed"
+      ]
+     ]
+    ],
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Control"
+      ]
+     ]
+    ],
+    [
+     [
+      "series"
+     ],
+     [
+      [
+       "NAH"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-720-1-airfoil-blades-opposed-industrial-control-damper.pdf",
+   "t": "NAH-720-1 – Airfoil Blades, Opposed, Industrial Control Damper"
+  },
+  {
+   "c": "NAH-721-1",
+   "s": "industrial-dampers",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial"
+      ],
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Airfoil"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Parallel"
+      ]
+     ]
+    ],
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Control"
+      ]
+     ]
+    ],
+    [
+     [
+      "series"
+     ],
+     [
+      [
+       "NAH"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-721-1-airfoil-blades-parallel-industrial-control-damper.pdf",
+   "t": "NAH-721-1 – Airfoil Blades, Parallel, Industrial Control Damper"
+  },
+  {
+   "c": "NAH-720-2",
+   "s": "industrial-dampers",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial"
+      ],
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Airfoil"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Opposed"
+      ]
+     ]
+    ],
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Control"
+      ]
+     ]
+    ],
+    [
+     [
+      "series"
+     ],
+     [
+      [
+       "NAH"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-720-2-airfoil-blades-opposed-industrial-control-damper.pdf",
+   "t": "NAH-720-2 – Airfoil Blades, Opposed, Industrial Control Damper"
+  },
+  {
+   "c": "NAH-721-2",
+   "s": "industrial-dampers",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial"
+      ],
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Airfoil"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Parallel"
+      ]
+     ]
+    ],
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Control"
+      ]
+     ]
+    ],
+    [
+     [
+      "series"
+     ],
+     [
+      [
+       "NAH"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-721-2-airfoil-blades-parallel-industrial-control-damper.pdf",
+   "t": "NAH-721-2 – Airfoil Blades, Parallel, Industrial Control Damper"
+  },
+  {
+   "c": "NAH-720-3",
+   "s": "industrial-dampers",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial"
+      ],
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Airfoil"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Opposed"
+      ]
+     ]
+    ],
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Control"
+      ]
+     ]
+    ],
+    [
+     [
+      "series"
+     ],
+     [
+      [
+       "NAH"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-720-3-airfoil-blades-opposed-industrial-control-damper.pdf",
+   "t": "NAH-720-3 – Airfoil Blades, Opposed, Industrial Control Damper"
+  },
+  {
+   "c": "NAH-721-3",
+   "s": "industrial-dampers",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial"
+      ],
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Airfoil"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Parallel"
+      ]
+     ]
+    ],
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Control"
+      ]
+     ]
+    ],
+    [
+     [
+      "series"
+     ],
+     [
+      [
+       "NAH"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-721-3-airfoil-blades-parallel-industrial-control-damper.pdf",
+   "t": "NAH-721-3 – Airfoil Blades, Parallel, Industrial Control Damper"
+  },
+  {
+   "c": "NAH-720-4",
+   "s": "industrial-dampers",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial"
+      ],
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Airfoil"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Opposed"
+      ]
+     ]
+    ],
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Control"
+      ]
+     ]
+    ],
+    [
+     [
+      "series"
+     ],
+     [
+      [
+       "NAH"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-720-4-airfoil-blades-opposed-industrial-control-damper.pdf",
+   "t": "NAH-720-4 – Airfoil Blades, Opposed, Industrial Control Damper"
+  },
+  {
+   "c": "NAH-721-4",
+   "s": "industrial-dampers",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial"
+      ],
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Airfoil"
+      ]
+     ]
+    ],
+    [
+     [
+      "blades_op"
+     ],
+     [
+      [
+       "Parallel"
+      ]
+     ]
+    ],
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Control"
+      ]
+     ]
+    ],
+    [
+     [
+      "series"
+     ],
+     [
+      [
+       "NAH"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/nah-721-4-airfoil-blades-parallel-industrial-control-damper.pdf",
+   "t": "NAH-721-4 – Airfoil Blades, Parallel, Industrial Control Damper"
+  },
+  {
+   "c": "HD-292",
+   "s": "industrial-dampers",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial"
+      ],
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Control"
+      ]
+     ]
+    ],
+    [
+     [
+      "series"
+     ],
+     [
+      [
+       "HD-292"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/hd-292-round-blades-industrial-control-damper.pdf",
+   "t": "HD-292 – Round Blades, Industrial Control Damper"
+  },
+  {
+   "c": "HD-392",
+   "s": "industrial-dampers",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial"
+      ],
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Control"
+      ]
+     ]
+    ],
+    [
+     [
+      "series"
+     ],
+     [
+      [
+       "HD-392"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/hd-392-round-blades-industrial-control-damper.pdf",
+   "t": "HD-392 – Round Blades, Industrial Control Damper"
+  },
+  {
+   "c": "HD-492",
+   "s": "industrial-dampers",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial"
+      ],
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Control"
+      ]
+     ]
+    ],
+    [
+     [
+      "series"
+     ],
+     [
+      [
+       "HD-492"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/hd-492-round-blades-industrial-control-damper.pdf",
+   "t": "HD-492 – Round Blades, Industrial Control Damper"
+  },
+  {
+   "c": "HD-492-ISO",
+   "s": "industrial-dampers",
+   "g": [
+    [
+     [
+      "app"
+     ],
+     [
+      [
+       "Industrial"
+      ],
+      [
+       "Tunnel"
+      ]
+     ]
+    ],
+    [
+     [
+      "blade"
+     ],
+     [
+      [
+       "Round"
+      ]
+     ]
+    ],
+    [
+     [
+      "func"
+     ],
+     [
+      [
+       "Isolation"
+      ]
+     ]
+    ],
+    [
+     [
+      "series"
+     ],
+     [
+      [
+       "HD-492"
+      ]
+     ]
+    ],
+    [
+     [
+      "mat"
+     ],
+     [
+      [
+       "Galvanised steel"
+      ],
+      [
+       "Mild steel"
+      ],
+      [
+       "Stainless steel"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/industrial-dampers/submittals/hd-492-iso-round-blades-industrial-isolation-damper.pdf",
+   "t": "HD-492-ISO – Round Blades, Industrial Isolation Damper"
+  }
+ ],
+ "src": [
+  "Submittal titles (blade, operation, control/isolation)",
+  "Industrial/tunnel damper description: galvanized, mild and stainless steel"
+ ],
+ "gaps": [
+  "Pressure classes and size ranges for NAH-720/721 variants -1 to -4 and HD series"
+ ]
+}

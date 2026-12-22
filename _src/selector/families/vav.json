@@ -1,0 +1,296 @@
+{
+ "id": "vav",
+ "name": "VAV boxes",
+ "line": "Pressure-independent and bypass air terminal units",
+ "img": "/assets/img/cut/Air-Terminal-Units-VAV-Boxes.webp",
+ "slugs": [
+  "pressure-independent-vav-cav-boxes",
+  "bypass-vav-cav-boxes"
+ ],
+ "steps": [
+  {
+   "k": "type",
+   "label": "Terminal type",
+   "kind": "opt",
+   "opts": [
+    "Pressure independent VAV / CAV",
+    "Bypass"
+   ],
+   "hint": "Bypass terminals give variable air volume to a zone served by a constant-volume air handler."
+  },
+  {
+   "k": "heat",
+   "label": "Heating",
+   "kind": "opt",
+   "opts": [
+    "Cooling only",
+    "Hot water coil",
+    "Electric heat"
+   ]
+  },
+  {
+   "k": "att",
+   "label": "Integral sound attenuator",
+   "kind": "opt",
+   "opts": [
+    "Yes",
+    "No"
+   ]
+  },
+  {
+   "k": "ctl",
+   "label": "Controls",
+   "kind": "opt",
+   "opts": [
+    "Standalone",
+    "BACnet",
+    "Modbus",
+    "LonWorks"
+   ],
+   "hint": "Standalone or BMS compatible."
+  }
+ ],
+ "items": [
+  {
+   "c": "Single duct · cooling only",
+   "s": "pressure-independent-vav-cav-boxes",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Pressure independent VAV / CAV"
+      ]
+     ]
+    ],
+    [
+     [
+      "heat"
+     ],
+     [
+      [
+       "Cooling only"
+      ]
+     ]
+    ],
+    [
+     [
+      "ctl"
+     ],
+     [
+      [
+       "Standalone"
+      ],
+      [
+       "BACnet"
+      ],
+      [
+       "Modbus"
+      ],
+      [
+       "LonWorks"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/air-terminal-units-atu-vav-boxes/pressure-independent-vav/submittals/single-duct-air-terminal-unit-cooling-only.pdf",
+   "t": "Single Duct Air Terminal Unit, Cooling Only"
+  },
+  {
+   "c": "Single duct · hot water coil",
+   "s": "pressure-independent-vav-cav-boxes",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Pressure independent VAV / CAV"
+      ]
+     ]
+    ],
+    [
+     [
+      "heat"
+     ],
+     [
+      [
+       "Hot water coil"
+      ]
+     ]
+    ],
+    [
+     [
+      "ctl"
+     ],
+     [
+      [
+       "Standalone"
+      ],
+      [
+       "BACnet"
+      ],
+      [
+       "Modbus"
+      ],
+      [
+       "LonWorks"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/air-terminal-units-atu-vav-boxes/pressure-independent-vav/submittals/single-duct-air-terminal-unit-with-hot-water-coil.pdf",
+   "t": "Single Duct Air Terminal Unit With Hot Water Coil"
+  },
+  {
+   "c": "Single duct · electric heat",
+   "s": "pressure-independent-vav-cav-boxes",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Pressure independent VAV / CAV"
+      ]
+     ]
+    ],
+    [
+     [
+      "heat"
+     ],
+     [
+      [
+       "Electric heat"
+      ]
+     ]
+    ],
+    [
+     [
+      "ctl"
+     ],
+     [
+      [
+       "Standalone"
+      ],
+      [
+       "BACnet"
+      ],
+      [
+       "Modbus"
+      ],
+      [
+       "LonWorks"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/air-terminal-units-atu-vav-boxes/pressure-independent-vav/submittals/single-duct-air-terminal-unit-with-electric-heat.pdf",
+   "t": "Single Duct Air Terminal Unit With Electric Heat"
+  },
+  {
+   "c": "Bypass terminal",
+   "s": "bypass-vav-cav-boxes",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Bypass"
+      ]
+     ]
+    ],
+    [
+     [
+      "att"
+     ],
+     [
+      [
+       "No"
+      ]
+     ]
+    ],
+    [
+     [
+      "ctl"
+     ],
+     [
+      [
+       "Standalone"
+      ],
+      [
+       "BACnet"
+      ],
+      [
+       "Modbus"
+      ],
+      [
+       "LonWorks"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/air-terminal-units-atu-vav-boxes/bypass-vav/submittals/bypass-air-terminal-unit.pdf",
+   "t": "Bypass Air Terminal Unit"
+  },
+  {
+   "c": "Bypass · integral attenuator",
+   "s": "bypass-vav-cav-boxes",
+   "g": [
+    [
+     [
+      "type"
+     ],
+     [
+      [
+       "Bypass"
+      ]
+     ]
+    ],
+    [
+     [
+      "att"
+     ],
+     [
+      [
+       "Yes"
+      ]
+     ]
+    ],
+    [
+     [
+      "ctl"
+     ],
+     [
+      [
+       "Standalone"
+      ],
+      [
+       "BACnet"
+      ],
+      [
+       "Modbus"
+      ],
+      [
+       "LonWorks"
+      ]
+     ]
+    ]
+   ],
+   "doc": "https://cvshvac.com/wp-content/Products/air-terminal-units-atu-vav-boxes/bypass-vav/submittals/bypass-air-terminal-unit-with-integral-sound-attenuator.pdf",
+   "t": "Bypass Air Terminal Unit With Integral Sound Attenuator"
+  }
+ ],
+ "src": [
+  "VAV page descriptions and submittal titles"
+ ],
+ "gaps": [
+  "Inlet sizes, airflow ranges and sound data per unit size"
+ ]
+}
