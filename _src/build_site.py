@@ -255,7 +255,7 @@ def page_hero(eyebrow, title, lead='', crumbs=None, bg=None, aside=''):
 
 
 def cta(title='Built for critical spaces.<span class="cta-sub">Ready for yours.</span>', text="For more than 25 years, CVS has engineered air distribution and fire-safety systems for the region's most demanding buildings. Tell us what you're building, and our engineers will take it from there."):
-    return f'''<section class="cta-sec"><div class="wrap"><div class="cta rv">
+    return f'''<section class="cta-sec"><div class="cta-art" aria-hidden="true"><img src="/assets/img/cta-map.svg" alt="" loading="lazy" decoding="async"></div><div class="wrap"><div class="cta rv">
   <div><span class="eyebrow">Get in touch</span><h2 style="margin:24px 0 20px">{title}</h2><p class="lead" style="margin:0">{e(text)}</p></div>
   <div class="actions"><a class="btn btn-primary" href="/contact/">Contact us {I("arrow")}</a><a class="btn btn-ghost" href="/products/">Products</a></div>
 </div></div></section>'''

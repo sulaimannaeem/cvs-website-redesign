@@ -195,5 +195,6 @@ text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-sp
     print(out, len(svg.encode()), 'bytes')
 
 
-build(False)
-build(True)
+if __name__ == '__main__':
+    build(False)
+    build(True)
