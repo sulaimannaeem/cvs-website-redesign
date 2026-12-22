@@ -487,7 +487,7 @@ def home():
     <span class="eyebrow">Central Ventilation Systems</span>
     <h1 class="h-xl"><span class="line"><span>Understanding</span></span><span class="line"><span>the HVAC</span></span><span class="line"><span>Industry</span></span></h1>
     <p class="lead">Air distribution &amp; control, and passive fire protection solutions — Fire Resisting Ductwork, Life Safety Dampers, Smoke Exhaust Fans, High Temperature Insulation.</p>
-    <div class="hero-ctas"><a class="btn btn-primary" href="/products/">Explore products {I("arrow")}</a><a class="btn btn-ghost" href="#explore">Building explorer</a></div>
+    <div class="hero-ctas"><a class="btn btn-primary" href="/products/">Explore products {I("arrow")}</a></div>
     <div class="hero-hud"><div><b>25+</b><span class="mono">Years of experience</span></div><div><b>1,000+</b><span class="mono">Projects delivered</span></div><div><b>04</b><span class="mono">Manufacturing facilities</span></div><div><b>09</b><span class="mono">International standards</span></div></div>
   </div>
   <a class="scroll-cue" href="#who" aria-label="Scroll down"></a>
@@ -507,12 +507,6 @@ def home():
   <div class="section-head"><div class="rv"><span class="eyebrow">The full range</span><h2 class="h-lg">Air Distribution, Fire Protection, Acoustics &amp; Louvers</h2></div>
     <a class="btn rv" href="/products/">Product explorer {I("arrow")}</a></div>
   <div class="range rv">{range_html}</div>
-</div></section>
-
-<section class="section rule" id="explore"><div class="wrap">
-  <div class="section-head"><div class="rv"><span class="eyebrow">Interactive</span><h2 class="h-lg">Inside a building, floor by floor</h2>
-    <p class="lead">Select a zone to see which CVS products protect and ventilate it — from roof-top louvers to car park jet fans.</p></div></div>
-  {explorer_block()}
 </div></section>
 
 <section class="section-sm rule"><div class="wrap">
@@ -541,7 +535,7 @@ def home():
 {cta()}
 {DRAWER}'''
     layout('/', 'Central Ventilation Systems | Fire Resisting Ductwork, Life Safety Dampers & Smoke Exhaust Fans',
-           who[0], body, '/', ('main', 'explorer'), '/assets/img/hero-airflow.webp')
+           who[0], body, '/', ('main',), '/assets/img/hero-airflow.webp')
 
 
 def products_index():
