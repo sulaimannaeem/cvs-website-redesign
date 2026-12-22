@@ -750,8 +750,8 @@ def not_found():
 
 if __name__ == '__main__':
     build_data()
-    import lab
-    lab.page(P, BY, e, cut, I, FAM_COLOR, layout)
+    import lab3d
+    lab3d.page(P, BY, e, cut, I, FAM_COLOR, layout, ROOT, VER)
     home(); products_index(); about(); certifications(); infrastructure(); projects(); media(); careers(); contact(); not_found()
     for p in P: product_page(p)
     import search
