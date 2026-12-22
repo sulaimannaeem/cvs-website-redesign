@@ -1,10 +1,12 @@
 (() => {
+  const me = document.currentScript;
+  const BASE = me ? new URL(me.src, location.href).pathname.replace(/\/assets\/js\/selector\.js$/, '') : '';
   const root = document.getElementById('selector');
   if (!root) return;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const AR = document.documentElement.lang === 'ar', L = AR ? '/ar' : '';
+  const AR = document.documentElement.lang === 'ar', L = BASE + (AR ? '/ar' : '');
   let T = {};
   const t = s => T[s] || s;
   const num = n => Number(n).toLocaleString(AR ? 'ar-EG' : 'en-US');
@@ -308,7 +310,7 @@
   setView(!sp.has('f') && (sp.has('q') || sp.has('app') || sp.has('fam') || location.hash.startsWith('#p=')) ? 'grid' : 'selector');
 
   /* ---------------- load ---------------- */
-  Promise.all([fetch('/assets/data/selector.json').then(r => r.json()), AR ? fetch('/assets/data/selector.ar.json').then(r => r.json()).catch(() => ({ t: {} })) : { t: {} }])
+  Promise.all([fetch(BASE + '/assets/data/selector.json').then(r => r.json()), AR ? fetch(BASE + '/assets/data/selector.ar.json').then(r => r.json()).catch(() => ({ t: {} })) : { t: {} }])
     .then(([d, a]) => {
       DATA = d; T = a.t || {};
       d.families.forEach(prep);

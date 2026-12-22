@@ -810,10 +810,11 @@ body[data-px-view=selector] .px-tools{position:relative;top:auto}
   .bs-item[aria-hidden]{display:none}
   .brand-strip::before,.brand-strip::after{display:none}
 }
-/* celebrating 25 years */
+/* celebrating 25+ years */
 .yr20{display:inline-grid;grid-template-columns:auto auto;align-items:end;column-gap:12px;line-height:1}
 .yr20 .yr-c{grid-column:1/3;font:500 11px/1 var(--mono);letter-spacing:.32em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
 .yr20 b{position:relative;font:600 clamp(88px,9vw,136px)/.78 var(--font);letter-spacing:-.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-inline-end:.06em}
+.yr20 .yr-p{font-style:normal;font-size:.46em;vertical-align:top;position:relative;top:-.08em;margin-inline-start:.04em}
 .yr20 b::after{content:"";position:absolute;right:-.02em;bottom:.02em;width:2px;height:1em;background:linear-gradient(0deg,var(--blue),var(--orange));transform:rotate(26deg);transform-origin:bottom}
 .yr20 .yr-y{font:italic 400 clamp(28px,2.7vw,40px)/1 Georgia,"Times New Roman",serif;color:#fff;padding-bottom:.06em}
 .yr20.sm b{font-size:64px}
