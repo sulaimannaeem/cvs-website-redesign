@@ -846,7 +846,7 @@ def contact():
     tail = paras_after('contacts', 'Delivering Highly Accredited and Certified Products & Solutions')
     offices = [('sales@cvshvac.com', 'UAE – Sales (Head office)'), ('ksa@cvshvac.com', 'Saudi Arabia'), ('qatar@cvshvac.com', 'Qatar'), ('egypt@cvshvac.com', 'Egypt'), ('alamana@alamana-oman.com', 'Oman (Al Amana)'), ('ipsalesteam@dasco.com.kw', 'Kuwait (DASCO)')]
     prod_opts = ''.join(f'<option>{e(p["name"])}</option>' for p in P)
-    body = f'''{page_hero('Contact us', CONTACT_T, tail[-1], [('/', 'Home'), (None, 'Contact')], '/assets/img/hero-contact.webp')}
+    body = f'''{page_hero('Contact us', CONTACT_T, tail[-1], [('/', 'Home'), (None, 'Contact')], '/assets/img/hero-contact.svg')}
 <section class="section"><div class="wrap"><div class="section-head"><div class="rv"><span class="eyebrow">Our locations</span><h2 class="h-lg">Find your nearest branch</h2></div></div>
   <div class="cards-3">{cards}</div></div></section>
 <section class="section rule"><div class="wrap split top">
