@@ -74,7 +74,7 @@ LABELS = ['Product', 'Product family', 'Service', 'Certification', 'Standard', '
           'Type to search products, model codes, services, certifications, projects and news.',
           'Search is unavailable right now. Please try again.', 'Loading…', 'Close search', 'Search results',
           'to navigate', 'to open', 'to close', 'Show more', 'codes', 'Search',
-          'Fire dampers', 'Louvers', 'Smoke fans', 'Installation training']
+          'Fire dampers', 'Louvers', 'Smoke fans', 'Installation training', 'Search with product code or name']
 i18n.JS_STRINGS.extend(s for s in LABELS if s not in i18n.JS_STRINGS)
 
 
@@ -83,7 +83,7 @@ def page(g):
     body = f'''{page_hero('Search', 'Search', 'Search any product, model code, service, certification, project or news story.', [('/', 'Home'), (None, 'Search')])}
 <section class="srp" id="srp"><div class="wrap">
   <form class="srp-form" role="search" action="/search/" onsubmit="return false">
-    <label class="search srp-in"><span class="sr-only">Search the site</span>{I("search")}<input id="srp-q" name="q" type="search" placeholder="Search products, model codes, services…" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="srp-results"><kbd>/</kbd></label>
+    <label class="search srp-in"><span class="sr-only">Search the site</span>{I("search")}<input id="srp-q" name="q" type="search" placeholder="Search with product code or name" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="srp-results"></label>
   </form>
   <div class="chips srp-types" id="srp-types" role="toolbar" aria-label="Filter results by type"></div>
   <p class="srp-meta" id="srp-meta" aria-live="polite"></p>

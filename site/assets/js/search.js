@@ -168,7 +168,7 @@
 <div class="sx-panel" role="dialog" aria-modal="true" aria-label="${esc(t('Search'))}">
   <div class="sx-bar">${ICON}
     <input class="sx-input" type="search" role="combobox" aria-expanded="false" aria-controls="sx-list" aria-autocomplete="list" aria-label="${esc(t('Search'))}"
-      placeholder="${esc(t('Search products, model codes, services…'))}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+      placeholder="${esc(t('Search with product code or name'))}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
     <button class="sx-close" type="button" data-close aria-label="${esc(t('Close search'))}"><kbd>Esc</kbd><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
   <div class="sx-body"><div class="sx-pre"></div><div id="sx-list" class="sx-list" role="listbox" aria-label="${esc(t('Search results'))}"></div></div>
   <div class="sx-foot" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> ${esc(t('to navigate'))}</span><span><kbd>↵</kbd> ${esc(t('to open'))}</span><span><kbd>Esc</kbd> ${esc(t('to close'))}</span></div>
