@@ -14,11 +14,13 @@ def main(base, out):
     out = Path(out)
     shutil.rmtree(out, ignore_errors=True)
     shutil.copytree(SITE, out)
-    attr = re.compile(r'\b(href|src|action|poster)="/(?!/)')
+    attr = re.compile(r'\b(href|src|action|poster|data-img)="/(?!/)')
     srcset = re.compile(r'\bsrcset="([^"]*)"')
+    imap = re.compile(r'(<script type="importmap">)(.*?)(</script>)', re.S)
     for p in out.rglob('*.html'):
         s = p.read_text()
         s = attr.sub(lambda m: f'{m.group(1)}="{base}/', s)
+        s = imap.sub(lambda m: m.group(1) + re.sub(r'"/(?!/)', f'"{base}/', m.group(2)) + m.group(3), s)
         s = srcset.sub(lambda m: 'srcset="' + re.sub(r'(^|,\s*)/(?!/)', lambda n: f'{n.group(1)}{base}/', m.group(1)) + '"', s)
         p.write_text(s)
     for p in out.rglob('*.json'):
