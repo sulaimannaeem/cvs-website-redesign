@@ -118,8 +118,7 @@ BRANDS = [
 
 
 def brand_logo(slug, name, cls='blogo'):
-    return (f'<span class="{cls}"><img class="m" src="/assets/img/brands/{slug}.webp" alt="{e(name)}" loading="lazy">'
-            f'<img class="c" src="/assets/img/brands/{slug}-c.webp" alt="" loading="lazy"></span>')
+    return f'<span class="{cls}"><img src="/assets/img/brands/{slug}.webp" alt="{e(name)}" loading="lazy"></span>'
 
 
 def brand_slider():
