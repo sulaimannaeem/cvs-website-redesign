@@ -97,7 +97,18 @@ export function build() {
     box(kit, M.paintLight, 1.4, 1.6, .01, x, RF + 1.1, -9.42);
     box(kit, M.mesh, 1.6, .02, .7, x, RF + 2.21, -9.9);
   }
-  for (let x = -21; x < UPS - .6; x += 1.0) inst.server.push([x, RF, -11.3, 0]);
+  for (let i = 0, x = -21.1; x < UPS - .6; i++, x += .92) {
+    const ups = i < 2, fz = -11.3 + .4;
+    box(kit, ups ? M.paintDark : M.paintLight, .88, 2.0, .8, x, RF + 1.0, -11.3);
+    box(kit, M.mesh, .7, .02, .6, x, RF + 2.01, -11.3);
+    if (ups) {
+      box(kit, M.lamp, .26, .16, .01, x, RF + 1.55, fz + .005);
+      box(kit, M.aluDark, .7, .9, .01, x, RF + .7, fz + .005);
+    } else {
+      for (let k = 0; k < 5; k++) box(kit, M.aluDark, .78, .05, .01, x, RF + .3 + k * .36, fz + .005);
+      box(kit, M.accent, .05, .05, .012, x + .3, RF + 1.85, fz + .006);
+    }
+  }
   for (const x of [-20, -17.5, -15]) box(kit, M.paintDark, 1.8, 1.9, .9, x, RF + .95, -8.6);
   CRAH.forEach((x, i) => {
     const cz = x > 0 ? COLD : COLD.slice().reverse();

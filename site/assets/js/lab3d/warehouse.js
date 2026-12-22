@@ -8,14 +8,15 @@ const { box, cyl } = F;
 const X0 = -26, X1 = 26, Z0 = -15, Z1 = 15, H = 11, RT = 11.3;
 const AX = { x0: 10, z1: -6, h: 6 };
 const OF = { x0: 10, z0: 5, h: 3.6 };
-const FIRE = V(-9.5, .3, -4.2);
+const FIRE = V(6.4, .3, -9.3);
 const FANS = [-18, -10, -2, 6].flatMap(x => [[x, -6], [x, 4]]);
+const NEAR = FANS.filter(([x]) => x > -5);
 const ATEX = [19, 23], AZ = -13.6;
 
 const VIEW = {
-  home: { pos: V(42, 34, 52), target: V(1, 3.5, -1) }, homeNarrow: V(62, 48, 78),
+  home: { pos: V(42, 34, 52), target: V(1, 3.5, -1) }, homeNarrow: V(131, 84, 40), targetNarrow: V(8, 2, -1),
   presets: {
-    fire: { pos: V(-2, 4.5, 6), target: V(-9.5, 3.5, -4.5) },
+    fire: { pos: V(19, 7, 4), target: V(6, 3, -9.3) },
     office: { pos: V(30, 15, 30), target: V(18, 6, 10) },
     roof: { pos: V(10, 24, 22), target: V(-6, 11, -1) },
     makeup: { pos: V(-14, 4, 10), target: V(-26, 2, -2) },
@@ -79,7 +80,7 @@ export function build() {
     put('smoke-fans', F.roofSmokeFan({ d: 1.1 }), V(x, RT, z), '+z', { floor: 'roof', hero: i === 2, role: 'smokeFan' });
     box(kit, M.inside, 1.2, .08, 1.2, x, H - .02, z);
   });
-  for (const [x, z] of FANS.filter(([x]) => x < 0)) for (let i = 0; i < 2; i++) {
+  for (const [x, z] of NEAR) for (let i = 0; i < 2; i++) {
     const d = (i - .5) * .5;
     paths.smoke.push([V(FIRE.x + d, 2.5, FIRE.z), V(FIRE.x + d * 2, 8.5, FIRE.z + d), V(x + d * .4, 10.4, z + d * .4), V(x + d * .3, RT + 1.6, z), V(x + d * .3, RT + 5, z)]);
   }
@@ -120,18 +121,18 @@ export function build() {
   pwall([OF.x0, 0, OF.z0], [X1, OF.h, OF.z0 + .08]);
   slab([OF.x0, OF.h, OF.z0], [X1, OF.h + .2, Z1]);
   for (let x = 12.5; x < 25; x += 2.6) for (const z of [7.5, 10.5]) inst.desk.push([x, 0, z]);
-  const unit = F.ahu({ l: 5, w: 1.8, h: 1.7 }); unit.position.set(15.5, RT, 12); F.bake(unit); root.add(unit);
-  put('rectangular-silencer', F.rectSilencer({ w: 1.0, h: .8, l: 1.4, n: 3 }), V(18.9, RT + 1.0, 12), '+x', { floor: 'roof' });
+  const unit = F.ahu({ l: 5, w: 1.8, h: 1.7 }); unit.position.set(15.5, RT, 13.6); F.bake(unit); root.add(unit);
+  put('rectangular-silencer', F.rectSilencer({ w: 1.0, h: .8, l: 1.4, n: 3 }), V(18.9, RT + 1.0, 13.6), '+x', { floor: 'roof' });
   const dg = new THREE.Group(); root.add(dg);
   const dy = 3.15;
-  run(dg, [[19.6, RT + 1.0, 12], [21.8, RT + 1.0, 12], [21.8, dy, 12], [12, dy, 12]], { w: 1.0, h: .5 });
-  run(dg, [[21.8, dy, 12], [21.8, dy, 7]], { w: .7, h: .4 });
-  tag('rectangular-ductwork', dg, 'office', [21.8, 7, 12]);
-  for (let x = 13; x < 21; x += 2.6) inst.diffuser.push([x, dy - .27, 12.6]);
+  run(dg, [[19.6, RT + 1.0, 13.6], [21.8, RT + 1.0, 13.6], [21.8, dy, 13.6], [12, dy, 13.6]], { w: 1.0, h: .5 });
+  run(dg, [[21.8, dy, 13.6], [21.8, dy, 8]], { w: .7, h: .4 });
+  tag('rectangular-ductwork', dg, 'office', [21.8, 7, 13.6]);
+  for (let x = 13; x < 21; x += 2.6) inst.diffuser.push([x, dy - .27, 13.2]);
   put('pressure-relief-dampers', F.gravityDamper({ w: .9, h: .7, relief: true }), V(X1 + .06, 2.4, 8.5), '+x', { floor: 'office', role: 'relief' });
   for (let k = 0; k < 3; k++) {
     const d = (k - 1) * .25;
-    paths.supply.push([V(13, RT + 1.0 + d, 12), V(21.8 + d, RT + 1.0, 12), V(21.8 + d, dy, 12 + d), V(13, dy + d * .4, 12 + d), V(13, 1.2, 10)]);
+    paths.supply.push([V(13, RT + 1.0 + d, 13.6), V(21.8 + d, RT + 1.0, 13.6), V(21.8 + d, dy, 13.6 + d), V(13, dy + d * .4, 13.6 + d), V(13, 1.2, 10)]);
   }
   paths.supply.push([V(14, 1.5, 9.5), V(22, 2.0, 8.6), V(X1 + 3, 2.4, 8.5)]);
 
@@ -142,7 +143,7 @@ export function build() {
   labels.push({ code: 'O', key: 'office', pos: V(X1 + .8, OF.h, Z1 - 1) });
 
   K.finish();
-  const fire = { pos: FIRE.clone(), ceil: H, grilles: FANS.filter(([x]) => x < 0).map(([x, z]) => V(x, H - .2, z)), bounds: { x0: X0 + .3, x1: AX.x0, z0: Z0 + .3, z1: Z1 - .3 }, scale: 1.6 };
+  const fire = { pos: FIRE.clone(), ceil: H, grilles: NEAR.map(([x, z]) => V(x, H - .2, z)), bounds: { x0: X0 + .3, x1: AX.x0, z0: Z0 + .3, z1: Z1 - .3 }, scale: 1.6 };
   const floors = [{ id: 'store', y0: 0, y1: H }, { id: 'atex', y0: 0, y1: AX.h }, { id: 'office', y0: 0, y1: OF.h }, { id: 'roof', y0: RT, y1: 22 }];
   return { root, products: K.products, paths, labels, fire, floors, view: VIEW, normal, actions: ACTIONS, flowWeights: { smoke: 1.4 } };
 }

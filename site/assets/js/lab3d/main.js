@@ -47,7 +47,7 @@ async function boot() {
   const T = sceneMod.build({ mobile });
   const VIEW = T.view;
   scene.add(T.root);
-  const air = createAirflow(T.paths, { count: mobile ? 1100 : 2600, weights: T.flowWeights });
+  const air = createAirflow(T.paths, { count: Math.round((mobile ? 1100 : 2600) * (T.flowDensity || 1)), weights: T.flowWeights });
   scene.add(air.group);
   const fire = createFire(T.fire, { mobile });
   scene.add(fire.group);
@@ -67,8 +67,8 @@ async function boot() {
   /* ---------------- views */
   const HOME = { pos: VIEW.home.pos.clone(), target: VIEW.home.target.clone() };
   if (narrow() && VIEW.homeNarrow) HOME.pos.copy(VIEW.homeNarrow);
-  const PRESETS = { overview: HOME, ...VIEW.presets };
-  camera.position.copy(HOME.pos); controls.target.copy(HOME.target); controls.update();
+  if (narrow() && VIEW.targetNarrow) HOME.target.copy(VIEW.targetNarrow);
+  const PRESETS = { overview: HOME, ...VIEW.presets };  camera.position.copy(HOME.pos); controls.target.copy(HOME.target); controls.update();
 
   const occ = new THREE.Raycaster(), occDir = new THREE.Vector3();
   const blockW = (o, own) => {
@@ -81,7 +81,7 @@ async function boot() {
   function viewFor(p) {
     const a = p.anchor.clone(), r = p.radius;
     const roof = VIEW.high ? VIEW.high(p) : false;
-    const dist = Math.min(roof ? 11 : 8, Math.max(5.2, r * 5)) * (camera.aspect < 1 ? 1.5 : 1);
+    const dist = Math.min(roof ? 16 : 14, Math.max(7, r * 7.5)) * (camera.aspect < 1 ? 1.45 : 1);
     const f = T.floors && T.floors.find(x => x.id === p.floor && x.y1 != null);
     const axis = new THREE.Vector3(0, 0, 1).applyQuaternion(p.obj.getWorldQuaternion(new THREE.Quaternion()));
     const vertical = Math.abs(axis.y) > .7;
@@ -384,7 +384,7 @@ async function boot() {
     if (acc > 1) { fps = frames / acc; frames = 0; acc = 0; window.__l3fps = fps; }
     if (!tuned && t > 4) { tuned = true; if (fps < 38) { renderer.setPixelRatio(1); stage.resize(); } }
     if (!interacted && !reduce && !stage.tweening) {
-      const a = swayBase + Math.sin(t * .11) * .55;
+      const a = swayBase + Math.sin(t * .11) * (narrow() ? .22 : .55);
       camera.position.set(HOME.target.x + Math.sin(a) * swayR, HOME.pos.y + Math.sin(t * .07) * 3, HOME.target.z + Math.cos(a) * swayR);
     }
     if (stage.stepTween(now) && scenario) scenario.userCam = false;

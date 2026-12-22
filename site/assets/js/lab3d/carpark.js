@@ -13,7 +13,7 @@ const LINES = [-11.5, -7.5], EY = 2.2, RISER = { x: 23, z: -9.5 };
 const FIRE = V(-4, .4, -11.6);
 
 const VIEW = {
-  home: { pos: V(38, 24, 38), target: V(8, 0, -3) }, homeNarrow: V(50, 33, 62),
+  home: { pos: V(30, 45, 52), target: V(4, -3, 0) }, homeNarrow: V(105, 115, 28), targetNarrow: V(4, 0, 0),
   presets: {
     fire: { pos: V(-1, 2.6, -2), target: V(-4, 1.2, -11) },
     jets: { pos: V(-17, 2.8, 2.5), target: V(2, 1.4, -9) },
@@ -55,13 +55,11 @@ export function build() {
 
   /* --- shell: base slab, street slab (x-ray), retaining walls, open front */
   slab([X0, -.3, Z0], [X1, 0, Z1]);
-  glass([X0, H, Z0], [X1, TOP, Z1], M.glassMatte);
   edgesBox(E.edge, [X0, H, Z0], [X1, TOP, Z1]);
-  for (let x = X0; x <= X1 + .01; x += 6) line(E.faint, [x, TOP, Z0], [x, TOP, Z1]);
+  for (let x = X0; x <= X1 + .01; x += 12) line(E.faint, [x, TOP, Z0], [x, TOP, Z1]);
   solid([X0, 0, Z0 - .3], [X1, H, Z0]);
   solid([X0 - .3, 0, Z0], [X0, H, Z1 - 7]);
   edgesBox(E.edge, [X1, 0, Z0], [X1 + .3, H, Z1]);
-  glass([X1, 0, Z0], [X1 + .3, H, Z1]);
   // ramp up to street level along the -x wall
   const ramp = box(kit, M.concrete, 14.6, .25, 5.4, -17.5, 1.6, 10.8);
   ramp.rotation.z = -Math.atan2(TOP - .1, 14);
@@ -156,5 +154,5 @@ export function build() {
   K.finish();
   const fire = { pos: FIRE.clone(), ceil: H, grilles: LINES.map(z => V(PL.x0, EY, z)), bounds: { x0: X0 + .3, x1: PL.x0, z0: Z0 + .3, z1: Z1 - .3 }, scale: .85 };
   const floors = [{ id: 'b1', y0: 0, y1: H }, { id: 'plant', y0: 0, y1: H }, { id: 'intake', y0: 0, y1: H }, { id: 'elec', y0: 0, y1: H }, { id: 'street', y0: TOP, y1: 9 }];
-  return { root, products: K.products, paths, labels, fire, floors, view: VIEW, normal, actions: ACTIONS };
+  return { root, products: K.products, paths, labels, fire, floors, view: VIEW, normal, actions: ACTIONS, flowDensity: .6, flowWeights: { supply: .7 } };
 }
