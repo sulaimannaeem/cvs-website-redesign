@@ -6,15 +6,22 @@ function hasWebGL() {
   try { const c = document.createElement('canvas'); return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl'))); } catch { return false; }
 }
 
-if (root) {
+const want = location.hash.match(/#p=([\w-]+)/);
+const wantNode = root && want && $(`.l3-pd[data-slug="${want[1]}"]`);
+const away = wantNode && wantNode.dataset.scene !== root.dataset.scene && $(`nav a[data-s="${wantNode.dataset.scene}"]`, wantNode);
+if (away) location.replace(away.href);
+else if (root) {
+  const cur = $('.l3-scenes .on');
+  if (cur && cur.parentElement.scrollWidth > cur.parentElement.clientWidth) cur.scrollIntoView({ block: 'nearest', inline: 'center' });
   if (!hasWebGL()) { $('.l3-nogl').hidden = false; $('.l3-load').hidden = true; root.classList.add('l3-failed'); }
   else boot().catch((err) => { console.error(err); $('.l3-nogl').hidden = false; $('.l3-load').hidden = true; root.classList.add('l3-failed'); });
 }
 
 async function boot() {
   const THREE = await import('three');
-  const [{ createStage }, { buildTower, ROOF }, { createAirflow }, { createFire }, { createViewer }] = await Promise.all([
-    import('./stage.js'), import('./tower.js'), import('./airflow.js'), import('./fire.js'), import('./viewer.js')]);
+  const sceneKey = root.dataset.scene || 'tower';
+  const [{ createStage }, sceneMod, { createAirflow }, { createFire }, { createViewer }] = await Promise.all([
+    import('./stage.js'), import(`./${sceneKey}.js`), import('./airflow.js'), import('./fire.js'), import('./viewer.js')]);
 
   const mobile = matchMedia('(max-width: 899px), (pointer: coarse)').matches;
   const narrow = () => matchMedia('(max-width: 899px)').matches;
@@ -28,7 +35,8 @@ async function boot() {
     D[n.dataset.slug] = {
       slug: n.dataset.slug, scene: n.dataset.scene, floor: n.dataset.floor, color: n.dataset.color, img: n.dataset.img,
       name: $('b', n).textContent, family: $('i', n).textContent, loc: $('em', n).textContent,
-      where: $('.w', n).textContent, teaser: $('.t', n).textContent, certs: $$('s', n).map(s => s.textContent), url: $('a', n).getAttribute('href'),
+      where: $('.w', n).textContent, teaser: $('.t', n).textContent, certs: $$('s', n).map(s => s.textContent), url: $('a.u', n).getAttribute('href'),
+      scenes: $$('nav a', n),
     };
   }
 
@@ -36,9 +44,10 @@ async function boot() {
   const canvas = $('.l3-canvas'), stageEl = $('.l3-stage');
   const stage = createStage(canvas, { mobile });
   const { scene, camera, controls, renderer } = stage;
-  const T = buildTower({ mobile });
+  const T = sceneMod.build({ mobile });
+  const VIEW = T.view;
   scene.add(T.root);
-  const air = createAirflow(T.paths, { count: mobile ? 1100 : 2600 });
+  const air = createAirflow(T.paths, { count: mobile ? 1100 : 2600, weights: T.flowWeights });
   scene.add(air.group);
   const fire = createFire(T.fire, { mobile });
   scene.add(fire.group);
@@ -47,35 +56,18 @@ async function boot() {
   for (const p of T.products) if (p.hero && !heroes[p.slug]) heroes[p.slug] = p;
   const withCtl = T.products.filter(p => p.ctl);
   const pickables = T.products.map(p => p.obj);
+  const byRole = (fn) => withCtl.filter(fn);
+  const ctx = { withCtl, byRole, role: (...r) => withCtl.filter(p => r.includes(p.role)), get air() { return air; }, get fire() { return fire; } };
 
   /* ---------------- product states */
-  function normal() {
-    for (const p of withCtl) {
-      const c = p.ctl; c.modulate = false; c.rate = 1.2;
-      const r = p.role;
-      if (r === 'vav') { c.modulate = true; c.rate = .6; }
-      else if (r === 'smokeFire' || r === 'smokeOther' || r === 'backdraft' || r === 'relief') c.set(0);
-      else if (r === 'louver') c.set(.85);
-      else c.set(1);
-      if (c.spinners.length) c.speedTarget = r === 'kitchenFan' ? 9 : 0;
-    }
-    air.setAll({ supply: 1, fresh: 1, exhaust: 1, smoke: 0, press: 0 });
-  }
-  const byRole = (fn) => withCtl.filter(fn);
+  const normal = () => T.normal(ctx);
   normal();
   for (const p of withCtl) { p.ctl.open = p.ctl.target; p.ctl._last = -1; }
 
   /* ---------------- views */
-  const HOME = { pos: new THREE.Vector3(44, 31, 80), target: new THREE.Vector3(-7, 18.5, 0) };
-  if (narrow()) HOME.pos.set(62, 34, 96);
-  const PRESETS = {
-    overview: HOME,
-    fire: { pos: new THREE.Vector3(.5, 25.5, 27), target: new THREE.Vector3(-6, 19.4, 0) },
-    fireDampers: { pos: new THREE.Vector3(4.5, 19.3, 12.5), target: new THREE.Vector3(4.5, 20.3, -3) },
-    extract: { pos: new THREE.Vector3(-5, 21.2, 23), target: new THREE.Vector3(-8, 19.3, 0) },
-    roof: { pos: new THREE.Vector3(30, 46, 24), target: new THREE.Vector3(8, 34.5, -5) },
-    stair: { pos: new THREE.Vector3(-38, 43, 25), target: new THREE.Vector3(-13, 29, -3) },
-  };
+  const HOME = { pos: VIEW.home.pos.clone(), target: VIEW.home.target.clone() };
+  if (narrow() && VIEW.homeNarrow) HOME.pos.copy(VIEW.homeNarrow);
+  const PRESETS = { overview: HOME, ...VIEW.presets };
   camera.position.copy(HOME.pos); controls.target.copy(HOME.target); controls.update();
 
   const occ = new THREE.Raycaster(), occDir = new THREE.Vector3();
@@ -88,12 +80,12 @@ async function boot() {
   };
   function viewFor(p) {
     const a = p.anchor.clone(), r = p.radius;
-    const roof = p.floor === 'roof';
+    const roof = VIEW.high ? VIEW.high(p) : false;
     const dist = Math.min(roof ? 11 : 8, Math.max(5.2, r * 5)) * (camera.aspect < 1 ? 1.5 : 1);
-    const f = T.floors.find(x => x.id === p.floor);
+    const f = T.floors && T.floors.find(x => x.id === p.floor && x.y1 != null);
     const axis = new THREE.Vector3(0, 0, 1).applyQuaternion(p.obj.getWorldQuaternion(new THREE.Quaternion()));
     const vertical = Math.abs(axis.y) > .7;
-    const enclosed = (v) => (v.x > 10.05 && v.z < -3.95) || (v.x < -10.95 && v.z < -2.95) || Math.abs(v.x) > 17 || v.z < -10.5;
+    const enclosed = VIEW.enclosed || (() => false);
     let best = null;
     for (let az = 0; az < 360; az += 15) for (const el of roof ? [.45, .75] : vertical ? [-.35, .1] : [.1, .28]) {
       const t = az * Math.PI / 180, dir = new THREE.Vector3(Math.sin(t), el, Math.cos(t)).normalize();
@@ -266,6 +258,9 @@ async function boot() {
     const fr = $('.l3-dfire', detail); fr.textContent = role ? S['role_' + role] || '' : ''; fr.hidden = !role;
     $('.l3-dlink', detail).href = d.url;
     $('[data-act=locate]', detail).hidden = !hero;
+    const fin = $('.l3-dscenes', detail); fin.innerHTML = '';
+    for (const a of d.scenes) { const c = a.cloneNode(true); if (a.dataset.s === sceneKey) { c.classList.add('on'); c.setAttribute('aria-current', 'page'); } fin.appendChild(c); }
+    fin.parentElement.hidden = !d.scenes.length;
     detail.style.setProperty('--c', d.color);
     photo.src = d.img; photo.alt = d.name;
     detail.hidden = false; root.classList.add('l3-detail-open');
@@ -333,26 +328,7 @@ async function boot() {
       b.addEventListener('click', () => select(s)); box.appendChild(b);
     }
   }
-  const ACTIONS = {
-    detect() { fire.start(); },
-    hvac() {
-      air.setAll({ supply: 0, fresh: 0, exhaust: 0 });
-      for (const p of byRole(p => p.role === 'vav')) { p.ctl.modulate = false; p.ctl.set(0, .8); }
-      for (const p of byRole(p => p.role === 'louver' || p.role === 'control')) p.ctl.set(0, .8);
-      for (const p of byRole(p => p.role === 'kitchenFan')) p.ctl.speedTarget = 0;
-    },
-    fire() { for (const p of byRole(p => (p.role === 'fire' || p.role === 'ceiling') && p.fireFloor)) p.ctl.set(0, 3); },
-    isolate() { for (const p of byRole(p => p.role === 'combo' || p.role === 'corridor')) p.ctl.set(0, 1.4); },
-    extract() { for (const p of byRole(p => p.role === 'smokeFire')) p.ctl.set(1, 1); fire.setExtract(true); air.set('smoke', 1); },
-    fans() { for (const p of byRole(p => p.role === 'smokeFan')) p.ctl.speedTarget = 17; },
-    stair() {
-      for (const p of byRole(p => p.role === 'pressFan')) p.ctl.speedTarget = 18;
-      for (const p of byRole(p => p.role === 'backdraft')) p.ctl.set(1, 1.5);
-      for (const p of byRole(p => p.role === 'relief')) p.ctl.set(.55, .8);
-      air.set('press', 1);
-    },
-    safe() {},
-  };
+  const ACTIONS = T.actions;
   let stepTimer = 0;
   function runStep(i) {
     if (!scenario) return;
@@ -360,7 +336,7 @@ async function boot() {
     steps.forEach((li, k) => { li.classList.toggle('on', k === i); li.classList.toggle('done', k < i); });
     const li = steps[i];
     $('.l3-fire-n').textContent = `${S.step} ${i + 1} ${S.of} ${steps.length}`;
-    ACTIONS[li.dataset.step]();
+    ACTIONS[li.dataset.step](ctx);
     focus = new Set((li.dataset.p || '').split(' ').filter(Boolean));
     const cam = PRESETS[li.dataset.cam];
     if (cam && !scenario.userCam) stage.flyTo(cam.pos, cam.target, reduce ? .01 : 2.2);
@@ -387,7 +363,7 @@ async function boot() {
     steps.forEach(li => li.classList.remove('on', 'done'));
     fire.reset(); normal();
   }
-  steps.forEach((li, k) => li.addEventListener('click', (e) => { if (e.target.closest('.l3-chip') || !scenario) return; clearTimeout(stepTimer); for (let j = scenario.i + 1; j <= k; j++) ACTIONS[steps[j].dataset.step](); runStep(k); }));
+  steps.forEach((li, k) => li.addEventListener('click', (e) => { if (e.target.closest('.l3-chip') || !scenario) return; clearTimeout(stepTimer); for (let j = scenario.i + 1; j <= k; j++) ACTIONS[steps[j].dataset.step](ctx); runStep(k); }));
 
   /* ---------------- loop */
   let visible = true, running = false, last = performance.now(), t = 0, frames = 0, acc = 0, fps = 60, tuned = false;
@@ -425,5 +401,5 @@ async function boot() {
   kick();
   const m = location.hash.match(/#p=([\w-]+)/);
   if (m && D[m[1]]) setTimeout(() => select(m[1]), 600);
-  window.__l3 = { THREE, stage, T, select, startScenario, endScenario, ROOF, PRESETS };
+  window.__l3 = { THREE, stage, T, select, startScenario, endScenario, PRESETS };
 }

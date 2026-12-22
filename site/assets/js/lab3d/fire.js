@@ -31,19 +31,20 @@ function points(n, map, color, blending) {
 
 export function createFire(info, { mobile }) {
   const group = new THREE.Group(); group.visible = false;
-  const NF = mobile ? 40 : 90, NS = mobile ? 150 : 320;
+  const NF = mobile ? 40 : 90, NS = mobile ? 150 : 320, K = info.scale || 1;
   const flames = points(NF, flameTex(), 0xffffff, THREE.AdditiveBlending);
   const smoke = points(NS, smokeTex(), 0x8b9199, THREE.NormalBlending);
   smoke.pts.renderOrder = 12; flames.pts.renderOrder = 13;
   group.add(smoke.pts, flames.pts);
-  const light = new THREE.PointLight(0xff7a2a, 0, 16, 1.6); light.position.copy(info.pos).add(new THREE.Vector3(0, 1.2, 0)); group.add(light);
+  const light = new THREE.PointLight(0xff7a2a, 0, 16 * K, 1.6); light.position.copy(info.pos).add(new THREE.Vector3(0, 1.2, 0)); group.add(light);
   const glowTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'); const r = g.createRadialGradient(64, 64, 0, 64, 64, 64); r.addColorStop(0, 'rgba(255,140,40,.9)'); r.addColorStop(.4, 'rgba(255,70,20,.35)'); r.addColorStop(1, 'rgba(255,40,0,0)'); g.fillStyle = r; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })();
-  const glow = new THREE.Mesh(new THREE.PlaneGeometry(7, 7), new THREE.MeshBasicMaterial({ map: glowTex, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0 }));
+  const glow = new THREE.Mesh(new THREE.PlaneGeometry(7 * K, 7 * K), new THREE.MeshBasicMaterial({ map: glowTex, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0 }));
   glow.rotation.x = -Math.PI / 2; glow.position.copy(info.pos).add(new THREE.Vector3(0, .03, 0)); group.add(glow);
 
   const fp = [], sp = [];
   for (let i = 0; i < NF; i++) fp.push({ life: Math.random(), x: 0, z: 0, v: 1 + Math.random() });
-  const bounds = { x0: -15.7, x1: -2.2, z0: -9.6, z1: 9.6 };
+  const bounds = info.bounds;
+  const wind = new THREE.Vector3();
   for (let i = 0; i < NS; i++) sp.push({ alive: false, p: new THREE.Vector3(), v: new THREE.Vector3(), age: 0, sz: 1 });
 
   let intensity = 0, target = 0, extract = false, emitted = 0, t = 0;
@@ -51,7 +52,7 @@ export function createFire(info, { mobile }) {
 
   function spawnSmoke(s) {
     s.alive = true; s.age = 0; s.sz = .9 + Math.random() * .8;
-    s.p.copy(info.pos).add(new THREE.Vector3((Math.random() - .5) * 1.4, .8 + Math.random() * .6, (Math.random() - .5) * 1.4));
+    s.p.copy(info.pos).add(new THREE.Vector3((Math.random() - .5) * 1.4 * K, .8 * K + Math.random() * .6, (Math.random() - .5) * 1.4 * K));
     s.v.set((Math.random() - .5) * .3, 1.3 + Math.random() * .6, (Math.random() - .5) * .3);
   }
 
@@ -59,8 +60,9 @@ export function createFire(info, { mobile }) {
     group,
     start() { group.visible = true; target = 1; },
     setExtract(v) { extract = v; },
+    setWind(x = 0, z = 0) { wind.set(x, 0, z); },
     stop() { target = 0; extract = false; },
-    reset() { target = 0; intensity = 0; extract = false; emitted = 0; group.visible = false; sp.forEach(s => { s.alive = false; }); },
+    reset() { target = 0; intensity = 0; extract = false; wind.set(0, 0, 0); emitted = 0; group.visible = false; sp.forEach(s => { s.alive = false; }); },
     setScale(px) { flames.mat.uniforms.uScale.value = smoke.mat.uniforms.uScale.value = px; },
     update(dt) {
       if (!group.visible) return;
@@ -72,10 +74,10 @@ export function createFire(info, { mobile }) {
       for (let i = 0; i < NF; i++) {
         const f = fp[i];
         f.life += dt * f.v * 1.3;
-        if (f.life > 1) { f.life = 0; const a = Math.random() * 6.28, rr = Math.sqrt(Math.random()) * 1.1; f.x = Math.cos(a) * rr; f.z = Math.sin(a) * rr; f.v = 1.2 + Math.random() * 1.4; }
+        if (f.life > 1) { f.life = 0; const a = Math.random() * 6.28, rr = Math.sqrt(Math.random()) * 1.1 * K; f.x = Math.cos(a) * rr; f.z = Math.sin(a) * rr; f.v = 1.2 + Math.random() * 1.4; }
         const k = f.life;
-        flames.pos[i * 3] = info.pos.x + f.x * (1 - k * .6); flames.pos[i * 3 + 1] = info.pos.y + .15 + k * (1.2 + .8 * (1 - Math.hypot(f.x, f.z))); flames.pos[i * 3 + 2] = info.pos.z + f.z * (1 - k * .6);
-        flames.size[i] = (.95 - k * .6) * intensity;
+        flames.pos[i * 3] = info.pos.x + f.x * (1 - k * .6); flames.pos[i * 3 + 1] = info.pos.y + .15 + k * K * (1.2 + .8 * (1 - Math.hypot(f.x, f.z) / K)); flames.pos[i * 3 + 2] = info.pos.z + f.z * (1 - k * .6);
+        flames.size[i] = (.95 - k * .6) * intensity * K;
         flames.alpha[i] = Math.sin(Math.PI * k) * .55 * intensity;
       }
       // smoke
@@ -99,7 +101,9 @@ export function createFire(info, { mobile }) {
           s.v.x *= .985; s.v.z *= .985;
           if (bd < .5) { s.alive = false; smoke.alpha[i] = 0; continue; }
         } else { s.v.x *= .996; s.v.z *= .996; }
+        if (wind.lengthSq() && s.p.y > top - 1.5) { s.v.x += (wind.x - s.v.x) * dt * .9; s.v.z += (wind.z - s.v.z) * dt * .9; }
         s.p.addScaledVector(s.v, dt);
+        if (info.leakX && (s.p.x < bounds.x0 || s.p.x > bounds.x1)) { s.alive = false; smoke.alpha[i] = 0; continue; }
         if (s.p.x < bounds.x0 || s.p.x > bounds.x1) { s.v.x *= -.4; s.p.x = Math.min(bounds.x1, Math.max(bounds.x0, s.p.x)); }
         if (s.p.z < bounds.z0 || s.p.z > bounds.z1) { s.v.z *= -.4; s.p.z = Math.min(bounds.z1, Math.max(bounds.z0, s.p.z)); }
         const life = extract ? 14 : 30;

@@ -20,14 +20,14 @@ void main(){
   gl_FragColor = vec4(vC * (1.0 + 1.6 * smoothstep(.22, .0, d)), a * vA * uOpacity);
 }`;
 
-export function createAirflow(paths, { count = 2200 } = {}) {
+export function createAirflow(paths, { count = 2200, weights = {} } = {}) {
   const P = [], groups = Object.keys(paths);
   for (const g of groups) for (const pts of paths[g]) {
     const cum = [0];
     for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + pts[i].distanceTo(pts[i - 1]));
     P.push({ g, pts, cum, L: cum[cum.length - 1] });
   }
-  const weight = { supply: 1, fresh: 1.4, exhaust: 1.3, smoke: 2.2, press: 1.4 };
+  const weight = { supply: 1, fresh: 1.4, exhaust: 1.3, smoke: 2.2, press: 1.4, ...weights };
   const total = P.reduce((a, p) => a + p.L * weight[p.g], 0);
   const parts = [];
   for (let pi = 0; pi < P.length; pi++) {
