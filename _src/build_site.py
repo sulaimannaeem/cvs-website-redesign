@@ -167,7 +167,7 @@ def brand_slider():
 
 
 def year_badge(cls=''):
-    return f'<div class="yr20 {cls}" role="img" aria-label="Celebrating 25 years"><span class="yr-c" aria-hidden="true">Celebrating</span><b aria-hidden="true">25</b><span class="yr-y" aria-hidden="true">years</span></div>'
+    return f'<div class="yr20 {cls}" role="img" aria-label="Celebrating 25+ years"><span class="yr-c" aria-hidden="true">Celebrating</span><b aria-hidden="true">25<i class="yr-p">+</i></b><span class="yr-y" aria-hidden="true">years</span></div>'
 
 
 def footer():
@@ -429,7 +429,7 @@ def highlights():
 
 ABOUT_P = [
     'Central Ventilation Systems (CVS) designs, tests, manufactures, and supplies certified air distribution, air control, and passive fire protection solutions, complying with international standards such as UL, AMCA, BS, EN, NFPA, IBC, ASFP, SMACNA, and DW144.',
-    'We are a family-owned group, that has been understanding the HVAC industry for 25 years; through the experience of providing certified HVAC solutions to over 1000 projects of varied sizes and complexities, primarily for the commercial, residential, healthcare, educational facilities, data centers and different industrial segments.',
+    'We are a family-owned group, that has been understanding the HVAC industry for 25+ years; through the experience of providing certified HVAC solutions to over 1000 projects of varied sizes and complexities, primarily for the commercial, residential, healthcare, educational facilities, data centers and different industrial segments.',
     'The existing range of CVS products includes the BS & EN Certified Fire-Rated Ductwork System, UL Classified Life Safety Dampers, AMCA Certified Louvers, Volume Control Dampers, and Sound Attenuators.',
     'Our Research and Development team continually strives to improve our existing products as well as introduce new products to serve our customers efficiently. Maintaining quality at every stage, we work with a spirit of teamwork in achieving the various performance objectives of the consultants and building contractors. We inspect and certify our projects, and offer the assurance of all requisite approvals to be in place.',
 ]
@@ -734,7 +734,7 @@ def infrastructure():
     auto = paras_after('infrastructure', 'Empowered by automation and smart technology')
     fac = ''.join(f'<div class="fac rv rv-d{i % 3}"><div class="im"><img src="{img_before("infrastructure", h)}" alt="" loading="lazy" width="440" height="330"></div><div class="bd"><small style="color:var(--orange)">{city}</small><h3>{e(h)}</h3></div></div>' for i, (c, city, h) in enumerate(FACILITIES))
     body = f'''{page_hero('Infrastructure', 'Delivering excellence', intro_h, [('/', 'Home'), (None, 'Infrastructure')], '/assets/img/hero-infrastructure-2.webp')}
-<section class="section"><div class="wrap split top"><div class="rv"><span class="eyebrow">Engineering excellence</span><h2 class="h-lg" style="margin-top:14px">25 years of investment in world-class infrastructure</h2></div>
+<section class="section"><div class="wrap split top"><div class="rv"><span class="eyebrow">Engineering excellence</span><h2 class="h-lg" style="margin-top:14px">25+ years of investment in world-class infrastructure</h2></div>
   <div class="prose rv rv-d1">{''.join(f'<p>{e(t)}</p>' for t in intro)}</div></div></section>
 <section class="section-sm rule"><div class="wrap"><div class="section-head"><div class="rv"><span class="eyebrow">Facilities</span><h2 class="h-lg">Our manufacturing facilities</h2><p class="lead">{e(mf[0])}</p></div></div>
   <div class="presence">{fac}</div></div></section>
@@ -809,7 +809,7 @@ def media():
 
 def careers():
     ps = paras_after('careers', 'Over 25 Years of Understanding the HVAC Industry')
-    body = f'''{page_hero('Careers', '25 years of understanding HVAC', '', [('/', 'Home'), (None, 'Careers')], '/assets/img/career.webp')}
+    body = f'''{page_hero('Careers', '25+ years of understanding HVAC', '', [('/', 'Home'), (None, 'Careers')], '/assets/img/career.webp')}
 <section class="section"><div class="wrap split"><div class="prose rv">{''.join(f'<p>{e(t)}</p>' for t in ps)}
   <a class="btn btn-primary" href="mailto:sales@cvshvac.com?subject=Careers%20enquiry" style="margin-top:12px">Get in touch {I("arrow")}</a></div>
   <div class="img-frame rv rv-d1"><img src="/assets/img/career.webp" alt="" loading="lazy" width="773" height="624"></div></div></section>{cta()}'''
