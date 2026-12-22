@@ -1,11 +1,8 @@
 import * as THREE from 'three';
-import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { materials } from './materials.js';
 import * as F from './models.js';
+import { V, HALF, edgesBox, line, run, createKit, applyStates } from './kit.js';
 
 const { box, cyl, bake } = F;
-const V = (x, y, z) => new THREE.Vector3(x, y, z);
-const HALF = Math.PI / 2;
 
 export const FLOORS = [
   { id: 'b1', code: 'B1', y0: -4.5, y1: 0 },
@@ -23,126 +20,52 @@ const FL = Object.fromEntries(FLOORS.map(f => [f.id, f]));
 const X0 = -16, X1 = 16, Z0 = -10, Z1 = 10, SLAB = .35;
 const SUP = { x: 11.4, z: -7.2, w: 1.2, d: .8 }, SMK = { x: 13.9, z: -7.2, w: .9, d: .7 }, GRS = { x: 12.6, z: -9.2 }, PRS = { x: -14.6, z: -9.4 };
 
-/* ------------------------------------------------------------------ helpers */
-function orient(o, dir) {
-  if (dir === '+x') o.rotation.y = HALF;
-  else if (dir === '-x') o.rotation.y = -HALF;
-  else if (dir === '+y') o.rotation.x = -HALF;
-  else if (dir === '-y') o.rotation.x = HALF;
-  else if (dir === '-z') o.rotation.y = Math.PI;
-  return o;
+const VIEW = {
+  home: { pos: V(44, 31, 80), target: V(-7, 18.5, 0) }, homeNarrow: V(62, 34, 96),
+  presets: {
+    fire: { pos: V(.5, 25.5, 27), target: V(-6, 19.4, 0) },
+    fireDampers: { pos: V(4.5, 19.3, 12.5), target: V(4.5, 20.3, -3) },
+    extract: { pos: V(-5, 21.2, 23), target: V(-8, 19.3, 0) },
+    roof: { pos: V(30, 46, 24), target: V(8, 34.5, -5) },
+    stair: { pos: V(-38, 43, 25), target: V(-13, 29, -3) },
+  },
+  enclosed: (v) => (v.x > 10.05 && v.z < -3.95) || (v.x < -10.95 && v.z < -2.95) || Math.abs(v.x) > 17 || v.z < -10.5,
+  high: (p) => p.floor === 'roof',
+};
+
+function normal({ withCtl, air }) {
+  applyStates(withCtl, {
+    vav: { mod: true }, smokeFire: { open: 0 }, smokeOther: { open: 0 }, backdraft: { open: 0 }, relief: { open: 0 },
+    louver: { open: .85 }, kitchenFan: { speed: 9 },
+  });
+  air.setAll({ supply: 1, fresh: 1, exhaust: 1, smoke: 0, press: 0 });
 }
 
-function edgesBox(arr, a, b) {
-  const [x0, y0, z0] = a, [x1, y1, z1] = b;
-  const c = [[x0, y0, z0], [x1, y0, z0], [x1, y0, z1], [x0, y0, z1], [x0, y1, z0], [x1, y1, z0], [x1, y1, z1], [x0, y1, z1]];
-  for (const [i, j] of [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]]) arr.push(...c[i], ...c[j]);
-}
-function line(arr, a, b) { arr.push(...a, ...b); }
-
-function spiralGeo(r, len) {
-  const g = new THREE.CylinderGeometry(r, r, len, 28, 1, true), uv = g.attributes.uv;
-  for (let i = 0; i < uv.count; i++) uv.setY(i, uv.getY(i) * len / .15);
-  return g;
-}
-
-function subtract(iv, [s, e]) {
-  const out = [];
-  for (const [a, b] of iv) {
-    if (e <= a || s >= b) { out.push([a, b]); continue; }
-    if (s > a) out.push([a, s]);
-    if (e < b) out.push([e, b]);
-  }
-  return out;
-}
-
-/* Orthogonal duct run. Rect cross-section: w horizontal, h vertical (for vertical runs h is depth along z). */
-function run(parent, pts, spec, cuts = []) {
-  const M = materials();
-  const g = new THREE.Group(); parent.add(g);
-  const { w = .8, h = .5, round = false, heavy = false, insulated = false, ceil = null } = spec;
-  const mat = spec.mat || (round ? M.spiral : heavy ? M.galvHeavy : insulated ? M.paintDark : M.galv);
-  const cross = (ax) => ax === 'x' ? [0, h, w] : ax === 'z' ? [w, h, 0] : [w, 0, h];
-  const axes = [];
-  for (let i = 0; i < pts.length - 1; i++) {
-    const a = V(...pts[i]), b = V(...pts[i + 1]), dir = b.clone().sub(a), L = dir.length();
-    if (L < 1e-4) continue;
-    dir.normalize();
-    const ax = Math.abs(dir.x) > .5 ? 'x' : Math.abs(dir.y) > .5 ? 'y' : 'z';
-    axes.push(ax);
-    let iv = [[0, L]];
-    for (const c of cuts) {
-      const rel = V(...c.p).sub(a), t = rel.dot(dir), off = rel.clone().sub(dir.clone().multiplyScalar(t)).length();
-      if (off < .05 && t > -1e-3 && t < L + 1e-3) iv = subtract(iv, [t - c.len / 2, t + c.len / 2]);
-    }
-    const [cx, cy, cz] = cross(ax);
-    for (const [s, e] of iv) {
-      const len = e - s; if (len < .02) continue;
-      const mid = a.clone().addScaledVector(dir, (s + e) / 2);
-      if (round) {
-        const r = w / 2, o = new THREE.Mesh(spiralGeo(r, len), mat); o.position.copy(mid);
-        if (ax === 'x') o.rotation.z = HALF; else if (ax === 'z') o.rotation.x = HALF; g.add(o);
-        for (let k = 1.5; k < len; k += 3) { const p = a.clone().addScaledVector(dir, s + k); cyl(g, M.galvHeavy, r + .01, .06, ax, p.x, p.y, p.z); }
-      } else {
-        const sx = cx || len, sy = cy || len, sz = cz || len;
-        box(g, mat, sx, sy, sz, mid.x, mid.y, mid.z);
-        if (insulated) {
-          box(g, M.insulation, sx + (cx ? .16 : 0), sy + (cy ? .16 : 0), sz + (cz ? .16 : 0), mid.x, mid.y, mid.z);
-          for (let k = .4; k < len; k += .8) { const p = a.clone().addScaledVector(dir, s + k); box(g, M.foil, cx ? cx + .18 : .03, cy ? cy + .18 : .03, cz ? cz + .18 : .03, p.x, p.y, p.z); }
-        } else {
-          const step = heavy ? 1 : 1.2, fm = heavy ? M.paintDark : M.galvHeavy, fx = heavy ? .09 : .05;
-          for (let k = Math.min(step, len / 2); k < len - .05; k += step) {
-            const p = a.clone().addScaledVector(dir, s + k);
-            box(g, fm, cx ? cx + fx : .04, cy ? cy + fx : .04, cz ? cz + fx : .04, p.x, p.y, p.z);
-          }
-        }
-      }
-      if (ceil != null && ax !== 'y') {
-        for (let k = .8; k < len; k += 2.4) {
-          const p = a.clone().addScaledVector(dir, s + k), top = p.y + h / 2, rl = ceil - top;
-          if (rl <= .02) continue;
-          const side = ax === 'x' ? V(0, 0, w / 2 + .06) : V(w / 2 + .06, 0, 0);
-          for (const sg of [-1, 1]) cyl(g, M.galvHeavy, .007, rl + h + .06, 'y', p.x + side.x * sg, top + rl / 2 - h / 2 - .03, p.z + side.z * sg);
-          box(g, M.galvHeavy, ax === 'x' ? .04 : w + .2, .04, ax === 'x' ? w + .2 : .04, p.x, p.y - h / 2 - .03, p.z);
-        }
-      }
-    }
-  }
-  for (let i = 1; i < pts.length - 1; i++) {
-    const c1 = cross(axes[i - 1] || 'x'), c2 = cross(axes[i] || 'x'), p = pts[i];
-    const d = c1.map((v, k) => Math.max(v, c2[k]) || Math.max(c1[k], c2[k]));
-    if (round) { const s = new THREE.Mesh(new THREE.SphereGeometry(w / 2, 20, 12), M.galv); s.position.set(...p); g.add(s); }
-    else {
-      box(g, mat, d[0], d[1], d[2], ...p);
-      if (insulated) box(g, M.insulation, d[0] + .16, d[1] + .16, d[2] + .16, ...p);
-    }
-  }
-  return g;
-}
+const ACTIONS = {
+  detect({ fire }) { fire.start(); },
+  hvac({ air, role }) {
+    air.setAll({ supply: 0, fresh: 0, exhaust: 0 });
+    for (const p of role('vav')) { p.ctl.modulate = false; p.ctl.set(0, .8); }
+    for (const p of role('louver', 'control')) p.ctl.set(0, .8);
+    for (const p of role('kitchenFan')) p.ctl.speedTarget = 0;
+  },
+  fire({ byRole }) { for (const p of byRole(p => (p.role === 'fire' || p.role === 'ceiling') && p.fireFloor)) p.ctl.set(0, 3); },
+  isolate({ role }) { for (const p of role('combo', 'corridor')) p.ctl.set(0, 1.4); },
+  extract({ role, fire, air }) { for (const p of role('smokeFire')) p.ctl.set(1, 1); fire.setExtract(true); air.set('smoke', 1); },
+  fans({ role }) { for (const p of role('smokeFan')) p.ctl.speedTarget = 17; },
+  stair({ role, air }) {
+    for (const p of role('pressFan')) p.ctl.speedTarget = 18;
+    for (const p of role('backdraft')) p.ctl.set(1, 1.5);
+    for (const p of role('relief')) p.ctl.set(.55, .8);
+    air.set('press', 1);
+  },
+  safe() {},
+};
 
 /* ------------------------------------------------------------------ build */
-export function buildTower({ mobile }) {
-  const M = materials();
-  const root = new THREE.Group();
-  const shell = new THREE.Group(); root.add(shell);
-  const kit = new THREE.Group(); root.add(kit);
-  const E = { edge: [], faint: [], fire: [] };
-  const products = [];
-  const paths = { supply: [], fresh: [], exhaust: [], smoke: [], press: [] };
-  const inst = { desk: [], chair: [], table: [], diffuser: [], grille: [], column: [], bed: [], counter: [] };
-  const labels = [];
-
-  const put = (slug, obj, pos, dir, extra = {}) => {
-    orient(obj, dir); obj.position.copy(pos);
-    obj.userData.slug = slug; bake(obj); root.add(obj);
-    const rec = { slug, obj, floor: extra.floor, hero: extra.hero !== false, role: extra.role || null, fireFloor: extra.fireFloor || false };
-    products.push(rec);
-    return rec;
-  };
-  const tag = (slug, grp, floor, anchor, hero = true) => {
-    grp.userData.slug = slug;
-    products.push({ slug, obj: grp, floor, hero, anchor: anchor ? V(...anchor) : null });
-  };
+export function build() {
+  const K = createKit();
+  const { M, root, shell, kit, E, products, paths, inst, labels, put, tag, fwall, pwall } = K;
 
   /* --- shell: slabs, columns, glass, edges */
   const slabYs = [-4.5, ...FLOORS.slice(1).map(f => f.y0), ROOF];
@@ -154,8 +77,8 @@ export function buildTower({ mobile }) {
     edgesBox(y === ROOF || y === 0 ? E.edge : E.edge, [X0, top - SLAB, Z0], [X1, top, zFront]);
   }
   // ground plane around building
-  const ground = new THREE.Mesh(new THREE.PlaneGeometry(240, 240), new THREE.MeshStandardMaterial({ color: 0x05080c, roughness: 1, metalness: 0 }));
-  ground.rotation.x = -HALF; ground.position.y = -.02; root.add(ground);
+  const ground0 = new THREE.Mesh(new THREE.PlaneGeometry(240, 240), new THREE.MeshStandardMaterial({ color: 0x05080c, roughness: 1, metalness: 0 }));
+  ground0.rotation.x = -HALF; ground0.position.y = -.02; root.add(ground0);
   const grid = new THREE.GridHelper(240, 120, 0x1d2c44, 0x0e1622); grid.position.y = 0; grid.material.transparent = true; grid.material.opacity = .55; root.add(grid);
   // basement retaining walls
   for (const [a, b] of [[[X0 - .3, -4.5, Z0 - .3], [X0, 0, Z1]], [[X1, -4.5, Z0 - .3], [X1 + .3, 0, Z1]], [[X0, -4.5, Z0 - .3], [X1, 0, Z0]]]) {
@@ -179,14 +102,6 @@ export function buildTower({ mobile }) {
   }
 
   /* --- cores: service shaft + stair */
-  const fwall = (a, b, set = E.fire) => {
-    const m = new THREE.Mesh(new THREE.BoxGeometry(Math.max(.12, b[0] - a[0]), b[1] - a[1], Math.max(.12, b[2] - a[2])), M.fireWall);
-    m.position.set((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2); shell.add(m); edgesBox(set, a, b);
-  };
-  const pwall = (a, b) => {
-    const m = new THREE.Mesh(new THREE.BoxGeometry(Math.max(.08, b[0] - a[0]), b[1] - a[1], Math.max(.08, b[2] - a[2])), M.partition);
-    m.position.set((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2); shell.add(m); edgesBox(E.faint, a, b);
-  };
   for (const f of FLOORS.slice(1)) {
     const yb = f.y0, yt = f.y1 - SLAB;
     fwall([10, yb, Z0], [10.12, yt, -4]); fwall([10, yb, -4.12], [X1, yt, -4]);
@@ -419,46 +334,8 @@ export function buildTower({ mobile }) {
     paths.press.push([V(-13.4, ROOF + 1.2, -6), V(-13.4, ROOF + 2.4, -3.6), V(-13.4, ROOF + 2.4, 1.5)]);
   }
 
-  /* --- instanced furnishings */
-  const instance = (geo, mat, list, fn) => {
-    if (!list.length) return;
-    const im = new THREE.InstancedMesh(geo, mat, list.length), m = new THREE.Matrix4(), q = new THREE.Quaternion(), s = new THREE.Vector3(1, 1, 1), p = new THREE.Vector3();
-    list.forEach((a, i) => { fn(a, p, q, s); m.compose(p, q, s); im.setMatrixAt(i, m); });
-    im.userData.keep = true; root.add(im); return im;
-  };
-  const merge = (parts) => mergeGeometries(parts.map(([w, h, d, x, y, z]) => new THREE.BoxGeometry(w, h, d).translate(x, y, z)));
-  const desk = merge([[1.6, .04, .8, 0, .74, 0], [.04, .72, .76, -.76, .36, 0], [.04, .72, .76, .76, .36, 0], [.5, .45, .02, 0, 1.0, -.3], [.5, .05, .5, 0, .46, .7], [.05, .44, .05, 0, .22, .7]]);
-  instance(desk, M.furniture, inst.desk, (a, p) => p.set(a[0], a[1], a[2]));
-  const table = mergeGeometries([new THREE.CylinderGeometry(.5, .5, .04, 20).translate(0, .74, 0), new THREE.CylinderGeometry(.05, .05, .72, 8).translate(0, .36, 0), new THREE.BoxGeometry(.45, .05, .45).translate(.8, .46, 0), new THREE.BoxGeometry(.45, .05, .45).translate(-.8, .46, 0)]);
-  instance(table, M.furniture, inst.table, (a, p) => p.set(a[0], a[1], a[2]));
-  const bed = merge([[1.6, .45, 2.0, 0, .22, 0], [1.6, .9, .08, 0, .45, -1.0]]);
-  instance(bed, M.furniture, inst.bed, (a, p) => p.set(a[0], a[1], a[2]));
-  instance(new THREE.BoxGeometry(2.2, .9, .7), M.aluDark, inst.counter, (a, p) => p.set(a[0], a[1], a[2]));
-  const dif = mergeGeometries([new THREE.BoxGeometry(.6, .03, .6), new THREE.BoxGeometry(.42, .04, .42).translate(0, -.02, 0), new THREE.BoxGeometry(.24, .05, .24).translate(0, -.03, 0)]);
-  instance(dif, M.paintLight, inst.diffuser, (a, p) => p.set(a[0], a[1], a[2]));
-  const grille = new THREE.BoxGeometry(1, 1, .04);
-  instance(grille, M.aluDark, inst.grille, (a, p, q, s) => { p.set(a[0], a[1], a[2]); q.setFromEuler(new THREE.Euler(a[3], 0, 0)); s.set(a[4], a[5], 1); });
-  instance(new THREE.BoxGeometry(.6, 1, .6), M.concrete, inst.column, (a, p, q, s) => { p.set(a[0], a[1], a[2]); s.set(1, a[3], 1); q.identity(); });
+  K.finish();
 
-  bake(shell); bake(kit);
-  for (const g of root.children) if (g.isGroup && !g.userData.slug && g.children.some(c => c.isMesh && !c.userData.baked)) bake(g);
-  for (const p of products) if (!p.obj.children.some(c => c.userData.baked) && p.obj.isGroup) bake(p.obj);
-
-  const lineMat = { edge: M.edge, faint: M.edgeFaint, fire: M.edgeFire };
-  for (const k of Object.keys(E)) {
-    const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(E[k], 3));
-    root.add(new THREE.LineSegments(geo, lineMat[k]));
-  }
-
-  for (const p of products) {
-    const b = new THREE.Box3().setFromObject(p.obj);
-    p.box = b;
-    if (!p.anchor) p.anchor = b.getCenter(new THREE.Vector3());
-    p.radius = Math.max(.35, b.getSize(new THREE.Vector3()).length() / 2);
-    p.ctl = p.obj.userData.ctl || null;
-  }
-  // duct runs: use the bounding box around the anchor for framing
-  for (const p of products) if (!p.obj.userData.ctl && p.obj.children.length && !p.obj.userData.size) p.radius = 1.4;
-
-  return { root, products, paths, labels, fire, bounds: { min: V(X0, -4.5, Z0), max: V(X1, ROOF + 5, Z1) }, floors: FLOORS };
+  fire.bounds = { x0: -15.7, x1: -2.2, z0: -9.6, z1: 9.6 };
+  return { root, products, paths, labels, fire, floors: FLOORS, view: VIEW, normal, actions: ACTIONS };
 }

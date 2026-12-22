@@ -160,6 +160,20 @@ export function smokeTex() {
   return tex(c, false, false);
 }
 
+let _srv;
+function serverTex() {
+  if (_srv) return _srv;
+  const [c, g] = canvas(128), r = rng(7);
+  g.fillStyle = '#05070a'; g.fillRect(0, 0, 128, 128);
+  for (let y = 4; y < 124; y += 6) {
+    g.fillStyle = '#11161c'; g.fillRect(8, y, 112, 4);
+    if (r() < .8) { g.fillStyle = r() < .85 ? '#2fe08a' : '#ffb21e'; g.fillRect(12 + (r() * 3 | 0) * 4, y + 1, 2, 2); }
+    if (r() < .5) { g.fillStyle = '#3d9bff'; g.fillRect(100, y + 1, 2, 2); }
+  }
+  _srv = tex(c, true, false);
+  return _srv;
+}
+
 let _M;
 export function materials() {
   if (_M) return _M;
@@ -201,9 +215,19 @@ export function materials() {
     slabEdge: std({ color: 0x0d1520, metalness: .2, roughness: .8 }),
     concrete: std({ color: 0x1a222c, metalness: .1, roughness: .85 }),
     glass: new THREE.MeshStandardMaterial({ color: 0x7fa8d8, metalness: .2, roughness: .1, transparent: true, opacity: .07, depthWrite: false, side: THREE.DoubleSide }),
+    glassMatte: new THREE.MeshStandardMaterial({ color: 0x7fa8d8, metalness: 0, roughness: .9, transparent: true, opacity: .06, depthWrite: false, side: THREE.DoubleSide }),
     fireWall: new THREE.MeshStandardMaterial({ color: 0xff6a1f, emissive: 0x2a0e04, transparent: true, opacity: .045, depthWrite: false, side: THREE.DoubleSide }),
     partition: new THREE.MeshStandardMaterial({ color: 0x9cb8e0, transparent: true, opacity: .06, depthWrite: false, side: THREE.DoubleSide }),
     furniture: std({ color: 0x1c2630, metalness: .2, roughness: .7 }),
+    car: std({ color: 0x3a4552, metalness: .35, roughness: .55 }),
+    lamp: new THREE.MeshBasicMaterial({ color: 0xffd9a0 }),
+    rack: std({ color: 0x1f4f8f, metalness: .4, roughness: .5 }),
+    cargo: std({ color: 0x6b5a44, metalness: 0, roughness: .9 }),
+    server: std({ color: 0x15191e, metalness: .5, roughness: .5 }),
+    serverFace: std({ color: 0x0c0f12, map: serverTex(), emissive: 0xffffff, emissiveMap: serverTex(), emissiveIntensity: .9, roughness: .6 }),
+    person: std({ color: 0x3a4a5c, emissive: 0x0c1a2a, roughness: .8 }),
+    lane: new THREE.MeshBasicMaterial({ color: 0x8a96a8, transparent: true, opacity: .55 }),
+    road: std({ color: 0x0b0f14, roughness: .95, metalness: 0 }),
     ahu: std({ color: 0xc8ccd0, metalness: .15, roughness: .55 }),
     edge: new THREE.LineBasicMaterial({ color: 0x6f9be0, transparent: true, opacity: .55 }),
     edgeFaint: new THREE.LineBasicMaterial({ color: 0x6f9be0, transparent: true, opacity: .2 }),
