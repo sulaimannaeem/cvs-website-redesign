@@ -55,19 +55,23 @@ def trim(im, pad=0):
 
 
 def unwhite(rgb):
-    """Colour logo on white -> straight-alpha RGBA in its original colours (shown on light tiles)."""
+    """Colour logo on white -> reversed colour RGBA (neutral parts white, accents kept) and white monochrome."""
     a = np.asarray(rgb.convert('RGB')).astype(np.float32) / 255
     alpha = np.clip((1 - a.min(axis=2)) * 1.15, 0, 1)
     alpha[alpha < 0.04] = 0
     safe = np.maximum(alpha, 1e-3)[..., None]
     col = np.clip((a - (1 - safe)) / safe, 0, 1)
-    return trim(Image.fromarray(np.dstack([col * 255, alpha * 255]).astype(np.uint8)), 4)
+    col[(col.max(axis=2) - col.min(axis=2)) < 0.16] = 1  # neutral lettering -> white so it reads on black
+    colour = Image.fromarray(np.dstack([col * 255, alpha * 255]).astype(np.uint8))
+    mono = Image.fromarray(np.dstack([np.ones_like(a) * 255, alpha[..., None] * 255]).astype(np.uint8))
+    return trim(colour, 4), trim(mono, 4)
 
 
 def save_logo(name, rgb, height=160):
-    im = unwhite(rgb)
-    if im.height > height: im = im.resize((round(im.width * height / im.height), height), Image.LANCZOS)
-    im.save(BR / f'{name}.webp', 'WEBP', quality=90, method=6)
+    colour, mono = unwhite(rgb)
+    for im, suffix in ((colour, '-c'), (mono, '')):
+        if im.height > height: im = im.resize((round(im.width * height / im.height), height), Image.LANCZOS)
+        im.save(BR / f'{name}{suffix}.webp', 'WEBP', quality=90, method=6)
 
 
 def main(pdf):

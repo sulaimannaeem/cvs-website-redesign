@@ -117,14 +117,15 @@ BRANDS = [
 ]
 
 
-def brand_logo(slug, name, cls='blogo'):
-    return f'<span class="{cls}"><img src="/assets/img/brands/{slug}.webp" alt="{e(name)}" loading="lazy"></span>'
+def brand_logo(slug, name, cls='blogo', colour=True):
+    c = f'<img class="c" src="/assets/img/brands/{slug}-c.webp" alt="" loading="lazy">' if colour else ''
+    return f'<span class="{cls}"><img class="m" src="/assets/img/brands/{slug}.webp" alt="{e(name)}" loading="lazy">{c}</span>'
 
 
 def brand_slider():
     items = ''.join(f'<li class="bs-item"{" aria-hidden=true" if dup else ""}>{brand_logo(s, n)}<small>{e(t)}</small></li>'
-                    for dup in (False, True) for s, n, t in BRANDS)
-    return f'<section class="brand-strip" aria-label="Our brands"><div class="bs-track"><ul>{items}</ul></div></section>'
+                    for dup in (False, True) for s, n, t in BRANDS if s != 'cvs')
+    return f'<div class="brand-strip" role="region" aria-label="Our brands"><div class="bs-track"><ul>{items}</ul></div></div>'
 
 
 def year_badge(cls=''):
@@ -146,7 +147,7 @@ def footer():
     <div><h4>Company</h4><ul>{''.join(f'<li><a href="{u}">{t}</a></li>' for u, t in NAV)}<li><a href="/careers/">Careers</a></li><li><a href="/contact/">Contact</a></li></ul>
       <h4 style="margin-top:28px">Our presence</h4><p style="margin:0">Manufacturing: U.A.E · K.S.A · Qatar · Egypt<br>Distributors: Kuwait · Oman · Bahrain · Canada</p></div>
   </div>
-  <div class="foot-brands"><h4>Our brands</h4><div class="fb-row">{''.join(brand_logo(s, n) for s, n, _ in BRANDS)}</div></div>
+  <div class="foot-brands"><h4>Our brands</h4><div class="fb-row">{''.join(brand_logo(s, n, f'blogo fb-{s}', False) for s, n, _ in BRANDS if s != 'cvs')}</div></div>
   <div class="foot-bottom"><span>© <span data-year>2026</span> – Central Ventilation Systems. All rights reserved.</span><span>UL · AMCA · BS · EN · NFPA · IBC · ASFP · SMACNA · DW144</span></div>
 </div></footer>'''
 
@@ -384,6 +385,7 @@ def highlights():
     <div class="rail-ctrl"><button aria-label="Previous">{I("left")}</button><button aria-label="Next">{I("arrow")}</button></div></div>
 </div>
   <div class="rail hl-rail">{cards}</div>
+  {brand_slider()}
 </section>'''
 
 
@@ -446,8 +448,6 @@ def home():
   </div>
   <a class="scroll-cue" href="#who" aria-label="Scroll down"></a>
 </section>
-{brand_slider()}
-
 <section class="section" id="who"><div class="wrap">
   <div class="split top">
     <div class="rv"><span class="eyebrow">Who we are</span><h2 class="h-lg" style="margin-top:24px">Design. Test. Manufacture. Supply.</h2></div>
