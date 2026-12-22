@@ -222,6 +222,41 @@
     v.insertAdjacentHTML('beforeend', `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}?autoplay=1&rel=0&modestbranding=1" title="CVS corporate video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`);
   }));
 
+  /* footer brand popovers */
+  const fb = $('.foot-brands');
+  if (fb) {
+    let open = null;
+    const place = (btn, pop) => {
+      if (matchMedia('(max-width:760px)').matches) return;
+      const c = fb.getBoundingClientRect(), b = btn.getBoundingClientRect();
+      const w = pop.offsetWidth, h = pop.offsetHeight, mid = b.left + b.width / 2;
+      const left = Math.min(Math.max(12, mid - w / 2), innerWidth - w - 12);
+      const below = b.top - h - 14 < 8;
+      pop.classList.toggle('below', below);
+      pop.style.left = `${left - c.left}px`;
+      pop.style.top = `${(below ? b.bottom + 14 : b.top - h - 14) - c.top}px`;
+      pop.style.setProperty('--ax', `${mid - left}px`);
+    };
+    const close = (refocus) => {
+      if (!open) return;
+      const [btn, pop] = open;
+      btn.setAttribute('aria-expanded', 'false'); pop.hidden = true; open = null;
+      if (refocus) btn.focus();
+    };
+    $$('.fb-row button', fb).forEach(btn => btn.addEventListener('click', () => {
+      const pop = document.getElementById(btn.getAttribute('aria-controls'));
+      const same = open && open[0] === btn;
+      close(false);
+      if (same) return;
+      pop.hidden = false; btn.setAttribute('aria-expanded', 'true'); open = [btn, pop];
+      place(btn, pop); pop.focus({ preventScroll: true });
+    }));
+    $$('.fb-x', fb).forEach(x => x.addEventListener('click', () => close(true)));
+    document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && open) close(true); });
+    document.addEventListener('click', ev => { if (open && !open[1].contains(ev.target) && !open[0].contains(ev.target)) close(false); });
+    addEventListener('resize', () => open && place(...open));
+  }
+
   /* year */
   $$('[data-year]').forEach(el => (el.textContent = new Date().getFullYear()));
 })();

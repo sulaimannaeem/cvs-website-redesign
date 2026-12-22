@@ -117,9 +117,47 @@ BRANDS = [
 ]
 
 
-def brand_logo(slug, name, cls='blogo', colour=True):
-    c = f'<img class="c" src="/assets/img/brands/{slug}-c.webp" alt="" loading="lazy">' if colour else ''
-    return f'<span class="{cls}"><img class="m" src="/assets/img/brands/{slug}.webp" alt="{e(name)}" loading="lazy">{c}</span>'
+def brand_logo(slug, name, cls='blogo'):
+    return (f'<span class="{cls}"><img class="m" src="/assets/img/brands/{slug}.webp" alt="{e(name)}" loading="lazy">'
+            f'<img class="c" src="/assets/img/brands/{slug}-c.webp" alt="" loading="lazy"></span>')
+
+
+BRAND_INFO = {
+    'safe4': ('Non-coated fire-resisting ductwork & life safety dampers',
+              ['Ductwork tested to BS 476 Part 24 and EN 1366', 'UL classified life safety dampers', 'Certifire certified, up to 4 hours'],
+              [('Fire-resisting ductwork', '/products/non-coated-fire-rated-ductwork/'), ('Life safety dampers', '/products/life-safety-dampers/')]),
+    'novenco': ('Smoke exhaust, car park & tunnel ventilation fans',
+                ['AMCA certified performance', 'Smoke fans tested to EN 12101-3', 'Up to 92% efficiency with ZerAx®'],
+                [('NOVENCO fans', '/products/fans/')]),
+    'flamebar': ('Coated fire-resisting ductwork',
+                 ['Tested to BS 476 Part 24 and EN 1366', 'Certified by BRE Global, UK', 'Up to 4 hours stability, integrity and insulation'],
+                 [('Enquire', '/contact/')]),
+    'novovent': ('General ventilation fans for domestic and industrial use',
+                 ['Tested to EN 12101-3:2015', 'Smoke clearance up to 2 hours at 400 °C', 'Sickle blades for improved air performance'],
+                 [('Enquire', '/contact/')]),
+    'unifrax': ('Fire-rated duct insulation',
+                ['Tested to ASTM E2336 and ISO 6944', 'Classified by Underwriters Laboratories (UL)', 'Rated for 2-hour ducts'],
+                [('Grease duct insulation', '/products/kitchen-exhaust-grease-duct-insulation/')]),
+    'mayair': ('UL listed electrostatic precipitators (ESPs) & air filters',
+               ['UL listed electrostatic precipitators', 'A wide range of air filters'],
+               [('Enquire', '/contact/')]),
+}
+
+
+def foot_brands():
+    btns, pops = '', ''
+    for s, n, _ in BRANDS:
+        if s not in BRAND_INFO: continue
+        cover, pts, links = BRAND_INFO[s]
+        lis = ''.join(f'<li>{I("check")}<span>{e(t)}</span></li>' for t in pts)
+        hrefs = ''.join(f'<a href="{u}">{e(t)} {I("arrow")}</a>' for t, u in links)
+        btns += (f'<button type="button" class="blogo fb-{s}" aria-expanded="false" aria-controls="fbp-{s}" aria-label="{e(n)}">'
+                 f'<img class="m" src="/assets/img/brands/{s}.webp" alt="" loading="lazy"><img class="c" src="/assets/img/brands/{s}-c.webp" alt="" loading="lazy"></button>')
+        pops += (f'<div class="fb-pop" id="fbp-{s}" role="dialog" aria-label="{e(n)}" tabindex="-1" hidden><span class="fb-arrow" aria-hidden="true"></span>'
+                 f'<button type="button" class="fb-x" aria-label="Close">{I("x")}</button>'
+                 f'<img class="fb-logo" src="/assets/img/brands/{s}-c.webp" alt="" loading="lazy"><p class="fb-cover">{e(cover)}</p>'
+                 f'<ul>{lis}</ul><div class="fb-links">{hrefs}</div></div>')
+    return f'<div class="foot-brands"><h4>Our brands</h4><div class="fb-row">{btns}</div>{pops}</div>'
 
 
 def brand_slider():
@@ -147,7 +185,7 @@ def footer():
     <div><h4>Company</h4><ul>{''.join(f'<li><a href="{u}">{t}</a></li>' for u, t in NAV)}<li><a href="/careers/">Careers</a></li><li><a href="/contact/">Contact</a></li></ul>
       <h4 style="margin-top:28px">Our presence</h4><p style="margin:0">Manufacturing: U.A.E · K.S.A · Qatar · Egypt<br>Distributors: Kuwait · Oman · Bahrain · Canada</p></div>
   </div>
-  <div class="foot-brands"><h4>Our brands</h4><div class="fb-row">{''.join(brand_logo(s, n, f'blogo fb-{s}', False) for s, n, _ in BRANDS if s != 'cvs')}</div></div>
+  {foot_brands()}
   <div class="foot-bottom"><span>© <span data-year>2026</span> – Central Ventilation Systems. All rights reserved.</span><span>UL · AMCA · BS · EN · NFPA · IBC · ASFP · SMACNA · DW144</span></div>
 </div></footer>'''
 
