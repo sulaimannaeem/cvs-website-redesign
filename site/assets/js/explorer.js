@@ -112,7 +112,7 @@
   const grid = $('#px-grid');
   if (grid) {
     const params = new URLSearchParams(location.search);
-    const state = { fam: 'all', app: params.get('app') || null, q: params.get('q') || '' };
+    const state = { fam: params.get('fam') || 'all', app: params.get('app') || null, q: params.get('q') || '' };
     const qInput = $('#px-q'); qInput.value = state.q;
     const famSeg = $('#px-fam'), appChips = $('#px-apps'), count = $('#px-count');
     load().then(data => {

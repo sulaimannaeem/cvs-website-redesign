@@ -88,6 +88,7 @@ def mega():
 def header(active):
     links = ''.join(f'<a href="{u}"{" aria-current=page" if active == u else ""}>{t}</a>' for u, t in NAV)
     mlinks = ''.join(f'<a href="{u}">{t}</a>' for u, t in [('/products/', 'Products')] + NAV + [('/careers/', 'Careers'), ('/contact/', 'Contact')])
+    mlinks = f'<a class="m-search" href="/search/" data-search-open>{I("search")}<span>Search</span></a>' + mlinks
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap bar">
   <a class="logo" href="/" aria-label="Central Ventilation Systems – home"><img src="/assets/img/cvs-logo-tagline.png" alt="CVS" width="161" height="56"></a>
@@ -96,6 +97,7 @@ def header(active):
     {links}
   </nav>
   <div class="header-cta">
+    <button class="search-btn" type="button" aria-label="Search" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /" data-search-open>{I("search")}<kbd>⌘K</kbd></button>
     <a class="lang-switch" href="__ALT__" hreflang="ar" lang="ar">عربي</a>
     <a class="btn btn-sm" href="/contact/">Contact</a>
     <button class="menu-toggle" aria-label="Menu" aria-expanded="false">{I("menu")}</button>
@@ -151,7 +153,7 @@ VER = int(time.time())
 
 
 def layout(path, title, desc, body, active='', scripts=('main',), preload=None):
-    sc = ''.join(f'<script src="/assets/js/{s}.js?v={VER}" defer></script>' for s in scripts)
+    sc = ''.join(f'<script src="/assets/js/{s}.js?v={VER}" defer></script>' for s in (*scripts, 'search'))
     pre = f'<link rel="preload" as="image" href="{preload}">' if preload else ''
     full = f'''<!doctype html>
 <html lang="en"><head>
@@ -752,6 +754,9 @@ if __name__ == '__main__':
     lab.page(P, BY, e, cut, I, FAM_COLOR, layout)
     home(); products_index(); about(); certifications(); infrastructure(); projects(); media(); careers(); contact(); not_found()
     for p in P: product_page(p)
+    import search
+    search.page(globals())
     import i18n
     i18n.build()
+    search.build_index(globals())
     print('built', sum(1 for _ in ROOT.rglob('*.html')), 'pages')
